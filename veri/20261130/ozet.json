@@ -1,0 +1,691 @@
+{
+ "tarih": "20261130",
+ "sayi": "33446",
+ "maddeler": [
+  {
+   "no": 1,
+   "bolum": "YÖNETMELİK",
+   "baslik": "Dokuz Eylül Üniversitesi Yapay Zeka ve Veri Bilimi Uygulama ve Araştırma Merkezi Yönetmeliği",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261130-1.htm",
+   "bilgi": {
+    "kaynak": "htm",
+    "resim": 0
+   },
+   "ozet": {
+    "konular": [
+     "egitim",
+     "bilisim-iletisim"
+    ],
+    "onem": "dusuk",
+    "tek_cumle": "Dokuz Eylül Üniversitesinde Yapay Zeka ve Veri Bilimi merkezi kuruldu, görev ve yönetimi düzenlendi.",
+    "degisiklikler": [
+     {
+      "ne": "Merkez kuruldu, amacı, faaliyet alanları ve yönetimi bu Yönetmelikle düzenlendi.",
+      "dayanak": "Dokuz Eylül Üniversitesi Yapay Zeka ve Veri Bilimi Uygulama ve Araştırma Merkezinin amacına, faaliyet alanlarına",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Merkezin amacı yapay zeka ve veri alanlarında araştırma yapmak ve iş birliği geliştirmek oldu.",
+      "dayanak": "Merkezin amacı; yapay zeka, makine öğrenmesi, derin öğrenme, doğal dil işleme, bilgisayarlı görme, büyük veri analitiği",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Merkez sertifika programları, kurslar, çalıştaylar, sempozyum ve konferanslar düzenleyecek.",
+      "dayanak": "Sertifika programları, kurslar, çalıştaylar, sempozyumlar ve uluslararası konferanslar düzenlemek.",
+      "alinti_benzerlik": 1.0,
+      "destek": "hayir",
+      "dogrulandi": false
+     },
+     {
+      "ne": "Müdür, Rektör tarafından üç yıllığına görevlendirilecek.",
+      "dayanak": "Rektör tarafından üç yıllık süre için görevlendirilir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Yönetim Kurulu Müdür dahil toplam yedi üyeden oluşacak.",
+      "dayanak": "toplam yedi üyeden oluşur.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Danışma Kurulu Müdürün çağrısıyla yılda en az bir kez toplanacak.",
+      "dayanak": "Danışma Kurulu, Müdürün çağrısı üzerine yılda en az bir kez toplanır.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "Dokuz Eylül Üniversitesi, öğretim elemanları, araştırmacılar ve öğrenciler",
+    "yururluk": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+    "yururluk_dayanak": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+    "eksik_okuma": false,
+    "yururluk_benzerlik": 1.0
+   }
+  },
+  {
+   "no": 2,
+   "bolum": "TEBLİĞLER",
+   "baslik": "2026 Yılı Ekim Ayına Ait Dahilde İşleme İzin Belgelerinin (D1) Listesi",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261130-2.pdf",
+   "bilgi": {
+    "kaynak": "ocr",
+    "sayfa": 25,
+    "okunan": 20
+   },
+   "ozet": {
+    "konular": [
+     "dis-ticaret-gumruk"
+    ],
+    "onem": "orta",
+    "tek_cumle": "Ticaret Bakanlığı Ekim 2026'da düzenlenen Dahilde İşleme İzin Belgelerini liste halinde yayımladı.",
+    "degisiklikler": [
+     {
+      "ne": "1-31 Ekim 2026 arasında düzenlenen D1 belgelerinin listesi yayımlandı.",
+      "dayanak": "1/10/2026 - 31/10/2026 TARİHLERİ ARASINDA DÜZENLENEN DAHİLDE İŞLEME İZİN BELGELERİNİN (D1) LİSTESİ",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "BERPTEKS Tekstil'e 1 Ekim 2026 tarihli 2026/D1-05024 numaralı belge düzenlendi.",
+      "dayanak": "1 | 2026/D1-05024 | 01.10.2026 | BERPTEKS TEKSTİL MAKİNA SANAYİ VE TİCARET LİMİTED ŞİRKETİ",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Ulusoy Un'a 1 Ekim 2026 tarihli 2026/D1-05028 numaralı belge düzenlendi.",
+      "dayanak": "5 | 2026/D1-05028 | 01.10.2026 | ULUSOY UN SANAYİ VE TİCARET ANONİM ŞİRKETİ",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Teknik Alüminyum'a 5 Ekim 2026 tarihli 2026/D1-05104 numaralı belge düzenlendi.",
+      "dayanak": "81 | 2026/D1-05104 | 05.10.2026 | TEKNİK ALÜMİNYUM SANAYİ ANONİM ŞİRKETİ",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Asaş Alüminyum'a 7 Ekim 2026 tarihli 2026/D1-05143 numaralı belge düzenlendi.",
+      "dayanak": "120 | 2026/D1-05143 | 07.10.2026 | ASAŞ ALÜMİNYUM SANAYİ VE TİCARET ANONİM ŞİRKETİ",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Beyçelik Gestamp Otomotiv'e 12 Ekim 2026 tarihli 2026/D1-05195 numaralı belge düzenlendi.",
+      "dayanak": "172 | 2026/D1-05195 | 12.10.2026 | BEYÇELİK GESTAMP OTOMOTİV SANAYİ ANONİM ŞİRKETİ",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "Listede adı geçen belge sahibi firmalar",
+    "yururluk": "",
+    "yururluk_dayanak": "",
+    "eksik_okuma": true
+   }
+  },
+  {
+   "no": 3,
+   "bolum": "TEBLİĞLER",
+   "baslik": "2026 Yılı Ekim Ayına Ait Yurt İçi Satış ve Teslim Belgelerinin (D3) Listesi",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261130-3.pdf",
+   "bilgi": {
+    "kaynak": "ocr",
+    "sayfa": 1,
+    "okunan": 1
+   },
+   "ozet": {
+    "konular": [
+     "dis-ticaret-gumruk"
+    ],
+    "onem": "dusuk",
+    "tek_cumle": "1-31 Ekim 2026 arasında düzenlenen 11 D3 belgesi listelendi.",
+    "degisiklikler": [
+     {
+      "ne": "FNSS Savunma Sistemleri için 13.10.2026 tarihli 2026/D3-00102 numaralı belge listede yer aldı.",
+      "dayanak": "8 | 2026/D3-00102 | 13.10.2026 | FNSS SAVUNMA SİSTEMLERİ ANONİM ŞİRKETİ",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Güçbir Jeneratör için 13.10.2026 tarihli 2026/D3-00101 numaralı belge listede yer aldı.",
+      "dayanak": "7 | 2026/D3-00101 | 13.10.2026 | GÜÇBİR JENERATÖR SANAYİ VE TİCARET ANONİM ŞİRKETİ",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Altınay Robot Teknolojileri için 19.10.2026 tarihli 2026/D3-00103 numaralı belge listede yer aldı.",
+      "dayanak": "9 | 2026/D3-00103 | 19.10.2026 | ALTINAY ROBOT TEKNOLOJİLERİ SANAYİ VE TİCARET ANONİM ŞİRKETİ",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Kalyon Güneş Teknolojileri için 07.10.2026 tarihli 2026/D3-00098 numaralı belge listede yer aldı.",
+      "dayanak": "4 | 2026/D3-00098 | 07.10.2026 | KALYON GÜNEŞ TEKNOLOJİLERİ ÜRETİM ANONİM ŞİRKETİ",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Alfa Solar Enerji için 13.10.2026 tarihli 2026/D3-00100 numaralı belge listede yer aldı.",
+      "dayanak": "6 | 2026/D3-00100 | 13.10.2026 | ALFA SOLAR ENERJİ SANAYİ VE TİCARET ANONİM ŞİRKETİ",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Aytemiz Jeneratör için 06.10.2026 tarihli 2026/D3-00097 numaralı belge listede yer aldı.",
+      "dayanak": "3 | 2026/D3-00097 | 06.10.2026 | AYTEMİZ JENERATÖR ANONİM ŞİRKETİ",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "Tabloda unvanı yazılı firmalar",
+    "yururluk": "",
+    "yururluk_dayanak": "",
+    "eksik_okuma": false
+   }
+  },
+  {
+   "no": 4,
+   "bolum": "TEBLİĞLER",
+   "baslik": "2026 Yılı Ekim Ayına Ait Firma Talebine İstinaden İptal Edilen Dahilde İşleme İzin Belgeleri Listesi",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261130-4.pdf",
+   "bilgi": {
+    "kaynak": "ocr",
+    "sayfa": 1,
+    "okunan": 1
+   },
+   "ozet": {
+    "konular": [
+     "dis-ticaret-gumruk"
+    ],
+    "onem": "dusuk",
+    "tek_cumle": "Ekim 2026'da firma talebiyle iptal edilen 26 dahilde işleme izin belgesi listelendi.",
+    "degisiklikler": [
+     {
+      "ne": "ASTOR ENERJİ'nin 2026/D1-03355 numaralı belgesi iptal listesinde yer aldı.",
+      "dayanak": "1 | 2026/D1-03355 | 01.07.2026 | ASTOR ENERJİ ANONİM ŞİRKETİ | ALCI OSB MAH. 2001 CAD. A BLOK NO: 5A SİNCAN / ANKARA | SİNCAN V. D.-3590025699",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "ÇİFTÇİ TEKSTİL'in 2025/D1-04506 numaralı belgesi iptal listesinde yer aldı.",
+      "dayanak": "2 | 2025/D1-04506 | 01.09.2025 | ÇİFTÇİ TEKSTİL SANAYİ VE DIŞ TİCARET ANONİM ŞİRKETİ | ÇOBANÇEŞME MAH. NAR SK. NO: 3 BAHÇELİEVLER / İSTANBUL | YENİ BOSNA V. D.-2540069666",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "CONSTANTIA PROPAK'ın 2025/D1-03388 numaralı belgesi iptal listesinde yer aldı.",
+      "dayanak": "3 | 2025/D1-03388 | 02.07.2025 | CONSTANTIA PROPAK AMBALAJ ÜRETİM VE PAZARLAMA ANONİM ŞİRKETİ | PARTNER PLAZA YENİŞEHİR MH. ÖZGÜR SK.N:1-3-4 ATAŞEHİR/İSTANBUL | KOZYAĞI V. D.-7330346316",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "GÜLCEMAL TEKSTİL'in 2026/D1-01139 numaralı belgesi iptal listesinde yer aldı.",
+      "dayanak": "4 | 2026/D1-01139 | 03.03.2026 | GÜLCEMAL TEKSTİL SANAYİ VE TİCARET ANONİM ŞİRKETİ | ORGANİZE SANAYİ BÖLGESİ LACİVERT CD. 2.SOK. N:2 NİLÜFER/BURSA | ERTUĞRULGAZİ V. D.- 4150037430",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "KARADENİZ MAKİNA'nın 2025/D1-05674 numaralı belgesi iptal listesinde yer aldı.",
+      "dayanak": "5 | 2025/D1-05674 | 04.11.2025 | KARADENİZ MAKİNA YEDEK PARÇA SANAYİ VE TİCARET LİMİTED ŞİRKETİ | ÖMERLİ MAH. YUVAM SK. NO: 1 ÇEKMEKÖY / İSTANBUL | SARIGAZİ V. D.- 5090027233",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "ASELSAN'ın 2025/D1-04245 numaralı belgesi iptal listesinde yer aldı.",
+      "dayanak": "14 | 2025/D1-04245 | 15.08.2025 | ASELSAN ELEKTRONİK SANAYİ VE TİCARET ANONİM ŞİRKETİ | MEHMET AKİF ERSOY MAHALLESİ 296. CADDE NO:16 YENİMAHALLE/ANKARA | YENİMAHALLE V. D.- 0860042250",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "Listede adı geçen 26 firma",
+    "yururluk": "",
+    "yururluk_dayanak": "",
+    "eksik_okuma": false
+   }
+  },
+  {
+   "no": 5,
+   "bolum": "TEBLİĞLER",
+   "baslik": "2026 Yılı Ekim Ayına Ait Resen İptal Edilen Dahilde İşleme İzin Belgeleri Listesi",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261130-5.pdf",
+   "bilgi": {
+    "kaynak": "ocr",
+    "sayfa": 1,
+    "okunan": 1
+   },
+   "ozet": {
+    "konular": [
+     "dis-ticaret-gumruk"
+    ],
+    "onem": "dusuk",
+    "tek_cumle": "Ekim 2026'da iki şirketin dahilde işleme izin belgesi resen iptal edildi.",
+    "degisiklikler": [
+     {
+      "ne": "1-31 Ekim 2026 arasında resen iptal edilen belgeler listelendi.",
+      "dayanak": "1/10/2026 - 31/10/2026 TARİHLERİ ARASINDA RESEN İPTAL EDİLEN DAHİLDE İŞLEME İZİN BELGELERİ",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "TİMUR ÖRME şirketinin 20.11.2025 tarihli 2025/D1-05962 numaralı belgesi iptal edildi.",
+      "dayanak": "2025/D1-05962 | 20.11.2025 | TİMUR ÖRME GIDA SAĞLIK İNŞAAT BİLGİSAYAR OTOMOTİV TURİZM SANAYİ VE TİCARET ANONİM ŞİRKETİ",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "PROMER MÜHENDİSLİK şirketinin 23.02.2026 tarihli 2026/D1-00964 numaralı belgesi iptal edildi.",
+      "dayanak": "2026/D1-00964 | 23.02.2026 | PROMER MÜHENDİSLİK ORMAN ÜRÜNLERİ SANAYİ VE TİCARET LİMİTED ŞİRKETİ",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "Listede adı yazan iki şirket",
+    "yururluk": "",
+    "yururluk_dayanak": "",
+    "eksik_okuma": false
+   }
+  },
+  {
+   "no": 6,
+   "bolum": "MAHKEMESİ KARARLARI",
+   "baslik": "Anayasa Mahkemesinin 25/6/2026 Tarihli ve E: 2026/151, K: 2026/137 Sayılı Kararı",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261130-6.pdf",
+   "bilgi": {
+    "kaynak": "ocr",
+    "sayfa": 8,
+    "okunan": 8
+   },
+   "ozet": {
+    "konular": [
+     "hukuk-yargi",
+     "teskilat-atama"
+    ],
+    "onem": "dusuk",
+    "tek_cumle": "Anayasa Mahkemesi, Savunma Sanayii Başkanlığı için bir müşavir kadrosu kurulmasına ilişkin iptal istemini reddetti.",
+    "degisiklikler": [
+     {
+      "ne": "Savunma Sanayii Başkanlığı yurtdışı teşkilatına 1 adet Savunma Sanayii Müşaviri kadrosu eklendi.",
+      "dayanak": "GİH | Savunma Sanayii Müşaviri | 1 | 1",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Mahkeme bu kadro eklenmesine ilişkin iptal istemini reddetti.",
+      "dayanak": "İçeriği itibarıyla Anayasa’ya aykırı olmadığına ve iptal talebinin REDDİNE",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "Savunma Sanayii Başkanlığı yurtdışı teşkilatı",
+    "yururluk": "",
+    "yururluk_dayanak": "",
+    "eksik_okuma": false
+   }
+  },
+  {
+   "no": 7,
+   "bolum": "MAHKEMESİ KARARLARI",
+   "baslik": "Anayasa Mahkemesinin 25/6/2026 Tarihli ve E: 2026/48, K: 2026/149 Sayılı Kararı",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261130-7.pdf",
+   "bilgi": {
+    "kaynak": "ocr",
+    "sayfa": 8,
+    "okunan": 8
+   },
+   "ozet": {
+    "konular": [
+     "hukuk-yargi",
+     "ticaret-sirket"
+    ],
+    "onem": "orta",
+    "tek_cumle": "Anayasa Mahkemesi konkordatoda tedbir kararlarına karşı kanun yolu yasağını iptal etti, iptal dokuz ay sonra yürürlükte.",
+    "degisiklikler": [
+     {
+      "ne": "Konkordatoda tedbir kararlarına itirazı yasaklayan kelime iptal edildi.",
+      "dayanak": "\"...tedbirlere...\" ibaresinin Anayasa'ya aykırı olduğuna ve İPTALİNE,",
+      "alinti_benzerlik": 1.0,
+      "destek": "hayir",
+      "dogrulandi": false
+     },
+     {
+      "ne": "Tedbir kelimesi iptal edilince anlamı kalmayan ve kelimesi de iptal edildi.",
+      "dayanak": "\"...ve...\" ibaresinin 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 43. maddesinin (4) numaralı fıkrası gereğince İPTALİNE,",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "İptaller hemen değil, karar yayımlandıktan dokuz ay sonra yürürlüğe girecek.",
+      "dayanak": "iptal hükümlerinin kararın Resmî Gazete'de yayımlanmasından başlayarak dokuz ay sonra yürürlüğe girmesi uygun görülmüştür.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "Konkordato sürecindeki borçlular ve alacaklılar",
+    "yururluk": "KARARIN RESMİ GAZETE'DE YAYIMLANMASINDAN BAŞLAYARAK DOKUZ AY SONRA YÜRÜRLÜĞE GİRMESİNE",
+    "yururluk_dayanak": "KARARIN RESMİ GAZETE'DE YAYIMLANMASINDAN BAŞLAYARAK DOKUZ AY SONRA YÜRÜRLÜĞE GİRMESİNE",
+    "eksik_okuma": false,
+    "yururluk_benzerlik": 1.0
+   }
+  },
+  {
+   "no": 8,
+   "bolum": "MAHKEMESİ KARARLARI",
+   "baslik": "Anayasa Mahkemesinin 25/6/2026 Tarihli ve E: 2025/250, K: 2026/150 Sayılı Kararı",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261130-8.pdf",
+   "bilgi": {
+    "kaynak": "ocr",
+    "sayfa": 11,
+    "okunan": 11
+   },
+   "ozet": {
+    "konular": [
+     "hukuk-yargi"
+    ],
+    "onem": "orta",
+    "tek_cumle": "Mahkeme, gelmeyen tanığa zorla getirme, gider ve para cezası kurallarını iptal etmedi.",
+    "degisiklikler": [
+     {
+      "ne": "Maddenin birinci ve üçüncü cümlelerine yapılan itiraz, gerekçesi açıklanmadığı için esasa girilmeden reddedildi, sadece ikinci cümle incelendi.",
+      "dayanak": "Birinci ve üçüncü cümlelerine yönelik itiraz başvurusunun 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 40. maddesinin (4) numaralı fıkrası gereğince yöntemine uygun olmadığından REDDİNE",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Mazeretsiz gelmeyen tanığın zorla getirilmesi kuralı Anayasa'ya aykırı bulunmadı ve iptal edilmedi.",
+      "dayanak": "Açıklanan nedenlerle kural, Anayasa’nın 13. ve 19. maddelerine aykırı değildir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Gelmeyerek yargılama giderine neden olan tanığın bu giderleri ödemesi kuralı Anayasa'ya aykırı bulunmadı.",
+      "dayanak": "Açıklanan nedenlerle kural, Anayasa’nın 13. ve 35. maddelerine aykırı değildir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "hayir",
+      "dogrulandi": false
+     },
+     {
+      "ne": "Mazeretsiz gelmeyen tanığa beşyüz liraya kadar disiplin para cezası verilmesi kuralı Anayasa'ya aykırı bulunmadı.",
+      "dayanak": "Açıklanan nedenlerle kural, Anayasa’nın 2. maddesine aykırı değildir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "hayir",
+      "dogrulandi": false
+     }
+    ],
+    "kimi_etkiler": "Hukuk davalarında tanık olarak çağrılan kişiler",
+    "yururluk": "",
+    "yururluk_dayanak": "",
+    "eksik_okuma": false
+   }
+  },
+  {
+   "no": 9,
+   "bolum": "MAHKEMESİ KARARLARI",
+   "baslik": "Anayasa Mahkemesinin 16/7/2026 Tarihli ve E: 2025/149, K: 2026/159 Sayılı Kararı",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261130-9.pdf",
+   "bilgi": {
+    "kaynak": "ocr",
+    "sayfa": 31,
+    "okunan": 20
+   },
+   "ozet": {
+    "konular": [
+     "sgk-calisma",
+     "hukuk-yargi"
+    ],
+    "onem": "yuksek",
+    "tek_cumle": "Anayasa Mahkemesi kıdem tazminatı tavanını Anayasa'ya aykırı bulmadı, iptal istemini reddetti.",
+    "degisiklikler": [
+     {
+      "ne": "Kıdem tazminatına tavan koyan kural Anayasa'ya aykırı bulunmadı ve iptal talebi reddedildi.",
+      "dayanak": "Anayasa’ya aykırı olmadığına ve itirazın REDDİNE",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Sözleşmelerle belirlenen yıllık kıdem tazminatı en yüksek devlet memuruna ödenen azami emeklilik ikramiyesini geçemez.",
+      "dayanak": "kıdem tazminatlarının yıllık miktarı, Devlet Memurları Kanununa tabi en yüksek Devlet memuruna",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "4857 sayılı Kanun'a tabi işçiler ve işverenler",
+    "yururluk": "",
+    "yururluk_dayanak": "",
+    "eksik_okuma": true
+   }
+  },
+  {
+   "no": 10,
+   "bolum": "MAHKEMESİ KARARLARI",
+   "baslik": "Anayasa Mahkemesinin 16/7/2026 Tarihli ve E: 2025/153, K: 2026/160 Sayılı Kararı",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261130-10.pdf",
+   "bilgi": {
+    "kaynak": "ocr",
+    "sayfa": 7,
+    "okunan": 7
+   },
+   "ozet": {
+    "konular": [
+     "kamu-personeli",
+     "egitim",
+     "hukuk-yargi"
+    ],
+    "onem": "orta",
+    "tek_cumle": "Anayasa Mahkemesi polis eğitim merkezleri öğrenci şartları ve öğrenciliğin sona ermesine ilişkin ibareleri iptal etti.",
+    "degisiklikler": [
+     {
+      "ne": "Polis meslek eğitim merkezlerinde eğitime alınacak öğrencilerde aranacak şartların yönetmelikle düzenlenmesini öngören ibare Anayasa'ya aykırı bulunarak iptal edildi.",
+      "dayanak": "\"...bu merkezlerde eğitime alınacak öğrencilerde aranacak şartlar,...\" ve \"...öğrenciliğin sona ermesi,...\" ibarelerinin Anayasa’ya aykırı olduklarına ve İPTALLERİNE",
+      "alinti_benzerlik": 1.0,
+      "destek": "hayir",
+      "dogrulandi": false
+     },
+     {
+      "ne": "Öğrenciliğin sona ermesinin yönetmelikle düzenlenmesini öngören ibare Anayasa'ya aykırı bulunarak iptal edildi.",
+      "dayanak": "\"...öğrenciliğin sona ermesi,...\" ibarelerinin Anayasa’ya aykırı olduklarına ve İPTALLERİNE",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "İptal hükümlerinin Resmî Gazete'de yayımlanmasından başlayarak dokuz ay sonra yürürlüğe girmesine karar verildi.",
+      "dayanak": "iptal hükümlerinin kararın Resmî Gazete’de yayımlanmasından başlayarak dokuz ay sonra yürürlüğe girmesi uygun görülmüştür.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "polis meslek eğitim merkezi adayları ve öğrencileri",
+    "yururluk": "KARARIN RESMÎ GAZETE'DE YAYIMLANMASINDAN BAŞLAYARAK DOKUZ AY SONRA YÜRÜRLÜĞE GİRMESİNE",
+    "yururluk_dayanak": "KARARIN RESMÎ GAZETE’DE YAYIMLANMASINDAN BAŞLAYARAK DOKUZ AY SONRA YÜRÜRLÜĞE GİRMESİNE",
+    "eksik_okuma": false,
+    "yururluk_benzerlik": 1.0
+   }
+  },
+  {
+   "no": 11,
+   "bolum": "MAHKEMESİ KARARLARI",
+   "baslik": "Anayasa Mahkemesinin 16/7/2026 Tarihli ve E: 2025/258, K: 2026/161 Sayılı Kararı",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261130-11.pdf",
+   "bilgi": {
+    "kaynak": "ocr",
+    "sayfa": 8,
+    "okunan": 8
+   },
+   "ozet": {
+    "konular": [
+     "hukuk-yargi"
+    ],
+    "onem": "yuksek",
+    "tek_cumle": "Anayasa Mahkemesi ev başkanının küçüğün verdiği zarardan sorumlu olması kuralının iptal istemini reddetti.",
+    "degisiklikler": [
+     {
+      "ne": "Ev başkanının evdeki küçüğün verdiği zarardan sorumlu olduğunu yazan kural aynen duruyor.",
+      "dayanak": "Ev başkanı, ev halkından olan küçüğün, kısıtlının, akıl hastalığı veya akıl zayıflığı bulunan kişinin verdiği zarardan",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Ayırt etme gücü olan küçükler yönünden itiraz, daha önce ret kararı verildiği için reddedildi.",
+      "dayanak": "“Ayırt etme gücüne sahip küçükler” yönünden Anayasa’nın 152. maddesinin dördüncü fıkrası ve 6216 sayılı Kanun’un 41. maddesinin (1) numaralı fıkrası gereğince reddi gerekir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "hayir",
+      "dogrulandi": false
+     },
+     {
+      "ne": "Ayırt etme gücü olmayan küçükler yönünden kural Anayasa'ya aykırı bulunmadı, itiraz reddedildi.",
+      "dayanak": "“Ayırt etme gücüne sahip olmayan küçükler” yönünden Anayasa’ya aykırı olmadığına ve itirazın REDDİNE,",
+      "alinti_benzerlik": 1.0,
+      "destek": "hayir",
+      "dogrulandi": false
+     }
+    ],
+    "kimi_etkiler": "Ev başkanı olanlar, küçükler ve zarara uğrayan üçüncü kişiler",
+    "yururluk": "",
+    "yururluk_dayanak": "",
+    "eksik_okuma": false
+   }
+  },
+  {
+   "no": 12,
+   "bolum": "MAHKEMESİ KARARLARI",
+   "baslik": "Anayasa Mahkemesinin 16/7/2026 Tarihli ve E: 2026/52, K: 2026/163 Sayılı Kararı",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261130-12.pdf",
+   "bilgi": {
+    "kaynak": "ocr",
+    "sayfa": 10,
+    "okunan": 10
+   },
+   "ozet": {
+    "konular": [
+     "hukuk-yargi"
+    ],
+    "onem": "orta",
+    "tek_cumle": "Anayasa Mahkemesi seri muhakemedeki bir ibareyi Anayasa'ya aykırı bulmadı, diğer itirazı yetkisizlikten reddetti.",
+    "degisiklikler": [
+     {
+      "ne": "Savcının talep yazısında belirlenen yaptırım ve 5. ve 6. fıkra uygulandıysa buna dair hususlar ile güvenlik tedbirleri gösterilir.",
+      "dayanak": "Belirlenen yaptırım ile beşinci ve altıncı fıkra uygulanmış ise bunlara ilişkin",
+      "alinti_benzerlik": 1.0,
+      "destek": "hayir",
+      "dogrulandi": false
+     },
+     {
+      "ne": "Bu ibare Anayasa'ya aykırı bulunmadı, itiraz oybirliğiyle reddedildi.",
+      "dayanak": "itirazın REDDİNE 16/7/2026 tarihinde OYBİRLİĞİYLE karar verildi.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "14 numaralı fıkraya yapılan itiraz, bakılan davada bu aşamada uygulanacak kural olmadığı için yetkisizlikten reddedildi.",
+      "dayanak": "itiraz konusu fıkranın bakılmakta olan davada bu aşamada uygulanma imkânı bulunmamaktadır.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "Seri muhakeme usulüyle yargılanan şüpheliler ve bakmakta olan mahkemeler",
+    "yururluk": "",
+    "yururluk_dayanak": "",
+    "eksik_okuma": false
+   }
+  },
+  {
+   "no": 13,
+   "bolum": "MAHKEMESİ KARARLARI",
+   "baslik": "Anayasa Mahkemesinin 16/7/2026 Tarihli ve E: 2026/28, K: 2026/165 Sayılı Kararı",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261130-13.pdf",
+   "bilgi": {
+    "kaynak": "ocr",
+    "sayfa": 7,
+    "okunan": 7
+   },
+   "ozet": {
+    "konular": [
+     "hukuk-yargi",
+     "ticaret-sirket"
+    ],
+    "onem": "orta",
+    "tek_cumle": "Anayasa Mahkemesi, kamu ihalelerinde yüzde 15 koşullu fesih kuralını anayasaya uygun bulup iptal istemini reddetti.",
+    "degisiklikler": [
+     {
+      "ne": "Mahkeme kuralın Anayasaya aykırı olmadığına karar verip iptal istemini reddetti.",
+      "dayanak": "Anayasa’ya aykırı olmadığına ve itirazın REDDİNE 16/7/2026 tarihinde OYBİRLİĞİYLE karar verildi.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "1/1/2022 öncesi TL ile ihale edilen ve işi yüzde 15'e kadar yapılmış devam eden sözleşmeler, yüklenici isterse feshedilip kapatılabiliyor.",
+      "dayanak": "...bu maddenin yürürlüğe girdiği tarih itibarıyla gerçekleşme oranı ilk sözleşme bedelinin yüzde 15’ine kadar olanlar (bu oran dâhil) yüklenicinin başvurusu üzerine feshedilip tasfiye edilir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Daha önce devredilmiş sözleşmeler için bu fesih yoluna başvurulamıyor.",
+      "dayanak": "Geçici 5 inci maddeye göre devredilen sözleşmeler için bu fıkra kapsamında fesih başvurusunda bulunulamaz.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Fesih olursa yükleniciye fesih cezası ve yasağı uygulanmıyor, yatırdığı teminat geri veriliyor.",
+      "dayanak": "Sözleşmenin feshi halinde yüklenici hakkında fesihten kaynaklanan kısıtlama ve yaptırımlar uygulanmaz ve yüklenicinin teminatı iade edilir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Fesih için hazırlanan fesihnamelerden damga vergisi alınmıyor.",
+      "dayanak": "Bu kapsamda düzenlenecek fesihnamelerden damga vergisi alınmaz.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "1/1/2022 öncesi kamu ihalesi almış yükleniciler ve ilgili idareler",
+    "yururluk": "",
+    "yururluk_dayanak": "",
+    "eksik_okuma": false
+   }
+  }
+ ]
+}
