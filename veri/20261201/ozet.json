@@ -1,0 +1,492 @@
+{
+ "tarih": "20261201",
+ "sayi": "33447",
+ "maddeler": [
+  {
+   "no": 1,
+   "bolum": "YÖNETMELİK",
+   "baslik": "Düzce Üniversitesi Süs ve Tıbbi Bitkiler Üretim Uygulama ve Araştırma Merkezi Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261201-1.htm",
+   "bilgi": {
+    "kaynak": "htm",
+    "resim": 0
+   },
+   "ozet": {
+    "konular": [
+     "egitim"
+    ],
+    "onem": "dusuk",
+    "tek_cumle": "Düzce Üniversitesi Süs ve Tıbbi Bitkiler Merkezi'ne Danışma Kurulu eklendi, yönetim yapısı düzenlendi.",
+    "degisiklikler": [
+     {
+      "ne": "Tanımlara Danışma Kurulu eklendi.",
+      "dayanak": "g) Danışma Kurulu: Merkezin Danışma Kurulunu,",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Merkezin organları arasına Danışma Kurulu eklendi.",
+      "dayanak": "c) Danışma Kurulu.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Müdür yardımcılarının en fazla iki kişi olacağı ve üç yıllık süreyle görevlendirileceği düzenlendi.",
+      "dayanak": "en fazla iki kişi Müdürün önerisi üzerine Rektör tarafından üç yıllık süre için müdür yardımcısı olarak görevlendirilir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Yönetim Kurulu'nun beş görevlendirilmiş üye ile birlikte en fazla sekiz üyeden oluşacağı düzenlendi.",
+      "dayanak": "Müdürün önerisi üzerine Rektör tarafından üç yıllık süre için görevlendirilen beş üye ile birlikte en fazla toplam sekiz üyeden oluşur.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Danışma Kurulu'nun en az beş en fazla yedi üyeden oluşacağı ve üç yıllık süreyle görevlendirileceği düzenlendi.",
+      "dayanak": "Müdürün önerisi üzerine Rektör tarafından üç yıllık süre için görevlendirilen en az beş en fazla yedi üyeden oluşur.",
+      "alinti_benzerlik": 1.0,
+      "destek": "hayir",
+      "dogrulandi": false
+     },
+     {
+      "ne": "Danışma Kurulu'na Merkezin faaliyetlerini değerlendirme ve önerilerde bulunma görevleri verildi.",
+      "dayanak": "Merkezin faaliyetlerini değerlendirmek ve faaliyet alanlarıyla ilgili görüş ve önerilerde bulunmak.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "Düzce Üniversitesi öğretim elemanları ve Merkez çalışanları",
+    "yururluk": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+    "yururluk_dayanak": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+    "eksik_okuma": false,
+    "yururluk_benzerlik": 1.0
+   }
+  },
+  {
+   "no": 2,
+   "bolum": "KURUL KARARI",
+   "baslik": "Kamu Kurum ve Kuruluşları Tarafından Yapılan Genel Amaçlı Malî Raporlamanın Kavramsal Çerçevesi",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261201-2.pdf",
+   "bilgi": {
+    "kaynak": "ocr",
+    "sayfa": 43,
+    "okunan": 20
+   },
+   "ozet": {
+    "konular": [
+     "diger"
+    ],
+    "onem": "orta",
+    "tek_cumle": "Kamu kurumlarının mali raporlarının nasıl hazırlanacağını açıklayan kavram çerçevesi yayımlandı.",
+    "degisiklikler": [
+     {
+      "ne": "Bu metin, kamu mali raporları için hazırlanacak muhasebe kurallarına yol gösterecek.",
+      "dayanak": "Bu Kavramsal Çerçeve, kamu kurum ve kuruluşlarının genel amaçlı mali raporlarının hazırlanması ve sunulmasında kullanılan Devlet Muhasebesi Standartları ve bu Standartların uygulamasına ilişkin düzenlemelerin geliştirilmesinde dikkate alınır.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Kamu kurumlarının asıl işi kâr etmek değil, halka hizmet sunmak.",
+      "dayanak": "Genel yönetim kapsamındaki kamu kurum ve kuruluşlarının temel amacı kâr sağlamak veya yatırımcılara özkaynak getirisi sağlamaktan ziyade kamuya hizmet sunmaktır.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Vergi, devletle kişiler arasında kanuna dayanan zorunlu ve karşılıksız ödemedir.",
+      "dayanak": "Vergilendirme, gerçek veya tüzel kişiler ile devlet arasında yasal olarak düzenlenen, zorunlu ve karşılıksız bir işlemdir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Bütçenin nasıl hazırlanıp onaylanıp açıklanacağı anayasaya göre belirlenir.",
+      "dayanak": "Bütçelerin hazırlanması, onaylanması ve kamuoyuyla paylaşılmasının çerçevesi anayasa ile belirlenir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Mali raporların amacı, hesap sorulabilmesi ve karar verilebilmesi için bilgi vermektir.",
+      "dayanak": "Kamu kurum ve kuruluşları tarafından yapılan mali raporlamanın amacı, genel amaçlı mali raporların kullanıcılarına hesap verebilirlik ve karar alma süreçlerinde yardımcı olmak için gerekli bilgilerin sağlanmasıdır.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Raporlardaki bilgide aranan özellikler sayıldı: ilgili ve doğru olma, anlaşılır ve zamanında olma gibi.",
+      "dayanak": "Kamu kurum ve kuruluşlarının genel amaçlı mali raporlarına dâhil olan bilgilerin nitel özellikleri; ilgililik, gerçeğe uygun sunum, anlaşılabilirlik, zamanında sunum, karşılaştırılabilirlik ve doğrulanabilirliktir.",
+      "alinti_benzerlik": 0.973,
+      "destek": "hayir",
+      "dogrulandi": false
+     }
+    ],
+    "kimi_etkiler": "Kamu kurumları, rapor hazırlayanlar, vergi mükellefleri ve hizmet alanlar",
+    "yururluk": "",
+    "yururluk_dayanak": "",
+    "eksik_okuma": true
+   }
+  },
+  {
+   "no": 3,
+   "bolum": "MAHKEMESİ KARARLARI",
+   "baslik": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2025/254, K: 2026/178 Sayılı Kararı",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261201-3.pdf",
+   "bilgi": {
+    "kaynak": "ocr",
+    "sayfa": 8,
+    "okunan": 8
+   },
+   "ozet": {
+    "konular": [
+     "tarim-hayvancilik",
+     "hukuk-yargi"
+    ],
+    "onem": "orta",
+    "tek_cumle": "Anayasa Mahkemesi tarım arazilerinde elbirliği mülkiyetinin paylı mülkiyete dönüşmesi için Bakanlık izni şartını iptal etti.",
+    "degisiklikler": [
+     {
+      "ne": "Eskiden tarım arazilerinde elbirliği mülkiyetinin paylı mülkiyete dönüştürülmesi Bakanlık izni ile yapılıyordu; bu izin şartını getiren ibare iptal edildi.",
+      "dayanak": "“...elbirliği mülkiyetinin paylı mülkiyete dönüştürülmesi....” ibaresinin Anayasa’ya aykırı olduğuna ve İPTALİNE 28/7/2026 tarihinde OYBİRLİĞİYLE karar verildi.",
+      "alinti_benzerlik": 1.0,
+      "destek": "hayir",
+      "dogrulandi": false
+     },
+     {
+      "ne": "İfraz, hisselendirme gibi davada uygulanmayan diğer işlemlere ilişkin itiraz incelenmedi, başvuru reddedildi.",
+      "dayanak": "bu ibarelere yönelik başvurunun Mahkemenin yetkisizliği nedeniyle REDDİNE,",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "Tarım arazisinde elbirliği mülkiyeti olan mirasçılar ve malikler",
+    "yururluk": "",
+    "yururluk_dayanak": "",
+    "eksik_okuma": false
+   }
+  },
+  {
+   "no": 4,
+   "bolum": "MAHKEMESİ KARARLARI",
+   "baslik": "Anayasa Mahkemesinin 8/9/2026 Tarihli ve E: 2026/29, K: 2026/194 Sayılı Kararı",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261201-4.pdf",
+   "bilgi": {
+    "kaynak": "ocr",
+    "sayfa": 3,
+    "okunan": 3
+   },
+   "ozet": {
+    "konular": [
+     "hukuk-yargi",
+     "sgk-calisma"
+    ],
+    "onem": "dusuk",
+    "tek_cumle": "Mahkeme, tutar daha sonra değiştiği için 20.000 lira kuralının iptali isteminde karar vermedi.",
+    "degisiklikler": [
+     {
+      "ne": "İptal davası, 16.881 lira ibaresinin 20.000 lira olarak değiştirilmesine karşı açıldı.",
+      "dayanak": "\"...16.881...\" ibaresinin \"...20.000...\" şeklinde değiştirilmesinin",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "20.000 lira ibaresi daha sonra 23 552 lira olarak değiştirildi.",
+      "dayanak": "\"...20.000...\" ibaresi \"...23 552...\" şeklinde değiştirilmiştir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Mahkeme, konusu kalmadığı için iptal talebi hakkında karar verilmesine yer olmadığına oybirliğiyle karar verdi.",
+      "dayanak": "iptal talebi hakkında KARAR VERİLMESİNE YER OLMADIĞINA 8/9/2026 tarihinde OYBİRLİĞİYLE karar verildi.",
+      "alinti_benzerlik": 1.0,
+      "destek": "hayir",
+      "dogrulandi": false
+     }
+    ],
+    "kimi_etkiler": "Malullük, yaşlılık ve ölüm aylığı alanlar",
+    "yururluk": "2026 yılı Temmuz ödeme döneminden itibaren uygulanmak üzere 31/7/2026 tarihinde yürürlüğe girmiştir.",
+    "yururluk_dayanak": "2026 yılı Temmuz ödeme döneminden itibaren uygulanmak üzere 31/7/2026 tarihinde yürürlüğe girmiştir.",
+    "eksik_okuma": false,
+    "yururluk_benzerlik": 1.0
+   }
+  },
+  {
+   "no": 5,
+   "bolum": "MAHKEMESİ KARARLARI",
+   "baslik": "Anayasa Mahkemesinin 8/9/2026 Tarihli ve E: 2026/47, K: 2026/195 Sayılı Kararı",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261201-5.pdf",
+   "bilgi": {
+    "kaynak": "ocr",
+    "sayfa": 7,
+    "okunan": 7
+   },
+   "ozet": {
+    "konular": [
+     "hukuk-yargi"
+    ],
+    "onem": "orta",
+    "tek_cumle": "Anayasa Mahkemesi, üçüncü kişilerin belge getirmemesinde tanık kurallarının uygulanmasını Anayasa'ya aykırı bulmadı.",
+    "degisiklikler": [
+     {
+      "ne": "221. maddenin 3. fıkrasının ikinci cümlesinin iptal istemi reddedildi, kural değişmeden kaldı.",
+      "dayanak": "12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 221. maddesinin (3) numaralı fıkrasının ikinci cümlesinin Anayasa'ya aykırı olmadığına ve itirazın REDDİNE",
+      "alinti_benzerlik": 1.0,
+      "destek": "hayir",
+      "dogrulandi": false
+     },
+     {
+      "ne": "Belgeyi vermesi gerekenler hakkında tanıklara ilişkin kurallar uygulanmaya devam edecek.",
+      "dayanak": "Belgeyi ibraz veya bu konuda tanıklık yapmak zorunda olanlar hakkında, tanıklara ilişkin hükümler uygulanır.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Belge vermesi gereken kişi, tanıklıktan çekinme nedenleri varsa belgeyi vermekten çekinebilir.",
+      "dayanak": "Belgeyi ibraz zorunda olanlar, tanıklıktan çekinmeye ilişkin hükümlere göre, belgeyi ibrazdan veya bu konudaki tanıklıktan çekinebilirler.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "Hukuk davasında üçüncü kişinin elindeki belgeye dayanan taraflar ve belgeyi elinde tutanlar.",
+    "yururluk": "",
+    "yururluk_dayanak": "",
+    "eksik_okuma": false
+   }
+  },
+  {
+   "no": 6,
+   "bolum": "MAHKEMESİ KARARLARI",
+   "baslik": "Anayasa Mahkemesinin 8/9/2026 Tarihli ve E: 2026/9, K: 2026/197 Sayılı Kararı",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261201-6.pdf",
+   "bilgi": {
+    "kaynak": "ocr",
+    "sayfa": 8,
+    "okunan": 8
+   },
+   "ozet": {
+    "konular": [
+     "hukuk-yargi",
+     "imar-kamulastirma"
+    ],
+    "onem": "orta",
+    "tek_cumle": "Anayasa Mahkemesi, 6 Şubat depremleri hak sahipliği duyuru ve tebligat kurallarının iptal istemini oybirliğiyle reddetti.",
+    "degisiklikler": [
+     {
+      "ne": "Hak sahipliği başvurusu duyurusu, o yerdeki mülki idare amirliği ve AFAD internet sitesinde ilan edilir.",
+      "dayanak": "mahallinde mülki idare amirliğince ve Afet ve Acil Durum Yönetimi Başkanlığı resmî internet sitesinde ilan edilir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "İlandan itibaren iki ay içinde mülki idare amirliklerine, AFAD başvuru merkezlerine yazılı olarak veya e-Devlet üzerinden başvuru yapılabilir.",
+      "dayanak": "ilan tarihinden itibaren iki ay içinde mahallinde mülki idare amirliklerine veya Afet ve Acil Durum Yönetimi Başkanlığınca belirlenen başvuru merkezlerine yazılı olarak ya da e-Devlet Kapısı üzerinden başvuru yapılabileceği belirtilir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "AFAD gerekirse başvurular için en fazla bir ay ek süre verebilir.",
+      "dayanak": "Afet ve Acil Durum Yönetimi Başkanlığı gerektiğinde başvurular için en fazla bir ay ek süre verebilir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "hayir",
+      "dogrulandi": false
+     },
+     {
+      "ne": "Bu kapsamdaki ilanlar, Tebligat Kanunu'na göre yapılmış tebligat yerine geçer.",
+      "dayanak": "Bu fıkra uyarınca yapılacak ilanlar, 11/2/1959 tarihli ve 7201 sayılı Tebligat Kanunu hükümlerine göre yapılmış tebliğ yerine geçer.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Mahkeme bu kuralların Anayasa'ya aykırı olmadığına karar verip iptal istemini reddetti.",
+      "dayanak": "Anayasa'ya aykırı olmadığına ve itirazın REDDİNE,",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "6 Şubat 2023 depremleri nedeniyle afet bölgesi sayılan yerlerde hak sahipliği başvurusu yapacak kişiler",
+    "yururluk": "",
+    "yururluk_dayanak": "",
+    "eksik_okuma": false
+   }
+  },
+  {
+   "no": 7,
+   "bolum": "MAHKEMESİ KARARLARI",
+   "baslik": "Anayasa Mahkemesinin 8/9/2026 Tarihli ve E: 2026/80, K: 2026/202 Sayılı Kararı",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261201-7.pdf",
+   "bilgi": {
+    "kaynak": "ocr",
+    "sayfa": 7,
+    "okunan": 7
+   },
+   "ozet": {
+    "konular": [
+     "hukuk-yargi"
+    ],
+    "onem": "orta",
+    "tek_cumle": "Anayasa Mahkemesi cinsiyet değişikliği izni kurallarına yapılan itirazı reddetti, şartlar aynen kaldı.",
+    "degisiklikler": [
+     {
+      "ne": "Birinci cümleye yapılan itiraz, önceki ret kararının üzerinden 10 yıl geçmediği için incelenmeden reddedildi.",
+      "dayanak": "on yıl geçmedikçe aynı kanun hükmünün Anayasaya aykırılığı iddiasıyla tekrar başvuruda bulunulamaz.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "İkinci cümledeki izin şartlarının Anayasa'ya aykırı olmadığına karar verilip itiraz reddedildi.",
+      "dayanak": "B. İkinci cümlesinin Anayasa'ya aykırı olmadığına ve itirazın REDDİNE.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Cinsiyet değişikliği izni için 18 yaşını doldurma ve evli olmama şartı aynen kaldı.",
+      "dayanak": "istem sahibinin onsekiz yaşını doldurmuş bulunması ve evli olmaması",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Transseksüel yapı ve ruh sağlığı zorunluluğunun sağlık kurulu raporuyla belgelenmesi şartı aynen kaldı.",
+      "dayanak": "bir eğitim ve araştırma hastanesinden alınacak resmî sağlık kurulu raporuyla belgelemesi şarttır.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "Cinsiyet değişikliği izni talep eden kişiler",
+    "yururluk": "",
+    "yururluk_dayanak": "",
+    "eksik_okuma": false
+   }
+  },
+  {
+   "no": 8,
+   "bolum": "MAHKEMESİ KARARLARI",
+   "baslik": "Anayasa Mahkemesinin 29/9/2026 Tarihli ve E: 2026/62, K: 2026/211 Sayılı Kararı",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261201-8.pdf",
+   "bilgi": {
+    "kaynak": "ocr",
+    "sayfa": 5,
+    "okunan": 5
+   },
+   "ozet": {
+    "konular": [
+     "ticaret-sirket",
+     "hukuk-yargi"
+    ],
+    "onem": "orta",
+    "tek_cumle": "Anayasa Mahkemesi, çağrısı usulsüz genel kurul kararına pay sahiplerinin açtığı iptal davası kuralını Anayasa'ya uygun buldu.",
+    "degisiklikler": [
+     {
+      "ne": "Pay sahipleri, toplantıda olsun olmasın ve olumsuz oy kullanmış olsun olmasın, çağrı usulsüz yapıldıysa iptal davası açabilir.",
+      "dayanak": "Toplantıda hazır bulunsun veya bulunmasın, olumsuz oy kullanmış olsun ya da olmasın: çağrının usulüne göre yapılmadığını",
+      "alinti_benzerlik": 1.0,
+      "destek": "hayir",
+      "dogrulandi": false
+     },
+     {
+      "ne": "Mahkeme bu kuralı Anayasa'ya aykırı bulmadı ve iptal istemini oybirliğiyle reddetti.",
+      "dayanak": "Anayasa'ya aykırı olmadığına ve itirazın REDDİNE 29/9/2026 tarihinde OYBİRLİĞİYLE karar verildi.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "Anonim şirket pay sahipleri",
+    "yururluk": "",
+    "yururluk_dayanak": "",
+    "eksik_okuma": false
+   }
+  },
+  {
+   "no": 9,
+   "bolum": "MAHKEMESİ KARARLARI",
+   "baslik": "Anayasa Mahkemesinin 21/10/2026 Tarihli ve E: 2026/163, K: 2026/234 Sayılı Kararı",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261201-9.pdf",
+   "bilgi": {
+    "kaynak": "ocr",
+    "sayfa": 4,
+    "okunan": 4
+   },
+   "ozet": {
+    "konular": [
+     "hukuk-yargi",
+     "egitim"
+    ],
+    "onem": "orta",
+    "tek_cumle": "Anayasa Mahkemesi, polis eğitim merkezi öğrencilerinin disiplin kurallarının yönetmeliğe bırakılmasını Anayasa'ya aykırı bularak iptal etti.",
+    "degisiklikler": [
+     {
+      "ne": "3201 sayılı Kanun ek 24. madde yedinci fıkradaki 'disiplin' ibaresi Anayasa'ya aykırı bulunarak iptal edildi.",
+      "dayanak": "ek 24. maddenin yedinci fıkrasında yer alan “...disiplin...” ibaresinin Anayasa’ya aykırı olduğuna ve İPTALİNE",
+      "alinti_benzerlik": 1.0,
+      "destek": "hayir",
+      "dogrulandi": false
+     }
+    ],
+    "kimi_etkiler": "Polis meslek eğitim merkezlerinde eğitim alan öğrenciler",
+    "yururluk": "KARARIN RESMİ GAZETE’DE YAYIMLANMASINDAN BAŞLAYARAK DOKUZ AY SONRA YÜRÜRLÜĞE GİRMESİNE",
+    "yururluk_dayanak": "KARARIN RESMİ GAZETE’DE YAYIMLANMASINDAN BAŞLAYARAK DOKUZ AY SONRA YÜRÜRLÜĞE GİRMESİNE",
+    "eksik_okuma": false,
+    "yururluk_benzerlik": 1.0
+   }
+  },
+  {
+   "no": 10,
+   "bolum": "KARARLARI",
+   "baslik": "Yargıtay 9. Hukuk Dairesine Ait Kararlar",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261201-10.pdf",
+   "bilgi": {
+    "kaynak": "ocr",
+    "sayfa": 5,
+    "okunan": 5
+   },
+   "ozet": {
+    "konular": [
+     "sgk-calisma",
+     "hukuk-yargi"
+    ],
+    "onem": "orta",
+    "tek_cumle": "Yargıtay, TYP çalışanlarının ilave tediye alabileceğini ve cezaevine giren işçinin kıdem tazminatı alabileceğini belirtti.",
+    "degisiklikler": [
+     {
+      "ne": "Toplum Yararına Programda çalışanlar işçi sayıldı, ilave tediye ücretine hak kazanacakları belirtildi.",
+      "dayanak": "Toplum Yararına Program kapsamında çalışan kişilerin işçi niteliğinde olduğu yönünde gelişmiştir",
+      "alinti_benzerlik": 1.0,
+      "destek": "hayir",
+      "dogrulandi": false
+     },
+     {
+      "ne": "Kesinleşmiş hapis cezası için cezaevine giren işçinin devamsızlıktan atılması haksız sayıldı, kıdem tazminatı alacağı belirtildi.",
+      "dayanak": "Davacı işçinin haksız fesih nedeniyle kıdem tazminatına hak kazandığının kabulü gerekir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "TYP çalışanları, cezaevine giren işçiler ve işverenler",
+    "yururluk": "",
+    "yururluk_dayanak": "",
+    "eksik_okuma": false
+   }
+  }
+ ]
+}
