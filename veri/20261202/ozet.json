@@ -1,0 +1,386 @@
+{
+ "tarih": "20261202",
+ "sayi": "33448",
+ "maddeler": [
+  {
+   "no": 1,
+   "bolum": "YÖNETMELİK",
+   "baslik": "Kastamonu Üniversitesi Uzaktan Eğitim Uygulama ve Araştırma Merkezi Yönetmeliği",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261202-1.htm",
+   "bilgi": {
+    "kaynak": "htm",
+    "resim": 0
+   },
+   "ozet": {
+    "konular": [
+     "egitim"
+    ],
+    "onem": "dusuk",
+    "tek_cumle": "Kastamonu Üniversitesi uzaktan eğitim merkezinin amaçları, faaliyetleri ve yönetimi yeniden düzenlendi.",
+    "degisiklikler": [
+     {
+      "ne": "Merkez, üniversitedeki uzaktan derslerin Öğrenme Yönetim Sistemi üzerinden yürütülmesini sağlayacak.",
+      "dayanak": "Üniversitede bilgi ve iletişim teknolojilerine dayalı olarak yürütülen ön lisans, lisans ve lisansüstü düzeydeki uzaktan öğretim programlarında yer alan derslerin Öğrenme Yönetim Sistemi üzerinden yürütülmesini sağlamak.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Merkez kurs, seminer, sertifika programı ve konferanslar planlayıp yürütebilecek.",
+      "dayanak": "mikro-yeterlik uygulamaları, kurs, seminer, sertifika programları ve konferanslar planlamak ve yürütmek.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Merkezin yönetim organları Müdür, Yönetim Kurulu ve Danışma Kurulu olarak belirlendi.",
+      "dayanak": "Merkezin yönetim organları şunlardır: a) Müdür. b) Yönetim Kurulu. c) Danışma Kurulu.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Müdür, Rektör tarafından üç yıl süreyle görevlendirilecek.",
+      "dayanak": "Rektör tarafından üç yıl süre için görevlendirilir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "2013 tarihli eski merkez yönetmeliği yürürlükten kaldırıldı.",
+      "dayanak": "11/7/2013 tarihli ve 28704 sayılı Resmî Gazete’de yayımlanan Kastamonu Üniversitesi Uzaktan Eğitim Uygulama ve Araştırma Merkezi Yönetmeliği yürürlükten kaldırılmıştır.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "Kastamonu Üniversitesi öğrencileri, öğretim elemanları ve merkez görevlileri",
+    "yururluk": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+    "yururluk_dayanak": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+    "eksik_okuma": false,
+    "yururluk_benzerlik": 1.0
+   }
+  },
+  {
+   "no": 2,
+   "bolum": "MAHKEMESİ KARARLARI",
+   "baslik": "Anayasa Mahkemesinin 13/5/2026 Tarihli ve E: 2025/164, K: 2026/105 Sayılı Kararı",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261202-2.pdf",
+   "bilgi": {
+    "kaynak": "ocr",
+    "sayfa": 14,
+    "okunan": 14
+   },
+   "ozet": {
+    "konular": [
+     "imar-kamulastirma",
+     "hukuk-yargi"
+    ],
+    "onem": "orta",
+    "tek_cumle": "Anayasa Mahkemesi kamulaştırmasız el atmada idare mallarının haczedilemeyeceği kuralını iptal etti.",
+    "degisiklikler": [
+     {
+      "ne": "Kamulaştırmasız el atmadan doğan bedelin tahsili için idarelerin mal, hak ve alacaklarına haciz konulamayacağını söyleyen kural iptal edildi.",
+      "dayanak": "Bu madde uyarınca ödenecek olan bedelin tahsili sebebiyle idarelerin mal, hak ve alacakları haczedilemez.",
+      "alinti_benzerlik": 1.0,
+      "destek": "hayir",
+      "dogrulandi": false
+     }
+    ],
+    "kimi_etkiler": "1956-1983 arası kamulaştırmasız el atmadan alacağı olan taşınmaz sahipleri ve ilgili idareler",
+    "yururluk": "iptal hükmünün kararın Resmî Gazete'de yayımlanmasından başlayarak dokuz ay sonra yürürlüğe girmesi uygun görülmüştür.",
+    "yururluk_dayanak": "iptal hükmünün kararın Resmî Gazete'de yayımlanmasından başlayarak dokuz ay sonra yürürlüğe girmesi uygun görülmüştür.",
+    "eksik_okuma": false,
+    "yururluk_benzerlik": 1.0
+   }
+  },
+  {
+   "no": 3,
+   "bolum": "MAHKEMESİ KARARLARI",
+   "baslik": "Anayasa Mahkemesinin 25/6/2026 Tarihli ve E: 2026/15, K: 2026/144 Sayılı Kararı",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261202-3.pdf",
+   "bilgi": {
+    "kaynak": "ocr",
+    "sayfa": 21,
+    "okunan": 20
+   },
+   "ozet": {
+    "konular": [
+     "sgk-calisma",
+     "hukuk-yargi"
+    ],
+    "onem": "orta",
+    "tek_cumle": "Anayasa Mahkemesi, rödovanslı madende iş hukuku sorumluluğunun rödovansçıya ait olmasını Anayasaya uygun buldu.",
+    "degisiklikler": [
+     {
+      "ne": "Rödovansla işletilen madende İş Kanunu ve iş sağlığı güvenliğinden doğan hukuki sorumluluk rödovansçıya aittir, ruhsat sahibi otomatik sorumlu olmaz.",
+      "dayanak": "bu alanlarda yapılacak madencilik faaliyetlerinden doğacak İş Kanunu, iş sağlığı ve güvenliği ile ilgili idari, mali ve hukuki sorumluluklar rödovansçıya aittir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Ruhsat sahibinin Maden Kanunundan doğan sorumlulukları devam eder.",
+      "dayanak": "Ancak bu durum ruhsat sahibinin Maden Kanunundan doğan sorumluluklarını ortadan kaldırmaz.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Mahkeme hukuki sorumluluğa ilişkin ibareyi Anayasaya aykırı bulmadı ve iptal istemini reddetti.",
+      "dayanak": "“...ve hukuki...” ibaresinin Anayasa’ya aykırı olmadığına ve itirazın REDDİNE",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Sözleşme gerçekte rödovans değil muvazaalı iş ilişkisi ise işçi alacağını ruhsat sahibinden de isteyebilir.",
+      "dayanak": "rödövans sözleşmenin tarafları arasında muvazaa bulunduğu durumlarda rödövansçının işçilerinin alacaklarını ruhsat sahibinden de talep etmeleri mümkündür.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "Rödovansla işletilen madenlerde çalışan işçiler, ruhsat sahipleri ve rödovansçılar",
+    "yururluk": "",
+    "yururluk_dayanak": "",
+    "eksik_okuma": true
+   }
+  },
+  {
+   "no": 4,
+   "bolum": "MAHKEMESİ KARARLARI",
+   "baslik": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2026/64, K: 2026/180 Sayılı Kararı",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261202-4.pdf",
+   "bilgi": {
+    "kaynak": "ocr",
+    "sayfa": 7,
+    "okunan": 7
+   },
+   "ozet": {
+    "konular": [
+     "finans-banka",
+     "hukuk-yargi"
+    ],
+    "onem": "orta",
+    "tek_cumle": "Anayasa Mahkemesi, tasfiye edilen tasarruf finansman şirketleri için ödenen paraların şirket sahiplerinden alınmasına izin veren ibareleri iptal etti.",
+    "degisiklikler": [
+     {
+      "ne": "Geçici 9. maddenin 3. fıkrasındaki sahiplerinden ve sahiplerinin ibareleri iptal edildi.",
+      "dayanak": "\"...sahiplerinden ve/veya...\" ve \"...ya da sahiplerinin...\" ibarelerinin Anayasa'ya aykırı olduklarına ve İPTALLERİNE",
+      "alinti_benzerlik": 1.0,
+      "destek": "hayir",
+      "dogrulandi": false
+     }
+    ],
+    "kimi_etkiler": "Tasfiyesine karar verilen tasarruf finansman şirketlerinin sahipleri ve Tasarruf Mevduatı Sigorta Fonu",
+    "yururluk": "",
+    "yururluk_dayanak": "",
+    "eksik_okuma": false
+   }
+  },
+  {
+   "no": 5,
+   "bolum": "MAHKEMESİ KARARLARI",
+   "baslik": "Anayasa Mahkemesinin 8/9/2026 Tarihli ve E: 2025/7, K: 2026/196 Sayılı Kararı",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261202-5.pdf",
+   "bilgi": {
+    "kaynak": "ocr",
+    "sayfa": 6,
+    "okunan": 6
+   },
+   "ozet": {
+    "konular": [
+     "hukuk-yargi"
+    ],
+    "onem": "orta",
+    "tek_cumle": "Anayasa Mahkemesi, akıl hastalığı nedeniyle kısıtlamada sağlık kurulu raporu şartını Anayasa'ya aykırı bulmadı ve iptal istemini reddetti.",
+    "degisiklikler": [
+     {
+      "ne": "Mahkeme, 4721 sayılı Kanun'un 409. maddesinin ikinci fıkrasının birinci cümlesinin iptal istemini reddetti, kural yürürlükte kaldı.",
+      "dayanak": "22/11/2001 tarihli ve 4721 sayılı Türk Medeni Kanunu'nun 409. maddesinin ikinci fıkrasının birinci cümlesinin Anayasa'ya aykırı olmadığına ve itirazın REDDİNE",
+      "alinti_benzerlik": 1.0,
+      "destek": "hayir",
+      "dogrulandi": false
+     },
+     {
+      "ne": "Akıl hastalığı veya akıl zayıflığı nedeniyle kısıtlama kararı ancak resmi sağlık kurulu raporuyla verilebilir.",
+      "dayanak": "Akıl hastalığı veya akıl zayıflığı sebebiyle kısıtlamaya ancak resmî sağlık kurulu raporu üzerine karar verilir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Raporun alınması için gerekirse kişi hekim ön raporuyla en fazla yirmi gün sağlık kuruluşuna yerleştirilebilir.",
+      "dayanak": "gerektiğinde kişinin hekim ön raporu üzerine en fazla yirmi gün süreyle sağlık kuruluşuna yerleştirilebileceği belirtilmiştir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Yerleştirme kararına karşı bildirimden itibaren on gün içinde denetim makamına itiraz edilebilir.",
+      "dayanak": "ilgilinin veya yakınlarının bu karara karşı bildirimden itibaren on gün içinde denetim makamına itiraz edebileceği",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "Akıl hastalığı veya akıl zayıflığı nedeniyle vesayet davası açılan kişiler ve bu davalara bakan mahkemeler",
+    "yururluk": "",
+    "yururluk_dayanak": "",
+    "eksik_okuma": false
+   }
+  },
+  {
+   "no": 6,
+   "bolum": "MAHKEMESİ KARARLARI",
+   "baslik": "Anayasa Mahkemesinin 21/10/2026 Tarihli ve E: 2026/157, K: 2026/230 Sayılı Kararı",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261202-6.pdf",
+   "bilgi": {
+    "kaynak": "ocr",
+    "sayfa": 6,
+    "okunan": 6
+   },
+   "ozet": {
+    "konular": [
+     "hukuk-yargi"
+    ],
+    "onem": "orta",
+    "tek_cumle": "Anayasa Mahkemesi farklı mahkemelerdeki bağlantılı davaların birleştirilememesi kuralını Anayasa'ya aykırı bulmadı.",
+    "degisiklikler": [
+     {
+      "ne": "Aynı yerdeki aynı tür mahkemelerde açılmış bağlantılı davalar ilk açılan davanın mahkemesinde birleştirilebilir.",
+      "dayanak": "Aynı yargı çevresinde yer alan aynı düzey ve sıfattaki hukuk mahkemelerinde açılmış davalar",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Mahkeme bu sözün incelemesini sadece ilk derece mahkemeleri için yaptı.",
+      "dayanak": "Esasına ilişkin incelemenin “ilk derece mahkemeleri” yönünden yapılmasına,",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Aynı düzey ve sıfattaki sözünün iptal istemi reddedildi, kural Anayasa'ya aykırı bulunmadı.",
+      "dayanak": "“ilk derece mahkemeleri” yönünden Anayasa’ya aykırı olmadığına ve itirazın REDDİNE,",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "Bağlantılı davası olan taraflar ve ilk derece hukuk mahkemeleri",
+    "yururluk": "",
+    "yururluk_dayanak": "",
+    "eksik_okuma": false
+   }
+  },
+  {
+   "no": 7,
+   "bolum": "MAHKEMESİ KARARLARI",
+   "baslik": "Anayasa Mahkemesinin 21/10/2026 Tarihli ve E: 2026/119, K: 2026/233 Sayılı Kararı",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261202-7.pdf",
+   "bilgi": {
+    "kaynak": "ocr",
+    "sayfa": 3,
+    "okunan": 3
+   },
+   "ozet": {
+    "konular": [
+     "sgk-calisma",
+     "hukuk-yargi"
+    ],
+    "onem": "dusuk",
+    "tek_cumle": "Anayasa Mahkemesi, Konseye ilişkin kuralın davada uygulanamayacağına karar verip başvuruyu oybirliğiyle reddetti.",
+    "degisiklikler": [
+     {
+      "ne": "İtiraz edilen kural, mevzuatta Konseye yapılan atıfların Cumhurbaşkanınca belirlenen kurul veya merciye yapılmış sayılacağını söylüyor.",
+      "dayanak": "(1) Mevzuatta Ulusal İş Sağlığı ve Güvenliği Konseyine yapılmış olan atıflar, Cumhurbaşkanınca belirlenen kurul veya merciye yapılmış sayılır.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Mahkeme, kuralın bakılan davada uygulanma imkânı olmadığını belirterek başvuruyu yetkisizlikten reddetti, iptal incelemesi yapmadı.",
+      "dayanak": "başvurunun Mahkemenin yetkisizliği nedeniyle REDDİNE 21/10/2026 tarihinde OYBİRLİĞİYLE karar verildi.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "2025/11 sayılı Genelgenin iptali davasının tarafları",
+    "yururluk": "",
+    "yururluk_dayanak": "",
+    "eksik_okuma": false
+   }
+  },
+  {
+   "no": 8,
+   "bolum": "MAHKEMESİ KARARLARI",
+   "baslik": "Anayasa Mahkemesinin 12/5/2026 Tarihli ve 2021/55302 Başvuru Numaralı Kararı",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261202-8.pdf",
+   "bilgi": {
+    "kaynak": "ocr",
+    "sayfa": 19,
+    "okunan": 19
+   },
+   "ozet": {
+    "konular": [
+     "imar-kamulastirma",
+     "hukuk-yargi"
+    ],
+    "onem": "dusuk",
+    "tek_cumle": "Akyurt'taki riskli alan ilanına karşı geç açılan dava süre aşımından reddedilince hak sahipleri Anayasa Mahkemesi'ne başvurdu.",
+    "degisiklikler": [
+     {
+      "ne": "Başvuru, riskli alan ilanına karşı açılan davanın süre aşımından reddedilmesi nedeniyle mahkemeye erişim hakkının ihlal edildiği iddiasıdır.",
+      "dayanak": "Başvuru, riskli alan ilan etme işleminin Resmî Gazete'de ilanen tebliğ edilmesi üzerine öğrenme tarihi esas alınarak açılan davanın süre aşımı yönünden reddi nedeniyle mahkemeye erişim hakkının ihlal edildiği iddiasına ilişkindir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Uyuşmazlık konusu alan Ankara Akyurt'ta Atatürk, Beyazıt ve Yıldırım Mahallelerini kapsıyor.",
+      "dayanak": "Ankara'nın Akyurt ilçesi sınırları içinde yer alan ve karar eki kroki ile listede sınır ve koordinatları gösterilen Atatürk, Beyazıt ve Yıldırım Mahallelerini kapsayan alan",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Riskli alan ilanı 4/3/2020 tarihli Resmî Gazete'de yayımlanarak yürürlüğe girdi.",
+      "dayanak": "Riskli alan ilanına ilişkin işlem 4/3/2020 tarihli ve 31058 sayılı Resmî Gazete'de yayımlanarak yürürlüğe girmiştir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "İdare başvuruculara ayrıca tebligat yapmadı.",
+      "dayanak": "İşleme yönelik olarak başvuruculara ayrıca bir tebligat yapılmamış,",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Danıştay 7/4/2021'de davayı süre aşımı nedeniyle reddetti.",
+      "dayanak": "Dairece 7/4/2021 tarihinde davanın süre aşımı nedeniyle reddine karar verilmiştir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Kanuna göre riskli alan kararına karşı Resmî Gazete'de yayım tarihinden itibaren dava açılabilir.",
+      "dayanak": "Riskli alan kararına karşı Resmî Gazete'de yayımı tarihinden itibaren dava açılabilir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "Ankara Akyurt'taki ilgili mahallelerde taşınmazı olan başvurucular",
+    "yururluk": "",
+    "yururluk_dayanak": "",
+    "eksik_okuma": true
+   }
+  }
+ ]
+}
