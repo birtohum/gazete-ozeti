@@ -1,0 +1,1879 @@
+{
+ "tarih": "20261203",
+ "sayi": "33449",
+ "maddeler": [
+  {
+   "no": 1,
+   "bolum": "YÖNETMELİK",
+   "baslik": "Demiroğlu Bilim Üniversitesi Lisansüstü Eğitim-Öğretim ve Sınav Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203-1.htm",
+   "bilgi": {
+    "kaynak": "htm",
+    "resim": 0
+   },
+   "ozet": {
+    "konular": [
+     "egitim"
+    ],
+    "onem": "dusuk",
+    "tek_cumle": "Demiroğlu Bilim Üniversitesi lisansüstü kontenjan ve başvuru ilan kuralları ile belge kabulü yeniden düzenlendi.",
+    "degisiklikler": [
+     {
+      "ne": "Lisansüstü kontenjanlar anabilim dalı önerisiyle Enstitü Kurulu kararıyla Senatoya sunulur.",
+      "dayanak": "Lisansüstü programlara alınacak öğrenci kontenjanları; anabilim dalının önerisi üzerine Enstitü Kurulu tarafından karara bağlanarak, onaylanmak üzere Senatoya sunulur.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Başvuru belgeleri, başvuru ve sınav tarihleri ve diğer koşullar Rektörlük tarafından ilan edilir.",
+      "dayanak": "Kontenjanlara başvuru için istenen belgeler, başvuru ve sınav tarihleri ile diğer koşullar Rektörlükçe ilan edilir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Başvuruda istenen belgelerin aslı veya onaylı örneği kabul edilir.",
+      "dayanak": "İstenen belgelerin aslı veya onaylı örneği kabul edilir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "Demiroğlu Bilim Üniversitesi lisansüstü programlarına başvuracak kişiler",
+    "yururluk": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+    "yururluk_dayanak": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+    "eksik_okuma": false,
+    "yururluk_benzerlik": 1.0
+   }
+  },
+  {
+   "no": 2,
+   "bolum": "GENELGE",
+   "baslik": "II. Engelli Hakları Ulusal Eylem Planı (2026-2030) ile İlgili 2026/14 Sayılı Cumhurbaşkanlığı Genelgesi",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203-2.pdf",
+   "bilgi": {
+    "kaynak": "ocr",
+    "sayfa": 1,
+    "okunan": 1
+   },
+   "ozet": {
+    "konular": [
+     "diger"
+    ],
+    "onem": "yuksek",
+    "tek_cumle": "2026-2030 Engelli Hakları Eylem Planı bakanlık sitesinde yayımlanacak ve sorumlu kurumlarca uygulanacak.",
+    "degisiklikler": [
+     {
+      "ne": "2026-2030 dönemini kapsayan II. Engelli Hakları Ulusal Eylem Planı hazırlandı ve Bakanlığın internet sitesinde yayımlanacak.",
+      "dayanak": "“II. Engelli Hakları Ulusal Eylem Planı (2026-2030)” Bakanlığın resmî internet adresinde (www.aile.gov.tr) yayımlanacaktır.",
+      "alinti_benzerlik": 1.0,
+      "destek": "hayir",
+      "dogrulandi": false
+     },
+     {
+      "ne": "Plan, engellilerin haklardan tam ve eşit yararlanması ve toplumsal katılıma yönelik somut faaliyetler içeriyor.",
+      "dayanak": "Mezkûr Eylem Planı ile engelli bireylerin hak ve özgürlüklerden tam ve eşit yararlanmalarına, toplumsal yaşama etkin katılımlarına, bağımsız yaşamlarının ve fırsat eşitliğinin güçlendirilmesine yönelik somut ve bütüncül faaliyetler belirlenmiştir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Plandaki faaliyetleri sorumlu kurumlar yürütecek ve kurumlar iş birliği ve koordinasyon içinde çalışacak.",
+      "dayanak": "sorumlu kurum ve kuruluşlar tarafından etkin şekilde yürütülmesi, uygulama süreçlerinin ilgili kurum ve kuruluşlar arasında iş birliği ve koordinasyon içerisinde gerçekleştirilmesi",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "Engelli bireyler ile sorumlu kamu kurum ve kuruluşları",
+    "yururluk": "",
+    "yururluk_dayanak": "",
+    "eksik_okuma": false
+   }
+  },
+  {
+   "no": 3,
+   "bolum": "TEBLİĞLER",
+   "baslik": "Atıkların Karayolunda Taşınmasına İlişkin Tebliğde Değişiklik Yapılmasına Dair Tebliğ",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203-3.htm",
+   "bilgi": {
+    "kaynak": "htm",
+    "resim": 0
+   },
+   "ozet": {
+    "konular": [
+     "cevre"
+    ],
+    "onem": "orta",
+    "tek_cumle": "Atık taşıma tebliğinin 14. maddesindeki bir cümle yürürlükten kaldırıldı.",
+    "degisiklikler": [
+     {
+      "ne": "Atıkların Karayolunda Taşınmasına İlişkin Tebliğin 14 üncü maddesinin birinci fıkrasının (a) bendinin ilk cümlesi kaldırıldı.",
+      "dayanak": "14 üncü maddesinin birinci fıkrasının (a) bendinin ilk cümlesi yürürlükten kaldırılmıştır.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "Atıkların karayolunda taşınması işine tabi olanlar",
+    "yururluk": "Bu Tebliğ yayımı tarihinde yürürlüğe girer.",
+    "yururluk_dayanak": "Bu Tebliğ yayımı tarihinde yürürlüğe girer.",
+    "eksik_okuma": false,
+    "yururluk_benzerlik": 1.0
+   }
+  },
+  {
+   "no": 4,
+   "bolum": "TEBLİĞLER",
+   "baslik": "Tahsilat Genel Tebliği (Seri:B Sıra No:21)",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203-4.htm",
+   "bilgi": {
+    "kaynak": "htm",
+    "resim": 0
+   },
+   "ozet": {
+    "konular": [
+     "vergi"
+    ],
+    "onem": "yuksek",
+    "tek_cumle": "Vadesi 30 Kasım 2026'ya kadar gelmiş ödenmemiş vergi borçlarına yüzde 18 faizle taksit imkanı getirildi.",
+    "degisiklikler": [
+     {
+      "ne": "30 Kasım 2026 dahil vadesi gelip tebliğ yayımına kadar ödenmemiş vergi dairesi alacakları kapsama girer.",
+      "dayanak": "30/11/2026 tarihi itibarıyla (bu tarih dahil) vadesi geldiği halde bu Tebliğin yayımı tarihine kadar ödenmemiş olan",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Özel tüketim vergisi, banka sigorta vergisi ve 2026 geçici vergisi kapsam dışındadır.",
+      "dayanak": "Özel tüketim vergisi, banka ve sigorta muameleleri vergisi ve 2026 yılı gelir veya kurumlar vergisine mahsup edilecek geçici vergi",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Yararlanmak için 5 Şubat 2027 dahil tarihe kadar dilekçeyle başvurmak gerekir.",
+      "dayanak": "Borçluların bu Tebliğ ile şartları belirlenen tecil ve taksitlendirmeden yararlanabilmeleri için 5/2/2027 tarihine kadar",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Tecil edilen borçlara yıllık yüzde 18 tecil faizi uygulanır.",
+      "dayanak": "Bu Tebliğ kapsamında tecil edilen borçlara yıllık %18 oranında tecil faizi uygulanacaktır.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Katma değer vergisi borçları 36 eşit taksitte ödenir, ilk taksit Şubat 2027'de başlar.",
+      "dayanak": "Katma değer vergisi ile bu vergiye ilişkin vergi ziyaı cezası, gecikme faizi ve gecikme zammı ve bu verginin beyannamesine dair damga vergisi ile gecikme zamları 36 eşit taksitte ödenecektir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "hayir",
+      "dogrulandi": false
+     },
+     {
+      "ne": "Bir takvim yılında en fazla iki taksitin geç veya eksik ödenmesi ihlal sayılmaz.",
+      "dayanak": "bir takvim yılında en fazla iki taksitin süresinde ödenmemesi veya eksik ödenmesi ihlal sebebi sayılmayacaktır.",
+      "alinti_benzerlik": 1.0,
+      "destek": "hayir",
+      "dogrulandi": false
+     }
+    ],
+    "kimi_etkiler": "Vergi dairesine ödenmemiş borcu olan borçlular",
+    "yururluk": "Bu Tebliğ yayımı tarihinde yürürlüğe girer.",
+    "yururluk_dayanak": "Bu Tebliğ yayımı tarihinde yürürlüğe girer.",
+    "eksik_okuma": false,
+    "yururluk_benzerlik": 1.0
+   }
+  },
+  {
+   "no": 5,
+   "bolum": "KARARLARI",
+   "baslik": "Anayasa Mahkemesinin 13/5/2026 Tarihli ve E: 2025/23 (Siyasi Parti Mali Denetimi), K: 2026/64 Sayılı Kararı",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203-5.pdf",
+   "bilgi": {
+    "kaynak": "ocr",
+    "sayfa": 3,
+    "okunan": 3
+   },
+   "ozet": {
+    "konular": [
+     "hukuk-yargi"
+    ],
+    "onem": "dusuk",
+    "tek_cumle": "Anayasa Mahkemesi, İşçinin Kendi Partisinin 2025 hesabını kabul etmedi ve suç duyurusu kararı verdi.",
+    "degisiklikler": [
+     {
+      "ne": "Parti 16/2/2025 tarihli kongrede kapanma kararı aldı.",
+      "dayanak": "16/2/2025 tarihli kongrede Partinin kapanma kararı aldığı anlaşılmıştır.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Kapanma kararı, 1/1/2025 ile 16/2/2025 arası hesaplara ait bilgi ve belgeleri gönderme zorunluluğunu ortadan kaldırmıyor.",
+      "dayanak": "16/2/2025 tarihli parti kongresinde kapanma kararı alınması Partinin 1/1/2025 ile 16/2/2025 tarihleri arasındaki hesap ve işlemlerine ait bilgi ve belgelerin doğru, tam ve zamanında gönderilmesi zorunluluğunu ortadan kaldırmamaktadır.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Genel merkez hesabı denetlenemediği için Partinin 2025 yılı hesabı kabul edilmedi.",
+      "dayanak": "Parti Genel Merkez hesabının denetimi gerçekleştirilemediğinden Partinin 2025 yılı hesabının 22/4/1983 tarihli ve 2820 sayılı Siyasi Partiler Kanunu uyarınca kabul edilmesinin mümkün olmadığına,",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Mahkeme, yasal işlem için Ankara Cumhuriyet Başsavcılığına suç duyurusunda bulunulmasına karar verdi.",
+      "dayanak": "2820 sayılı Kanun’un 111. maddesinin birinci fıkrasının (c) bendi uyarınca yasal işlem yapılması için Ankara Cumhuriyet Başsavcılığına suç duyurusunda bulunulmasına,",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "İşçinin Kendi Partisi ve parti sorumluları",
+    "yururluk": "",
+    "yururluk_dayanak": "",
+    "eksik_okuma": false
+   }
+  },
+  {
+   "no": 6,
+   "bolum": "KARARLARI",
+   "baslik": "Anayasa Mahkemesinin 13/5/2026 Tarihli ve E: 2025/99 (Siyasi Parti Mali Denetimi), K: 2026/65 Sayılı Kararı",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203-6.pdf",
+   "bilgi": {
+    "kaynak": "ocr",
+    "sayfa": 2,
+    "okunan": 2
+   },
+   "ozet": {
+    "konular": [
+     "hukuk-yargi"
+    ],
+    "onem": "dusuk",
+    "tek_cumle": "Anayasa Mahkemesi, Milli Kalkınma Partisinin 2024 hesabını kabul etmedi ve suç duyurusu kararı verdi.",
+    "degisiklikler": [
+     {
+      "ne": "Parti 2024 yılına ait istenen belgelerin hiçbirini dosyaya koymadı.",
+      "dayanak": "Partinin 2024 yılı kesin hesap dosyasında anılan belgelerin hiçbirinin bulunmadığı tespit edilmiştir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Partinin 2024 yılı kesin hesabı kabul edilmedi.",
+      "dayanak": "Partinin 2024 yılı kesin hesabının 2820 sayılı Kanun uyarınca kabul edilmesi mümkün değildir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Yasal işlem için Ankara Cumhuriyet Başsavcılığına suç duyurusu yapılmasına karar verildi.",
+      "dayanak": "Ankara Cumhuriyet Başsavcılığına suç duyurusunda bulunulmasına,",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "Milli Kalkınma Partisi ve parti sorumluları",
+    "yururluk": "",
+    "yururluk_dayanak": "",
+    "eksik_okuma": false
+   }
+  },
+  {
+   "no": 7,
+   "bolum": "KARARLARI",
+   "baslik": "Anayasa Mahkemesinin 13/5/2026 Tarihli ve E: 2023/48 (Siyasi Parti Mali Denetimi), K: 2026/66 Sayılı Kararı",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203-7.pdf",
+   "bilgi": {
+    "kaynak": "ocr",
+    "sayfa": 4,
+    "okunan": 4
+   },
+   "ozet": {
+    "konular": [
+     "hukuk-yargi"
+    ],
+    "onem": "dusuk",
+    "tek_cumle": "Anayasa Mahkemesi Sosyalist Yeniden Kurulush Partisinin 2022 hesabini denetledi ve belgelenmeyen tutari Hazineye aktardi.",
+    "degisiklikler": [
+     {
+      "ne": "Partinin 2022 gelirleri toplami 179.390 TL, gecen yildan devreden nakit 4.947,33 TL olarak tespit edildi.",
+      "dayanak": "Partinin 2022 yılı gelirleri toplamının 179.390 TL ve geçen yıldan devreden nakit toplamının 4.947,33 TL;",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Partinin 2022 giderleri toplami 171.760,95 TL, gelecek yila devreden nakit 12.576,38 TL olarak tespit edildi.",
+      "dayanak": "giderleri toplamının 171.760,95 TL ve gelecek yıla devreden nakit toplamının 12.576,38 TL",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Parti, istenen gelir gider belgelerini ve defterleri gondermedi.",
+      "dayanak": "Ancak Parti tarafından Sayıştay Başkanlığına herhangi bir cevap sunulmamış olup bilgi, belge ve bu belgelerin kaydedildiği defterler gönderilmemiştir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Belgelenmeyen gelir ve gider karsiligi toplam 76.983,08 TL parti mal varligi Hazineye geçirildi.",
+      "dayanak": "38.491,54 TL gelir tutarı ve 38.491,54 TL gider tutarı olmak üzere toplam 76.983,08 TL karşılığı parti mal varlığının Hazineye irat kaydedilmesine,",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Hazineye aktarilan kisim disinda kalan bolum dogru ve kanuna uygun bulundu.",
+      "dayanak": "değerlendirilenler dışında kalan bölümünün eldeki bilgi ve belgelere göre doğru, denk ve 2820 sayılı Kanun’a uygun olduğuna,",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Sorumlular hakkinda Ankara Cumhuriyet Bassavciligina suc duyurusunda bulunulmasina karar verildi.",
+      "dayanak": "Ankara Cumhuriyet Başsavcılığına suç duyurusunda bulunulmasına,",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "Sosyalist Yeniden Kuruluş Partisi ve parti sorumluları",
+    "yururluk": "",
+    "yururluk_dayanak": "",
+    "eksik_okuma": false
+   }
+  },
+  {
+   "no": 8,
+   "bolum": "KARARLARI",
+   "baslik": "Anayasa Mahkemesinin 13/5/2026 Tarihli ve E: 2023/59 (Siyasi Parti Mali Denetimi), K: 2026/67 Sayılı Kararı",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203-8.pdf",
+   "bilgi": {
+    "kaynak": "ocr",
+    "sayfa": 4,
+    "okunan": 4
+   },
+   "ozet": {
+    "konular": [
+     "hukuk-yargi"
+    ],
+    "onem": "dusuk",
+    "tek_cumle": "Anayasa Mahkemesi Büyük Türkiye Partisi'nin 2022 hesabını kabul etmedi, 29.700 TL karşılığı mal varlığını Hazine'ye geçirdi.",
+    "degisiklikler": [
+     {
+      "ne": "Partinin 2022 yılı hesabı kabul edilmedi.",
+      "dayanak": "Kesin hesabının dayanağını oluşturan gelir ve giderlerini belgelendirmeyen Partinin 2022 yılı hesabının 22/4/1983 tarihli ve 2820 sayılı Siyasi Partiler Kanunu uyarınca kabul edilmesinin mümkün olmadığına,",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Toplam 29.700 TL karşılığı parti mal varlığı Hazineye geçirildi.",
+      "dayanak": "toplam 29.700 TL karşılığı parti mal varlığının toplamı kadar parti mal varlığının Hazineye irat kaydedilmesine,",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Parti sorumluları hakkında Ankara Cumhuriyet Başsavcılığına suç duyurusunda bulunuldu.",
+      "dayanak": "parti sorumluları hakkında 2820 sayılı Kanun'un 111. maddesinin birinci fıkrasının (c) bendine istinaden gerekli işlemlerin yapılabilmesi için Ankara Cumhuriyet Başsavcılığına suç duyurusunda bulunulmasına,",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Partinin 2022 geliri 14.850 TL, gideri 14.841,56 TL, devreden nakdi 8,44 TL olarak belirlendi.",
+      "dayanak": "Partinin 2022 yılı gelirleri toplamının 14.850 TL, giderleri toplamının 14.841,56 TL ve gelecek yıla devreden nakit toplamının 8,44 TL olduğu anlaşılmıştır.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "58 il teşkilatına ait kesin hesap cetvelleri verilmedi.",
+      "dayanak": "Yargıtay Cumhuriyet Başsavcılığının siyasi parti teşkilat listesinde aktif görünen 58 il teşkilatına ait kesin hesap cetvellerinin sunulmadığı tespit edilmiştir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Kasa sayım tutanağı ve banka mutabakat yazısı verilmedi.",
+      "dayanak": "Anayasa Mahkemesine sunması gerekli olan kasa sayım tutanağı ve banka mutabakat yazısını sunmadığı tespit edilmiştir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "Büyük Türkiye Partisi ve parti sorumluları",
+    "yururluk": "13/5/2026 tarihinde OYBİRLİĞİYLE karar verildi.",
+    "yururluk_dayanak": "13/5/2026 tarihinde OYBİRLİĞİYLE karar verildi.",
+    "eksik_okuma": false,
+    "yururluk_benzerlik": 1.0
+   }
+  },
+  {
+   "no": 9,
+   "bolum": "KARARLARI",
+   "baslik": "Anayasa Mahkemesinin 13/5/2026 Tarihli ve E: 2023/64 (Siyasi Parti Mali Denetimi), K: 2026/68 Sayılı Kararı",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203-9.pdf",
+   "bilgi": {
+    "kaynak": "ocr",
+    "sayfa": 5,
+    "okunan": 5
+   },
+   "ozet": {
+    "konular": [
+     "hukuk-yargi"
+    ],
+    "onem": "dusuk",
+    "tek_cumle": "Anayasa Mahkemesi Ayyıldız Partisinin 2022 hesabını kabul etmedi ve 4.789,40 TL karşılığını Hazineye aktardı.",
+    "degisiklikler": [
+     {
+      "ne": "Partinin 2022 kesin hesabını 6/7/2023 tarihinde Anayasa Mahkemesine sunduğu tespit edildi.",
+      "dayanak": "Ayyıldız Partisinin 2022 yılı kesin hesabını 6/7/2023 tarihinde Anayasa Mahkemesine sunduğu tespit edilmiştir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "hayir",
+      "dogrulandi": false
+     },
+     {
+      "ne": "Partinin 2022 geliri 2.394,70 TL, gideri 2.394,70 TL olarak görüldü.",
+      "dayanak": "Partinin 2022 yılı gelirleri toplamının 2.394,70 TL, giderleri toplamının 2.394,70 TL olduğu anlaşılmıştır.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Gelir ve giderlerini belgelendirmeyen Partinin 2022 hesabı kabul edilmedi.",
+      "dayanak": "Kesin hesabının dayanağını oluşturan gelir ve giderlerini belgelendirmeyen Partinin 2022 yılı hesabının 22/4/1983 tarihli ve 2820 sayılı Siyasi Partiler Kanunu uyarınca kabul edilmesinin mümkün olmadığına,",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "2.394,70 TL gelir ve 2.394,70 TL gider olmak üzere toplam 4.789,40 TL karşılığı mal varlığı Hazineye geçirildi.",
+      "dayanak": "2.394,70 TL gelir tutarı ve 2.394,70 TL gider tutarı olmak üzere toplam 4.789,40 TL karşılığı parti mal varlığının Hazineye irat kaydedilmesine,",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Belge ve defterleri göndermeyen parti sorumluları hakkında Ankara Cumhuriyet Başsavcılığına suç duyurusunda bulunuldu.",
+      "dayanak": "parti sorumluları hakkında 2820 sayılı Kanun'un 111. maddesinin birinci fıkrasının (c) bendine istinaden gerekli işlemlerin yapılabilmesi için Ankara Cumhuriyet Başsavcılığına suç duyurusunda bulunulmasına,",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "Ayyıldız Partisi ve parti sorumluları",
+    "yururluk": "13/5/2026 tarihinde",
+    "yururluk_dayanak": "13/5/2026 tarihinde OYBİRLİĞİYLE karar verildi.",
+    "eksik_okuma": false,
+    "yururluk_benzerlik": 1.0
+   }
+  },
+  {
+   "no": 10,
+   "bolum": "KARARLARI",
+   "baslik": "Anayasa Mahkemesinin 13/5/2026 Tarihli ve E: 2023/71 (Siyasi Parti Mali Denetimi), K: 2026/69 Sayılı Kararı",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203-10.pdf",
+   "bilgi": {
+    "kaynak": "ocr",
+    "sayfa": 4,
+    "okunan": 4
+   },
+   "ozet": {
+    "konular": [
+     "hukuk-yargi"
+    ],
+    "onem": "dusuk",
+    "tek_cumle": "Anayasa Mahkemesi Güç Birliği Partisi'nin 2022 yılı hesaplarını doğru ve kanuna uygun buldu.",
+    "degisiklikler": [
+     {
+      "ne": "Partinin 2022 yılı geliri 799.407 TL, gideri 762.260 TL, sonraki yıla kalan parası 37.147 TL olarak belirlendi.",
+      "dayanak": "Partinin 2022 yılı gelirleri toplamının 799.407 TL, giderleri toplamının 762.260 TL ve gelecek yıla devreden nakit toplamının 37.147 TL olduğu anlaşılmıştır.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "2022 yılı hesabı doğru, denk ve Siyasi Partiler Kanunu'na uygun bulundu.",
+      "dayanak": "bu hâliyle 2022 yılı kesin hesabının doğru, denk ve 2820 sayılı Kanun’a uygun olduğu sonucuna varılmıştır.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "64 il teşkilatına ait kesin hesap cetvellerinin dosyada olmadığı görüldü.",
+      "dayanak": "Yargıtay Cumhuriyet Başsavcılığının siyasi parti teşkilat listesinde aktif görünen 64 il teşkilatına ait kesin hesap cetvellerinin sunulmadığı tespit edilmiştir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Partiden, genel merkez hesap dayanaklarını 30 gün içinde Sayıştaya göndermesi istendi.",
+      "dayanak": "Genel Merkez kesin hesabının dayanağını oluşturan gelir gider belgeleri ile bu belgelerin kaydedildiği defterleri Sayıştay Başkanlığına göndermesi için Partiye bu kararın tebliğinden itibaren otuz gün süre verilmesine,",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Bilgi vermeme ve kayıt düzensizliği nedeniyle parti sorumluları hakkında suç duyurusuna karar verildi.",
+      "dayanak": "Parti sorumluları hakkında 2820 sayılı Kanun’un 111. maddesinin birinci fıkrasının (c) bendi uyarınca yasal işlem yapılması için Ankara Cumhuriyet Başsavcılığına suç duyurusunda bulunulmasına,",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "2022 yılında taşınır, taşınmaz mal veya menkul kıymet alınmadığı görüldü.",
+      "dayanak": "Güç Birliği Partisinin 2022 yılı defter ve belgeleri üzerinde yapılan inceleme neticesinde herhangi bir taşınır ve taşınmaz mal ile menkul kıymet ediniminin olmadığı anlaşılmıştır.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "Güç Birliği Partisi ve parti sorumluları",
+    "yururluk": "",
+    "yururluk_dayanak": "",
+    "eksik_okuma": false
+   }
+  },
+  {
+   "no": 11,
+   "bolum": "KARARLARI",
+   "baslik": "Anayasa Mahkemesinin 13/5/2026 Tarihli ve E: 2023/74 (Siyasi Parti Mali Denetimi), K: 2026/70 Sayılı Kararı",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203-11.pdf",
+   "bilgi": {
+    "kaynak": "ocr",
+    "sayfa": 4,
+    "okunan": 4
+   },
+   "ozet": {
+    "konular": [
+     "hukuk-yargi"
+    ],
+    "onem": "dusuk",
+    "tek_cumle": "Anayasa Mahkemesi, Birleşik Devrimci Partinin 2022 hesabını denetledi, 4.090 lirayı Hazineye geçirdi ve suç duyurusu kararı verdi.",
+    "degisiklikler": [
+     {
+      "ne": "Belgelendirilmeyen 2.045 TL gelir ve 2.045 TL gider için toplam 4.090 TL Hazineye alınacak.",
+      "dayanak": "toplam 4.090 TL karşılığı parti mal varlığının Hazineye irat kaydedilmesine,",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Hazineye alınan kısım dışındaki hesaplar doğru, denk ve kanuna uygun sayıldı.",
+      "dayanak": "eldeki bilgi ve belgelere göre doğru, denk ve 2820 sayılı Kanun’a uygun olduğuna,",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Belge ve defterleri göndermeyen parti sorumluları hakkında savcılığa suç duyurusu yapılacak.",
+      "dayanak": "Ankara Cumhuriyet Başsavcılığına suç duyurusunda bulunulmasına,",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "Birleşik Devrimci Parti ve parti sorumluları",
+    "yururluk": "",
+    "yururluk_dayanak": "",
+    "eksik_okuma": false
+   }
+  },
+  {
+   "no": 12,
+   "bolum": "KARARLARI",
+   "baslik": "Anayasa Mahkemesinin 13/5/2026 Tarihli ve E: 2023/89 (Siyasi Parti Mali Denetimi), K: 2026/71 Sayılı Kararı",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203-12.pdf",
+   "bilgi": {
+    "kaynak": "ocr",
+    "sayfa": 6,
+    "okunan": 6
+   },
+   "ozet": {
+    "konular": [
+     "hukuk-yargi"
+    ],
+    "onem": "dusuk",
+    "tek_cumle": "Anayasa Mahkemesi Vatanseverler Partisinin 2022 hesaplarını denetledi, belgesiz tutarları Hazineye aktardı.",
+    "degisiklikler": [
+     {
+      "ne": "Belgesiz 1.322,91 TL gelir ve 1.322,91 TL gider için toplam 2.645,82 TL parti malı Hazineye geçirildi.",
+      "dayanak": "toplam 2.645,82 TL karşılığı parti mal varlığının Hazineye irat kaydedilmesine",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Hazineye aktarılan kısım dışındaki gelir, gider ve nakit devirleri doğru ve kanuna uygun bulundu.",
+      "dayanak": "kalan bölümünün eldeki bilgi ve belgelere göre doğru, denk ve 2820 sayılı Kanun’a uygun olduğuna",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Belge ve defterler gönderilmediği için parti sorumluları hakkında Ankara Cumhuriyet Başsavcılığına suç duyurusu yapıldı.",
+      "dayanak": "Ankara Cumhuriyet Başsavcılığına suç duyurusunda bulunulmasına",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Partinin 2022 geliri 2.590 TL, önceki yıldan devreden nakit 322,91 TL olarak tespit edildi.",
+      "dayanak": "gelirleri toplamının 2.590 TL ve bir önceki yıldan devreden nakit toplamının 322,91 TL",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "Vatanseverler Partisi ve parti sorumluları",
+    "yururluk": "13/5/2026 tarihinde OYBİRLİĞİYLE karar verildi.",
+    "yururluk_dayanak": "13/5/2026 tarihinde OYBİRLİĞİYLE karar verildi.",
+    "eksik_okuma": false,
+    "yururluk_benzerlik": 1.0
+   }
+  },
+  {
+   "no": 13,
+   "bolum": "KARARLARI",
+   "baslik": "Anayasa Mahkemesinin 13/5/2026 Tarihli ve E: 2023/91 (Siyasi Parti Mali Denetimi), K: 2026/72 Sayılı Kararı",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203-13.pdf",
+   "bilgi": {
+    "kaynak": "ocr",
+    "sayfa": 4,
+    "okunan": 4
+   },
+   "ozet": {
+    "konular": [
+     "hukuk-yargi"
+    ],
+    "onem": "dusuk",
+    "tek_cumle": "Anayasa Mahkemesi Devrim Hareketi Partisinin 2022 hesabını denetledi, belgesiz 36 bin lirayı Hazineye aktardı.",
+    "degisiklikler": [
+     {
+      "ne": "36.000 TL'lik gider belgesiz olduğu için o tutar Hazineye gelir yazılacak.",
+      "dayanak": "toplam 36.000 TL karşılığı parti mal varlığının 22/4/1983 tarihli ve 2820 sayılı Siyasi Partiler Kanunu’nun 75. ve 76. maddeleri gereğince Hazineye irat kaydedilmesine,",
+      "alinti_benzerlik": 1.0,
+      "destek": "hayir",
+      "dogrulandi": false
+     },
+     {
+      "ne": "Belgesiz tutar dışında kalan gelir ve giderler doğru ve kanuna uygun bulundu.",
+      "dayanak": "kalan bölümünün eldeki bilgi ve belgelere göre doğru, denk ve 2820 sayılı Kanun’a uygun olduğuna,",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Gelir gider belgelerini göndermeyip incelemeyi engelleyen parti sorumluları hakkında suç duyurusu yapılacak.",
+      "dayanak": "Ankara Cumhuriyet Başsavcılığına suç duyurusunda bulunulmasına,",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Partinin il örgütü yok.",
+      "dayanak": "Partinin il örgütü bulunmamaktadır.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "Devrim Hareketi Partisi ve parti sorumluları",
+    "yururluk": "13/5/2026 tarihinde",
+    "yururluk_dayanak": "13/5/2026 tarihinde OYBİRLİĞİYLE karar verildi.",
+    "eksik_okuma": false,
+    "yururluk_benzerlik": 1.0
+   }
+  },
+  {
+   "no": 14,
+   "bolum": "KARARLARI",
+   "baslik": "Anayasa Mahkemesinin 13/5/2026 Tarihli ve E: 2024/68 (Siyasi Parti Mali Denetimi), K: 2026/73 Sayılı Kararı",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203-14.pdf",
+   "bilgi": {
+    "kaynak": "ocr",
+    "sayfa": 4,
+    "okunan": 4
+   },
+   "ozet": {
+    "konular": [
+     "hukuk-yargi"
+    ],
+    "onem": "dusuk",
+    "tek_cumle": "Anayasa Mahkemesi, Yeniden Refah Partisinin 2023 yılı hesaplarını doğru ve kanuna uygun buldu.",
+    "degisiklikler": [
+     {
+      "ne": "Bu karar Yeniden Refah Partisinin 2023 yılı hesaplarının denetimine ilişkindir.",
+      "dayanak": "Yeniden Refah Partisinin 2023 yılı kesin hesabının incelenmesidir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Gelir ve gider genel toplamı 42.488.825,15 TL olarak doğru ve denk bulundu.",
+      "dayanak": "42.488.825,15 TL gider genel toplamının eldeki bilgi ve belgelere göre doğru, denk ve",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Genel Merkezin gelirleri kanuna uygun bulundu.",
+      "dayanak": "inceleme neticesinde gelirlerin 2820 sayılı Kanun’a uygun olarak sağlandığı sonucuna varılmıştır.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Genel Merkez ve il örgütlerinin giderleri kanuna uygun bulundu.",
+      "dayanak": "inceleme neticesinde giderlerin 2820 sayılı Kanun’a uygun olarak gerçekleştirildiği sonucuna varılmıştır.",
+      "alinti_benzerlik": 1.0,
+      "destek": "hayir",
+      "dogrulandi": false
+     },
+     {
+      "ne": "Karar oybirliğiyle verildi.",
+      "dayanak": "13/5/2026 tarihinde OYBİRLİĞİYLE karar verildi.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "Yeniden Refah Partisi",
+    "yururluk": "",
+    "yururluk_dayanak": "",
+    "eksik_okuma": false
+   }
+  },
+  {
+   "no": 15,
+   "bolum": "KARARLARI",
+   "baslik": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2021/19 (Siyasi Parti Mali Denetimi), K: 2026/74 Sayılı Kararı",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203-15.pdf",
+   "bilgi": {
+    "kaynak": "ocr",
+    "sayfa": 4,
+    "okunan": 4
+   },
+   "ozet": {
+    "konular": [
+     "hukuk-yargi"
+    ],
+    "onem": "dusuk",
+    "tek_cumle": "Anayasa Mahkemesi Doğru Parti'nin 2020 yılı hesabını doğru ve kanuna uygun buldu.",
+    "degisiklikler": [
+     {
+      "ne": "Doğru Parti'nin 2020 yılı kesin hesabı doğru, denk ve kanuna uygun bulundu.",
+      "dayanak": "2020 yılı kesin hesabının doğru, denk ve 2820 sayılı Kanun’a uygun olduğu sonucuna varılmıştır.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Partinin 2020 yılı gelir toplamı ve yıl sonu borç tutarı tespit edildi.",
+      "dayanak": "Partinin 2020 yılı gelir toplamının 211.539,37 TL, yıl sonu borç tutarının 1.349,26 TL",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Partinin 2020 yılı gider toplamı ve devreden nakit tutarı tespit edildi.",
+      "dayanak": "gider toplamının 197.251,30 TL, gelecek yıla devreden nakit toplamının 4.778,41 TL",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "2020 yılında taşınır, taşınmaz mal ve menkul kıymet edinilmediği tespit edildi.",
+      "dayanak": "herhangi bir taşınır ve taşınmaz mal ile menkul kıymet ediniminin olmadığı anlaşılmıştır.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "İlk incelemede eksik bilgi nedeniyle parti sorumluları hakkında suç duyurusuna karar verildi.",
+      "dayanak": "Parti sorumluları hakkında 2820 sayılı Kanun’un 111. maddesinin birinci fıkrasının (c) bendi uyarınca yasal işlem yapılması için Ankara Cumhuriyet Başsavcılığına suç duyurusunda bulunulmasına,",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "Doğru Parti ve parti sorumluları",
+    "yururluk": "",
+    "yururluk_dayanak": "",
+    "eksik_okuma": false
+   }
+  },
+  {
+   "no": 16,
+   "bolum": "KARARLARI",
+   "baslik": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/35 (Siyasi Parti Mali Denetimi), K: 2026/75 Sayılı Kararı",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203-16.pdf",
+   "bilgi": {
+    "kaynak": "ocr",
+    "sayfa": 5,
+    "okunan": 5
+   },
+   "ozet": {
+    "konular": [
+     "hukuk-yargi"
+    ],
+    "onem": "dusuk",
+    "tek_cumle": "Anayasa Mahkemesi Doğru Parti'nin 2023 hesaplarını doğru ve kanuna uygun buldu.",
+    "degisiklikler": [
+     {
+      "ne": "Bu karar Doğru Parti'nin 2023 yılı hesaplarının denetimine ilişkindir.",
+      "dayanak": "Doğru Partinin 2023 yılı kesin hesabının incelenmesidir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "İlk incelemede 12 il teşkilatının hesap cetvelinin verilmediği tespit edildi.",
+      "dayanak": "Doğru Partinin 2023 yılı kesin hesap dosyasında Yargıtay Cumhuriyet Başsavcılığının siyasi parti teşkilat listesinde aktif görünen 12 il teşkilatına ait kesin hesap cetvelinin sunulmadığı tespit edilmiştir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Eksik bilgi ve kayıt düzeni nedeniyle parti sorumluları hakkında suç duyurusunda bulunulmasına karar verildi.",
+      "dayanak": "Parti sorumluları hakkında 2820 sayılı Kanun’un 111. maddesinin birinci fıkrasının (c) bendi uyarınca yasal işlem yapılması için Ankara Cumhuriyet Başsavcılığına suç duyurusunda bulunulmasına",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Partinin 2023 gelir toplamı ve genel toplamı tespit edildi.",
+      "dayanak": "Partinin 2023 yılı gelirleri toplamı 2.091.852,64 TL, önceki yıldan devreden nakit toplamı 49.332,81 TL, yıl sonundaki borç toplamı 16.712,04 TL olmak üzere gelir genel toplamının 2.157.897,49 TL",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Partinin 2023 gider toplamı ve genel toplamı tespit edildi.",
+      "dayanak": "2023 yılı giderleri toplamı 2.111.420,59 TL, gelecek yıla devreden nakit toplamı 24.667,07 TL, yıl sonundaki alacak toplamı 21.809,83 TL olmak üzere gider genel toplamının 2.157.897,49 TL olduğu anlaşılmıştır.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Son incelemede hesapların doğru, denk ve kanuna uygun olduğuna karar verildi.",
+      "dayanak": "doğru, denk ve 22/4/1983 tarihli ve 2820 sayılı Siyasi Partiler Kanunu’na uygun olduğuna 28/7/2026 tarihinde OYBİRLİĞİYLE karar verildi.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "Doğru Parti ve parti sorumluları",
+    "yururluk": "",
+    "yururluk_dayanak": "",
+    "eksik_okuma": false
+   }
+  },
+  {
+   "no": 17,
+   "bolum": "KARARLARI",
+   "baslik": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2022/3 (Siyasi Parti Mali Denetimi), K: 2026/76 Sayılı Kararı",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203-17.pdf",
+   "bilgi": {
+    "kaynak": "ocr",
+    "sayfa": 4,
+    "okunan": 4
+   },
+   "ozet": {
+    "konular": [
+     "hukuk-yargi"
+    ],
+    "onem": "dusuk",
+    "tek_cumle": "Anayasa Mahkemesi Türk Birliği Partisinin 2021 yılı hesabını doğru ve kanuna uygun buldu.",
+    "degisiklikler": [
+     {
+      "ne": "Bu inceleme Türk Birliği Partisinin 2021 yılı kesin hesabı içindir.",
+      "dayanak": "Türk Birliği Partisinin 2021 yılı kesin hesabının incelenmesidir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Dosyada aktif görünen 11 il teşkilatına ait kesin hesap cetvelleri yoktu.",
+      "dayanak": "aktif görünen 11 il teşkilatına ait kesin hesap cetvellerinin sunulmadığı tespit edilmiştir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "İlk incelemede parti sorumluları hakkında Ankara Cumhuriyet Başsavcılığına suç duyurusu yapılmasına karar verildi.",
+      "dayanak": "Ankara Cumhuriyet Başsavcılığına suç duyurusunda bulunulmasına,",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Partinin 2021 geliri 12.199,01 TL, geçen yıldan devreden nakit 222,86 TL olarak tespit edildi.",
+      "dayanak": "gelirler toplamının 12.199,01 TL, geçen yıldan devreden nakit toplamının 222,86 TL olduğu",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Partinin 2021 gideri 10.800,00 TL, gelecek yıla devreden nakit 1.621,87 TL olarak tespit edildi.",
+      "dayanak": "giderler toplamının 10.800,00 TL, gelecek yıla devreden nakit toplamının 1.621,87 TL olduğu anlaşılmaktadır.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Son incelemede 2021 hesabı doğru, denk ve kanuna uygun bulundu.",
+      "dayanak": "2021 yılı kesin hesabının doğru, denk ve 2820 sayılı Kanun'a uygun olduğu sonucuna varılmıştır.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "Türk Birliği Partisi ve parti sorumluları",
+    "yururluk": "",
+    "yururluk_dayanak": "",
+    "eksik_okuma": false
+   }
+  },
+  {
+   "no": 18,
+   "bolum": "KARARLARI",
+   "baslik": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2022/14 (Siyasi Parti Mali Denetimi), K: 2026/77 Sayılı Kararı",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203-18.pdf",
+   "bilgi": {
+    "kaynak": "ocr",
+    "sayfa": 4,
+    "okunan": 4
+   },
+   "ozet": {
+    "konular": [
+     "hukuk-yargi"
+    ],
+    "onem": "dusuk",
+    "tek_cumle": "Anayasa Mahkemesi, Emek Partisi'nin 2021 yılı hesaplarını doğru ve kanuna uygun buldu.",
+    "degisiklikler": [
+     {
+      "ne": "Bu karar Emek Partisi'nin 2021 yılı kesin hesabının incelenmesidir.",
+      "dayanak": "Emek Partisinin 2021 yılı kesin hesabının incelenmesidir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "İlk incelemede Kilis il teşkilatına ait kesin hesap cetvelinin dosyada olmadığı tespit edildi.",
+      "dayanak": "Emek Partisinin 2021 yılı kesin hesap dosyasında Yargıtay Cumhuriyet Başsavcılığının siyasi parti teşkilat listesinde aktif görünen Kilis il teşkilatına ait kesin hesap cetvelinin sunulmadığı tespit edilmiştir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Parti sorumluları hakkında Ankara Cumhuriyet Başsavcılığına suç duyurusunda bulunulmasına karar verildi.",
+      "dayanak": "Parti sorumluları hakkında 2820 sayılı Kanun’un 111. maddesinin birinci fıkrasının (c) bendi uyarınca yasal işlem yapılması için Ankara Cumhuriyet Başsavcılığına suç duyurusunda bulunulmasına,",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Partiye belgeleri göndermesi için kararın tebliğinden itibaren 30 gün süre verildi.",
+      "dayanak": "Partiye bu kararın tebliğinden itibaren otuz gün süre verilmesine,",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Son incelemede 2021 yılı hesabının doğru, denk ve kanuna uygun olduğu sonucuna varıldı.",
+      "dayanak": "bu hâliyle 2021 yılı kesin hesabının doğru, denk ve 2820 sayılı Kanun’a uygun olduğu sonucuna varılmıştır.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "Emek Partisi ve parti sorumluları",
+    "yururluk": "",
+    "yururluk_dayanak": "",
+    "eksik_okuma": false
+   }
+  },
+  {
+   "no": 19,
+   "bolum": "KARARLARI",
+   "baslik": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2022/15 (Siyasi Parti Mali Denetimi), K: 2026/78 Sayılı Kararı",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203-19.pdf",
+   "bilgi": {
+    "kaynak": "ocr",
+    "sayfa": 4,
+    "okunan": 4
+   },
+   "ozet": {
+    "konular": [
+     "hukuk-yargi"
+    ],
+    "onem": "dusuk",
+    "tek_cumle": "Anayasa Mahkemesi, Cihan Partisi'nin 2021 yılı hesaplarını doğru ve kanuna uygun buldu.",
+    "degisiklikler": [
+     {
+      "ne": "Parti, banka onaylı mutabakat yazısını mahkemeye sunmadığı tespit edildi.",
+      "dayanak": "banka hesaplarına ilişkin olarak banka yetkililerince onaylanmış mutabakat yazısını Mahkemeye sunmadığı tespit edilmiştir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "hayir",
+      "dogrulandi": false
+     },
+     {
+      "ne": "Eksik bilgi verilmesi nedeniyle parti sorumluları hakkında Ankara Cumhuriyet Başsavcılığına suç duyurusu yapılmasına karar verildi.",
+      "dayanak": "Parti sorumluları hakkında 2820 sayılı Kanun'un 111. maddesinin (c) bendi uyarınca yasal işlem yapılması için Ankara Cumhuriyet Başsavcılığına suç duyurusunda bulunulmasına",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Partiye, gelir-gider belgeleri ve defterleri Sayıştay'a göndermesi için kararın tebliğinden itibaren otuz gün süre verildi.",
+      "dayanak": "Partiye bu kararın tebliğinden itibaren otuz gün süre verilmesine",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "2021 yılı toplam gelir 3.510,26 TL, toplam gider 3.501,82 TL, gelecek yıla devreden nakit 8,44 TL olarak tespit edildi.",
+      "dayanak": "Partinin 2021 yılı gelirler toplamının 3.510,26 TL olduğu ve giderleri toplamının 3.501,82 TL, gelecek yıla devreden nakit toplamının 8,44 TL olduğu anlaşılmıştır.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "2021 kesin hesabı doğru, denk ve Siyasi Partiler Kanunu'na uygun bulundu.",
+      "dayanak": "2021 yılı kesin hesabının doğru, denk ve 2820 sayılı Kanun'a uygun olduğu sonucuna varılmıştır.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "2021 yılında herhangi bir taşınır, taşınmaz mal veya menkul kıymet edinilmediği tespit edildi.",
+      "dayanak": "herhangi bir taşınır ve taşınmaz mal ile menkul kıymet ediniminin olmadığı anlaşılmıştır.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "Cihan Partisi ve parti sorumluları",
+    "yururluk": "",
+    "yururluk_dayanak": "",
+    "eksik_okuma": false
+   }
+  },
+  {
+   "no": 20,
+   "bolum": "KARARLARI",
+   "baslik": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2022/53 (Siyasi Parti Mali Denetimi), K: 2026/79 Sayılı Kararı",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203-20.pdf",
+   "bilgi": {
+    "kaynak": "ocr",
+    "sayfa": 4,
+    "okunan": 4
+   },
+   "ozet": {
+    "konular": [
+     "hukuk-yargi"
+    ],
+    "onem": "dusuk",
+    "tek_cumle": "Anayasa Mahkemesi, Kadın Partisi'nin 2021 yılı gelir gider hesaplarını doğru ve kanuna uygun buldu.",
+    "degisiklikler": [
+     {
+      "ne": "Partinin 2021 yılı toplam geliri, gideri ve devreden nakit tutarları tespit edildi.",
+      "dayanak": "Partinin 2021 yılı gelirleri toplamının 21.000 TL, geçen yıldan devreden nakit tutarının 1.454,07 TL, giderleri toplamının 20.803,67 TL ve gelecek yıla devreden nakit toplamının 1.650,40 TL olduğu",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "2021 yılı hesabı doğru, denk ve kanuna uygun bulundu.",
+      "dayanak": "bu hâliyle 2021 yılı kesin hesabının doğru, denk ve 2820 sayılı Kanun'a uygun olduğu sonucuna varılmıştır.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "İzmir il teşkilatına ait hesap cetvelinin dosyada olmadığı tespit edildi.",
+      "dayanak": "İzmir il teşkilatına ait kesin hesap cetvelinin sunulmadığı tespit edilmiştir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Yıl sonu kasa sayım tutanağının mahkemeye verilmediği tespit edildi.",
+      "dayanak": "kasa sayım tutanağının Parti tarafından Mahkemeye sunulmadığı da tespit edilmiştir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "İlk incelemede eksiklikler nedeniyle Ankara Cumhuriyet Başsavcılığına suç duyurusu gerektiği belirtildi.",
+      "dayanak": "Ankara Cumhuriyet Başsavcılığına suç duyurusunda bulunulması gerekir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "2021 yılında taşınır, taşınmaz mal veya menkul kıymet alınmadığı anlaşıldı.",
+      "dayanak": "herhangi bir taşınır ve taşınmaz mal ile menkul kıymet ediniminin olmadığı anlaşılmıştır.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "Kadın Partisi ve parti sorumluları",
+    "yururluk": "",
+    "yururluk_dayanak": "",
+    "eksik_okuma": false
+   }
+  },
+  {
+   "no": 21,
+   "bolum": "KARARLARI",
+   "baslik": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2022/102 (Siyasi Parti Mali Denetimi), K: 2026/80 Sayılı Kararı",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203-21.pdf",
+   "bilgi": {
+    "kaynak": "ocr",
+    "sayfa": 8,
+    "okunan": 8
+   },
+   "ozet": {
+    "konular": [
+     "hukuk-yargi"
+    ],
+    "onem": "dusuk",
+    "tek_cumle": "Mahkeme partinin 2021 hesabını kabul etmedi ve 71.200 TL'yi Hazineye geçirdi.",
+    "degisiklikler": [
+     {
+      "ne": "Partinin 2021 yılı hesabı kabul edilmedi.",
+      "dayanak": "Kesin hesabının dayanağını oluşturan gelir ve giderlerini belgelendirmeyen Partinin 2021 yılı hesabının 2820 sayılı Siyasi Partiler Kanunu uyarınca kabul edilmesinin mümkün olmadığına,",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "35.600 TL gelir ve 35.600 TL gider olmak üzere toplam 71.200 TL karşılığı malvarlığı Hazineye geçirildi.",
+      "dayanak": "2820 sayılı Kanun’a uygun olmayan 35.600 TL gelir ve 35.600 TL gider olmak üzere toplam 71.200 TL karşılığı Parti malvarlığının Kanun’un 75. ve 76. maddeleri uyarınca Hazineye irat kaydedilmesine,",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Parti sorumluları hakkında Ankara Cumhuriyet Başsavcılığına suç duyurusunda bulunuldu.",
+      "dayanak": "Parti sorumluları hakkında aynı Kanun’un 75. maddesi ve 111. maddesinin birinci fıkrasının (c) bendi uyarınca, gerekli işlemlerin yapılmasını temin için Ankara Cumhuriyet Başsavcılığına suç duyurusunda bulunulmasına,",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "2021 kesin hesabı süre geçtikten sonra 9/12/2022 tarihinde verildi.",
+      "dayanak": "Milliyetçi Cumhuriyet Partisinin 2021 yılı kesin hesabını Kanun’da öngörülen süre geçtikten sonra 9/12/2022 tarihinde Anayasa Mahkemesine sunduğu tespit edilmiştir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "hayir",
+      "dogrulandi": false
+     }
+    ],
+    "kimi_etkiler": "Milliyetçi Cumhuriyet Partisi ve parti sorumluları",
+    "yururluk": "28/7/2026 tarihinde OYBİRLİĞİYLE karar verildi.",
+    "yururluk_dayanak": "28/7/2026 tarihinde OYBİRLİĞİYLE karar verildi.",
+    "eksik_okuma": false,
+    "yururluk_benzerlik": 1.0
+   }
+  },
+  {
+   "no": 22,
+   "bolum": "KARARLARI",
+   "baslik": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2023/18 (Siyasi Parti Mali Denetimi), K: 2026/81 Sayılı Kararı",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203-22.pdf",
+   "bilgi": {
+    "kaynak": "ocr",
+    "sayfa": 4,
+    "okunan": 4
+   },
+   "ozet": {
+    "konular": [
+     "hukuk-yargi"
+    ],
+    "onem": "dusuk",
+    "tek_cumle": "Anayasa Mahkemesi Halkın Kurtuluş Partisi'nin 2022 yılı hesabını doğru ve kanuna uygun buldu.",
+    "degisiklikler": [
+     {
+      "ne": "Mahkeme 2022 yılı kesin hesabını doğru, denk ve kanuna uygun buldu.",
+      "dayanak": "bu hâliyle 2022 yılı kesin hesabının doğru, denk ve 2820 sayılı Kanun'a uygun olduğu sonucuna varılmıştır.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Partinin 2022 geliri, gideri ve devreden nakit tutarları tespit edildi.",
+      "dayanak": "gelirler toplamının 252.569,63 TL, geçen yıldan devreden nakit toplamının 354,88 TL ve giderleri toplamının 251.394,64 TL, gelecek yıla devreden nakit toplamının 1.529,87 TL olduğu anlaşılmıştır.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "İlk incelemede 32 il teşkilatına ait kesin hesap cetvellerinin verilmediği tespit edildi.",
+      "dayanak": "Halkın Kurtuluş Partisinin 2022 yılı kesin hesap dosyasında Yargıtay Cumhuriyet Başsavcılığının siyasi parti teşkilat listesinde aktif görünen 32 il teşkilatına ait kesin hesap cetvellerinin sunulmadığı tespit edilmiştir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "İlk inceleme aşamasında parti sorumluları hakkında Ankara Cumhuriyet Başsavcılığına suç duyurusunda bulunulmasına karar verildi.",
+      "dayanak": "Ankara Cumhuriyet Başsavcılığına suç duyurusunda bulunulmasına",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "3.354.934,96 TL'lik demirbaş ve hak alım gideri kanuna uygun bulundu.",
+      "dayanak": "3.354.934,96 TL tutarındaki demirbaş ve hak alım giderinin 2820 sayılı Kanun'a uygun olduğu tespit edilmiştir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "Halkın Kurtuluş Partisi ve parti sorumluları",
+    "yururluk": "",
+    "yururluk_dayanak": "",
+    "eksik_okuma": false
+   }
+  },
+  {
+   "no": 23,
+   "bolum": "KARARLARI",
+   "baslik": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2023/23 (Siyasi Parti Mali Denetimi), K: 2026/82 Sayılı Kararı",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203-23.pdf",
+   "bilgi": {
+    "kaynak": "ocr",
+    "sayfa": 3,
+    "okunan": 3
+   },
+   "ozet": {
+    "konular": [
+     "hukuk-yargi"
+    ],
+    "onem": "dusuk",
+    "tek_cumle": "Anayasa Mahkemesi, Milli Parti'nin 2022 yılı hesabını doğru ve kanuna uygun buldu.",
+    "degisiklikler": [
+     {
+      "ne": "Mahkeme, Milli Parti'nin 2022 yılı kesin hesabını inceledi.",
+      "dayanak": "Milli Partinin 2022 yılı kesin hesabının incelenmesidir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "2022 yılı kesin hesabı doğru, denk ve kanuna uygun bulundu.",
+      "dayanak": "2022 yılı kesin hesabının doğru, denk ve 2820 sayılı Kanun'a uygun olduğu sonucuna varılmıştır.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Genel Merkez gelirleri 49.709 TL olarak tespit edildi.",
+      "dayanak": "Partinin Genel Merkez gelirleri toplamı 49.709 TL olup bunun 47.855 TL’si üye yıllık aidatlarından, 1.854 TL’si güvence bedeli iadesinden oluşmaktadır.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "İl örgütlerinin gelirleri 1.000 TL bağış olarak tespit edildi.",
+      "dayanak": "Partinin il örgütlerinin gelirleri toplamı 1.000 TL olup bu tutarın bunun tamamı bağışlardan oluşmaktadır.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "İl örgütlerinin giderleri 1.000 TL kira olarak tespit edildi.",
+      "dayanak": "Partinin il örgütlerinin giderleri toplamı 1.000 TL olup bu tutarın tamamı kira giderlerinden oluşmaktadır.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "2022 yılında taşınır, taşınmaz mal ve menkul kıymet edinilmediği tespit edildi.",
+      "dayanak": "taşınır mal, menkul kıymet ile taşınmaz mal ediniminin olmadığı anlaşılmıştır.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "Milli Parti",
+    "yururluk": "",
+    "yururluk_dayanak": "",
+    "eksik_okuma": false
+   }
+  },
+  {
+   "no": 24,
+   "bolum": "KARARLARI",
+   "baslik": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/61 (Siyasi Parti Mali Denetimi), K: 2026/83 Sayılı Kararı",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203-24.pdf",
+   "bilgi": {
+    "kaynak": "ocr",
+    "sayfa": 3,
+    "okunan": 3
+   },
+   "ozet": {
+    "konular": [
+     "diger"
+    ],
+    "onem": "dusuk",
+    "tek_cumle": "Anayasa Mahkemesi, Milli Parti'nin 2023 yılı hesaplarını doğru, denk ve kanuna uygun buldu.",
+    "degisiklikler": [
+     {
+      "ne": "Milli Parti'nin 2023 yılı kesin hesabı incelendi.",
+      "dayanak": "Milli Partinin 2023 yılı kesin hesabının incelenmesidir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "2023 yılı geliri ve devreden para toplam 137.679,41 TL olarak tespit edildi.",
+      "dayanak": "Partinin 2023 yılı gelirleri toplamı 133.837,61 TL, önceki yıldan devreden nakit toplamı 3.841,80 TL olmak",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "2023 yılı gideri ve devreden para toplam 137.679,41 TL olarak tespit edildi.",
+      "dayanak": "2023 yılı giderleri toplamı 134.747,50 TL, gelecek yıla devreden nakit toplamı 2.931,91 TL olmak",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Gelirlerin kanuna uygun sağlandığı sonucuna varıldı.",
+      "dayanak": "gelirlerin 2820 sayılı Kanun'a uygun olarak sağlandığı sonucuna varılmıştır.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Giderlerin kanuna uygun yapıldığı sonucuna varıldı.",
+      "dayanak": "giderlerin 2820 sayılı Kanun'a uygun olarak gerçekleştirildiği sonucuna varılmıştır.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Kesin hesap doğru, denk ve Siyasi Partiler Kanunu'na uygun bulundu.",
+      "dayanak": "doğru, denk ve 22/4/1983 tarihli ve 2820 sayılı Siyasi Partiler Kanunu’na uygun olduğuna 28/7/2026 tarihinde OYBİRLİĞİYLE karar verildi.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "Milli Parti",
+    "yururluk": "",
+    "yururluk_dayanak": "",
+    "eksik_okuma": false
+   }
+  },
+  {
+   "no": 25,
+   "bolum": "KARARLARI",
+   "baslik": "Anayasa Mahkemesinin 23/7/2026 Tarihli ve 2025/36576 Başvuru Numaralı Kararı",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203-25.pdf",
+   "bilgi": {
+    "kaynak": "ocr",
+    "sayfa": 11,
+    "okunan": 11
+   },
+   "ozet": {
+    "konular": [
+     "sgk-calisma",
+     "hukuk-yargi"
+    ],
+    "onem": "yuksek",
+    "tek_cumle": "Anayasa Mahkemesi, enflasyonda eriyen işçi alacakları için etkili yol olmamasını hak ihlali sayıp manevi tazminata hükmetti.",
+    "degisiklikler": [
+     {
+      "ne": "Mülkiyet hakkı ile bağlantılı etkili başvuru hakkının ihlal edildiğine karar verildi.",
+      "dayanak": "Anayasa'nın 35. maddesinde güvence altına alınan mülkiyet hakkı ile bağlantılı olarak Anayasa'nın 40. maddesinde teminat altına alınan etkili başvuru hakkının İHLAL EDİLDİĞİNE,",
+      "alinti_benzerlik": 1.0,
+      "destek": "hayir",
+      "dogrulandi": false
+     },
+     {
+      "ne": "Her iki başvurucuya ayrı ayrı net 85.000 TL manevi tazminat ödenecek, diğer tazminat talepleri reddedildi.",
+      "dayanak": "Başvuruculara net 85.000 TL manevi tazminatın AYRI AYRI ÖDENMESİNE, tazminata ilişkin diğer taleplerin REDDİNE,",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Yargılama giderlerinin başvuruculara ödenmesine karar verildi.",
+      "dayanak": "5.064,40 TL harç ve 40.000 TL vekâlet ücretinden oluşan toplam 45.064,40 TL yargılama giderinin başvurucu Cemil Ölmez'e, 40.000 TL vekâlet ücretinden oluşan yargılama giderinin başvurucu Sadık Yılmaz'a ÖDENMESİNE,",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Ödemede gecikme olursa yasal faiz uygulanacak.",
+      "dayanak": "ödemede gecikme olması hâlinde bu sürenin sona erdiği tarihten ödeme tarihine kadar geçen süre için yasal FAİZ UYGULANMASINA,",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Pilot karardan sonra verilen 6 aylık sürede yapısal sorun için düzenleme yapılmadığı tespit edildi.",
+      "dayanak": "Caner Şafak kararı 29/9/2025 tarihli ve 33032 sayılı Resmi Gazete'de yayımlanmış ancak yapısal sorunun çözümü için verilen altı aylık sürede herhangi bir düzenleme yapılmadığı anlaşılmıştır.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "Alacağı enflasyon karşısında eriyen alacaklılar, özellikle işçilik alacağı sahipleri ve iki başvurucu.",
+    "yururluk": "",
+    "yururluk_dayanak": "",
+    "eksik_okuma": false
+   }
+  },
+  {
+   "no": 26,
+   "bolum": "KARARLARI",
+   "baslik": "Anayasa Mahkemesinin 23/7/2026 Tarihli ve 2026/15792 Başvuru Numaralı Kararı",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203-26.pdf",
+   "bilgi": {
+    "kaynak": "ocr",
+    "sayfa": 15,
+    "okunan": 15
+   },
+   "ozet": {
+    "konular": [
+     "hukuk-yargi"
+    ],
+    "onem": "orta",
+    "tek_cumle": "Mahkeme uzun yargılama şikayetini reddetti, enflasyonla eriyen alacak şikayetini incelemeden düşürdü.",
+    "degisiklikler": [
+     {
+      "ne": "Uzun yargılama şikayeti, başvuru yolları tüketilmediği için kabul edilmedi.",
+      "dayanak": "Makul sürede yargılanma hakkının ihlal edildiğine ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle KABUL EDİLEMEZ OLDUĞUNA OYBİRLİĞİYLE,",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Başvurucuya alt mahkemede 30.391,64 TL'nin yasal faiziyle ödenmesine kesin karar verildiği belirtildi.",
+      "dayanak": "30.391,64 TL'nin 4/9/2017 tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsili ile başvurucuya ödenmesine kesin olarak karar vermiştir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "hayir",
+      "dogrulandi": false
+     },
+     {
+      "ne": "Pilot karar sonrası verilen 6 aylık sürede düzenleme yapılmadığı ve sürenin 29/3/2026'da dolduğu belirtildi.",
+      "dayanak": "Caner Şafak kararı 29/9/2025 tarihli ve 33032 sayılı Resmî Gazete'de yayımlanmış ancak yapısal sorunun çözümü için verilen altı aylık sürede herhangi bir düzenleme yapılmadığı ve sürenin 29/3/2026 tarihinde dolduğu anlaşılmıştır.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Enflasyon kaybı iddiası esastan incelenmedi, incelemenin sürmesini haklı kılan neden yok denilerek düşme kararı verildi.",
+      "dayanak": "Mülkiyet hakkı ile bağlantılı olarak etkili başvuru hakkının ihlal edildiğine ilişkin iddia yönünden başvurunun incelenmesinin sürdürülmesini haklı kılan bir neden görülmemesi nedeniyle DÜŞMESİNE",
+      "alinti_benzerlik": 1.0,
+      "destek": "hayir",
+      "dogrulandi": false
+     },
+     {
+      "ne": "30/3/2026 ve sonrasında yapılan aynı yöndeki başvurular için de düşme kararı verilmesi gerektiği belirtildi.",
+      "dayanak": "pilot karar usulüyle ele alınan Caner Şafak kararı ile verilen sürenin 29/3/2026 tarihinde dolduğu anlaşıldığından 30/3/2026 tarihi ve sonrasında yapılan aynı yöndeki başvurular açısından da düşme kararı verilmesi gerekir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "Özel kişiler arası alacak davasında parası enflasyonla eriyenler",
+    "yururluk": "",
+    "yururluk_dayanak": "",
+    "eksik_okuma": true
+   }
+  },
+  {
+   "no": 27,
+   "bolum": "KARARLARI",
+   "baslik": "Anayasa Mahkemesinin 6/5/2026 Tarihli ve 2021/56404 Başvuru Numaralı Kararı",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203-27.pdf",
+   "bilgi": {
+    "kaynak": "ocr",
+    "sayfa": 13,
+    "okunan": 13
+   },
+   "ozet": {
+    "konular": [
+     "hukuk-yargi"
+    ],
+    "onem": "dusuk",
+    "tek_cumle": "Anayasa Mahkemesi istinaf talebinin parasal sınır gerekçesiyle reddedilmesini hak ihlali saydı.",
+    "degisiklikler": [
+     {
+      "ne": "Hakkında 30 bin ve 10 bin liralık çekler için iki ayrı icra takibi başlatılan kişi tek davayla iptal istedi.",
+      "dayanak": "E.2020/1492 sayılı dosyasıyla 30.000 TL tutarlı ve E.2020/1491 sayılı dosyasıyla 10.000 TL",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "İlk derece mahkemesi davayı reddetti ve istinaf yolunu açık bıraktı.",
+      "dayanak": "11/12/2020 tarihinde Mahkeme, davanın reddine istinaf yolu açık olmak üzere karar vermiştir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Bölge mahkemesi bir takip için iptal kararı verdi, diğer takip için parasal sınırın altında diyerek istinafı kesin olarak reddetti.",
+      "dayanak": "E.2020/1491 sayılı icra dosyası yönünden ise takibe konu esas alacak miktarının kesinlik sınırının altında olduğu gerekçesiyle istinaf başvurusunun reddine kesin olmak üzere karar vermiştir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Anayasa Mahkemesi mahkemeye erişim hakkının ihlal edildiğine karar verdi.",
+      "dayanak": "Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki mahkemeye erişim hakkının İHLAL EDİLDİĞİNE,",
+      "alinti_benzerlik": 1.0,
+      "destek": "hayir",
+      "dogrulandi": false
+     },
+     {
+      "ne": "İhlalin giderilmesi için yeniden yargılama yapılmak üzere dosyanın ilgili mahkemeye gönderilmesine karar verildi.",
+      "dayanak": "Kararın bir örneğinin mahkemeye erişim hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak amacıyla",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "40.487,60 TL yargılama giderinin başvurucuya ödenmesine karar verildi.",
+      "dayanak": "487,60 TL harç ve 40.000 TL vekâlet ücretinden oluşan toplam 40.487,60 TL yargılama giderinin başvurucuya ÖDENMESİNE,",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "Başvurucu Vahap Aydın ve yeniden yargılama yapacak mahkemeler",
+    "yururluk": "",
+    "yururluk_dayanak": "",
+    "eksik_okuma": false
+   }
+  },
+  {
+   "no": 28,
+   "bolum": "KARARLARI",
+   "baslik": "Anayasa Mahkemesinin 30/6/2026 Tarihli ve 2021/61184 Başvuru Numaralı Kararı",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203-28.pdf",
+   "bilgi": {
+    "kaynak": "ocr",
+    "sayfa": 8,
+    "okunan": 8
+   },
+   "ozet": {
+    "konular": [
+     "hukuk-yargi"
+    ],
+    "onem": "dusuk",
+    "tek_cumle": "Mahkeme gerekçesiz karar verildiğine hükmedip dosyanın yeniden yargılanmasına karar verdi.",
+    "degisiklikler": [
+     {
+      "ne": "Gerekçeli karar hakkının ihlal edildiğine karar verildi.",
+      "dayanak": "B. Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki gerekçeli karar hakkının İHLAL EDİLDİĞİNE,",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Makul sürede yargılanma iddiası başvuru yolları tüketilmediği için kabul edilemez bulundu.",
+      "dayanak": "2. Makul sürede yargılanma hakkının ihlal edildiğine ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle KABUL EDİLEMEZ OLDUĞUNA,",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "İhlali gidermek için yeniden yargılama yapılmak üzere dosya İstanbul 8. Asliye Ticaret Mahkemesine gönderildi.",
+      "dayanak": "C. Kararın bir örneğinin gerekçeli karar hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere İstanbul 8. Asliye Ticaret Mahkemesine (E.2016/993, K.2017/280) GÖNDERİLMESİNE,",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Başvurucuların maddi ve manevi tazminat talebi reddedildi.",
+      "dayanak": "D. Başvurucuların tazminat talebinin REDDİNE,",
+      "alinti_benzerlik": 1.0,
+      "destek": "hayir",
+      "dogrulandi": false
+     },
+     {
+      "ne": "Harç ve vekalet ücretinden oluşan toplam 40.487,60 TL yargılama giderinin başvuruculara birlikte ödenmesine karar verildi.",
+      "dayanak": "E. 487,60 TL harç ve 40.000 TL vekâlet ücretinden oluşan toplam 40.487,60 TL yargılama giderinin başvuruculara MÜŞTEREKEN ÖDENMESİNE,",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Ödemenin dört ay içinde yapılması, gecikme olursa yasal faiz uygulanması kararlaştırıldı.",
+      "dayanak": "dört ay içinde yapılmasına, ödemede gecikme olması hâlinde bu sürenin sona erdiği tarihten ödeme tarihine kadar geçen süre için yasal FAİZ UYGULANMASINA,",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "Başvurucular Aslı, Ayda, Esra Baykal ve İstanbul 8. Asliye Ticaret Mahkemesi",
+    "yururluk": "",
+    "yururluk_dayanak": "",
+    "eksik_okuma": false
+   }
+  },
+  {
+   "no": 29,
+   "bolum": "KARARLARI",
+   "baslik": "Anayasa Mahkemesinin 1/7/2026 Tarihli ve 2022/50277 Başvuru Numaralı Kararı",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203-29.pdf",
+   "bilgi": {
+    "kaynak": "ocr",
+    "sayfa": 4,
+    "okunan": 4
+   },
+   "ozet": {
+    "konular": [
+     "hukuk-yargi"
+    ],
+    "onem": "dusuk",
+    "tek_cumle": "Anayasa Mahkemesi, IELTS puanı davasının reddine ilişkin adil yargılanma ve makul süre şikayetlerini kabul edilemez buldu.",
+    "degisiklikler": [
+     {
+      "ne": "Tüketici mahkemesi, bilirkişi raporuna dayanarak tazminat davasını reddetti.",
+      "dayanak": "Mahkeme 21/11/2019 tarihinde, bilirkişi raporuna dayanarak davanın reddine karar vermiştir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "hayir",
+      "dogrulandi": false
+     },
+     {
+      "ne": "Başvuru eğitim hakkı kapsamında incelenmedi.",
+      "dayanak": "başvurunun eğitim hakkı kapsamında incelenmesi mümkün değildir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Adil yargılanma şikayeti dayanaktan yoksun bulunarak kabul edilemez sayıldı.",
+      "dayanak": "Hakkaniyete uygun yargılanma hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle KABUL EDİLEMEZ OLDUĞUNA,",
+      "alinti_benzerlik": 1.0,
+      "destek": "hayir",
+      "dogrulandi": false
+     },
+     {
+      "ne": "Makul süre şikayeti başvuru yolları tüketilmediği için kabul edilemez sayıldı.",
+      "dayanak": "Makul sürede yargılanma hakkının ihlal edildiğine ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle KABUL EDİLEMEZ OLDUĞUNA,",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Yargılama giderleri başvurucular üzerinde bırakıldı.",
+      "dayanak": "Yargılama giderlerinin başvurucular üzerinde BIRAKILMASINA",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "Yalnızca başvurucular Miray Doğan ve Tanju Doğan",
+    "yururluk": "",
+    "yururluk_dayanak": "",
+    "eksik_okuma": false
+   }
+  },
+  {
+   "no": 30,
+   "bolum": "KARARLARI",
+   "baslik": "Anayasa Mahkemesinin 21/7/2026 Tarihli ve 2022/72639 Başvuru Numaralı Kararı",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203-30.pdf",
+   "bilgi": {
+    "kaynak": "ocr",
+    "sayfa": 9,
+    "okunan": 9
+   },
+   "ozet": {
+    "konular": [
+     "hukuk-yargi"
+    ],
+    "onem": "dusuk",
+    "tek_cumle": "Anayasa Mahkemesi tıbbi kusur bulmadı ama yirmi yılı aşan yargılama nedeniyle yaşam hakkının ihlal edildiğine karar verdi.",
+    "degisiklikler": [
+     {
+      "ne": "Doktorların ve hastanenin tedavisi tıp kurallarına uygun bulundu, yaşam hakkının esas yönünden ihlal olmadığına karar verildi.",
+      "dayanak": "Anayasa'nın 17. maddesinde güvence altına alınan yaşam hakkının maddi boyutunun İHLAL EDİLMEDİĞİNE,",
+      "alinti_benzerlik": 1.0,
+      "destek": "hayir",
+      "dogrulandi": false
+     },
+     {
+      "ne": "Yargılamanın çok uzun sürmesi nedeniyle yaşam hakkının usul yönünden ihlal edildiğine karar verildi.",
+      "dayanak": "Anayasa'nın 17. maddesinde güvence altına alınan yaşam hakkının usul boyutunun İHLAL EDİLDİĞİNE,",
+      "alinti_benzerlik": 1.0,
+      "destek": "hayir",
+      "dogrulandi": false
+     },
+     {
+      "ne": "Görevli mahkeme tartışması on yıldan, tüm dava süreci yirmi yıldan fazla sürdü.",
+      "dayanak": "Görüldüğü gibi görev ve yargı yolu mevzusunun neticeye bağlanması on yıldan fazla sürdüğü gibi tüm yargısal sürecin nihayete ermesi yirmi yıldan fazla sürmüştür.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Başvuruculara birlikte ödenmek üzere net 100.000 TL manevi tazminata karar verildi.",
+      "dayanak": "Başvuruculara net 100.000 TL manevi tazminatın MÜŞTEREKEN ÖDENMESİNE,",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Harç ve avukat ücreti olarak toplam 40.664,10 TL yargılama giderinin başvuruculara ödenmesine karar verildi.",
+      "dayanak": "664,10 TL harç ve 40.000 TL vekâlet ücretinden oluşan toplam 40.664,10 TL yargılama giderinin başvuruculara MÜŞTEREKEN ÖDENMESİNE,",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Yeniden yargılama yapılmasında hukuki yarar bulunmadığına karar verildi.",
+      "dayanak": "Başvuruda tespit edilen ihlal sebebi dikkate alındığında ihlalin ve sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmasında hukuki yarar bulunmamaktadır.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "Başvurucular Hasan ÖNAL ve Sıla SARGIN",
+    "yururluk": "",
+    "yururluk_dayanak": "",
+    "eksik_okuma": false
+   }
+  },
+  {
+   "no": 31,
+   "bolum": "KARARLARI",
+   "baslik": "Anayasa Mahkemesinin 22/7/2026 Tarihli ve 2023/28304 Başvuru Numaralı Kararı",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203-31.pdf",
+   "bilgi": {
+    "kaynak": "ocr",
+    "sayfa": 7,
+    "okunan": 7
+   },
+   "ozet": {
+    "konular": [
+     "hukuk-yargi"
+    ],
+    "onem": "dusuk",
+    "tek_cumle": "Mahkeme, bilgi talebi reddedilen avukatın ifade özgürlüğü şikayetini konu yönünden kabul edilemez buldu.",
+    "degisiklikler": [
+     {
+      "ne": "Başvurucu Dışişleri'nden 2019'daki toplantıya katılan sivil toplum örgütlerinin isimlerini istedi.",
+      "dayanak": "- 30/9/2019 tarihinde Dışişleri Bakanlığında gerçekleştirilen istişare toplantısına katılan sivil toplum örgütlerinin isimleri,",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Bilgi Edinme Değerlendirme Kurulu itirazın reddedilmesini kararlaştırdı.",
+      "dayanak": "itirazının reddedildiğinin itiraz sahibine bildirilmesine",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "İdare mahkemesi bilgi edinme davasının reddine karar verdi.",
+      "dayanak": "davanın reddine karar vermiştir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Bölge idare mahkemesi istinaf başvurusunu kesin olarak reddetti.",
+      "dayanak": "istinaf başvurusunun reddine kesin olarak karar vermiştir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Anayasa Mahkemesi ifade özgürlüğü iddiasını konu bakımından yetkisizlikten kabul edilemez buldu.",
+      "dayanak": "İfade özgürlüğünün ihlal edildiğine ilişkin iddianın konu bakımından yetkisizlik nedeniyle KABUL EDİLEMEZ OLDUĞUNA,",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Yargılama giderleri başvurucunun üzerinde bırakıldı.",
+      "dayanak": "Yargılama giderlerinin başvurucu üzerinde BIRAKILMASINA",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "Yalnızca bilgi talebinde bulunan başvurucu.",
+    "yururluk": "",
+    "yururluk_dayanak": "",
+    "eksik_okuma": false
+   }
+  },
+  {
+   "no": 32,
+   "bolum": "YARGITAY KARARI",
+   "baslik": "Yargıtay 9. Hukuk Dairesine Ait Karar",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203-32.pdf",
+   "bilgi": {
+    "kaynak": "ocr",
+    "sayfa": 4,
+    "okunan": 4
+   },
+   "ozet": {
+    "konular": [
+     "hukuk-yargi"
+    ],
+    "onem": "dusuk",
+    "tek_cumle": "Yargıtay, usul hataları nedeniyle Şırnak'taki ilave tediye kararını sonuca etkili olmadan kanun yararına bozdu.",
+    "degisiklikler": [
+     {
+      "ne": "Yargıtay, kanun yararına temyiz istemini kabul edip kararı sonuca etkili olmamak üzere kanun yararına bozdu.",
+      "dayanak": "Adalet Bakanlığının 6100 sayılı Kanun'un 363/1 hükmüne dayalı kanun yararına temyiz isteminin kabulü ile 363/2 hükmü gereğince kararın sonuca etkili olmamak üzere KANUN YARARINA BOZULMASINA",
+      "alinti_benzerlik": 1.0,
+      "destek": "hayir",
+      "dogrulandi": false
+     },
+     {
+      "ne": "Uyuşmazlık konuları belirlenmeden dosya bilirkişiye verildi.",
+      "dayanak": "uyuşmazlık konuları belirlenmeden dosyanın bilirkişiye verilmesi",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Bilirkişi raporuna itiraz imkanı tanınmadan tahkikat sona erdirildi, bu savunma hakkının kısıtlanması sayıldı.",
+      "dayanak": "bilirkişi raporuna itiraz etme imkanı tanınmadan tahkikatın sona erdirilmesi de savunma hakkının kısıtlanması niteliğindedir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "İhbar talebi kabul edildiği halde ihbar dilekçesi tebliğ edilmeden yargılama sonuçlandırıldı.",
+      "dayanak": "ihbar dilekçesinin usülüne uygun şekilde tebliği sağlanmadan yargılamanın sonuçlandırılması",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "Davanın tarafları ve ilk derece mahkemesi",
+    "yururluk": "",
+    "yururluk_dayanak": "",
+    "eksik_okuma": false
+   }
+  }
+ ]
+}
