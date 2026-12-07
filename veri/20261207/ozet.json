@@ -1,0 +1,118 @@
+{
+ "tarih": "20261207",
+ "sayi": "33453",
+ "maddeler": [
+  {
+   "no": 1,
+   "bolum": "YÖNETMELİKLER",
+   "baslik": "Anadolu Üniversitesi Türk Dünyası Uygulama ve Araştırma Merkezi Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261207-1.htm",
+   "bilgi": {
+    "kaynak": "htm",
+    "resim": 0
+   },
+   "ozet": {
+    "konular": [
+     "egitim",
+     "teskilat-atama"
+    ],
+    "onem": "dusuk",
+    "tek_cumle": "Anadolu Üniversitesi Türk Dünyası Merkezi'nin sertifika tanımı, görevleri ve yönetimi güncellendi, bazı hükümler kaldırıldı.",
+    "degisiklikler": [
+     {
+      "ne": "Sertifika, Merkez bünyesindeki eğitim faaliyetlerine katılımı gösterir belge olarak tanımlandı.",
+      "dayanak": "e) Sertifika: Merkez bünyesinde gerçekleştirilen eğitim faaliyetlerine katılımı gösterir belgeyi,",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Merkezin görevi, kamu kurumlarıyla protokollerle kurs ve sertifika programları düzenlemek olarak yazıldı.",
+      "dayanak": "d) Kamu kurum ve kuruluşlarıyla iş birliği protokolleri yaparak kurslar ve sertifika programları düzenlemek.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Müdüre yardımcı olmak üzere en fazla iki öğretim elemanı üç yıl süreyle müdür yardımcısı görevlendirilecek.",
+      "dayanak": "(3) Müdüre çalışmalarında yardımcı olmak üzere, Müdürün önerisi üzerine Rektör tarafından Üniversite öğretim elemanları arasından en fazla iki kişi üç yıl süreyle müdür yardımcısı olarak görevlendirilir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Yönetim Kurulu, görevlendirilen üç üye ile birlikte toplam beş üyeden oluşacak.",
+      "dayanak": "Müdürün önerisiyle Rektör tarafından görevlendirilen üç üye ile birlikte toplam beş üyeden oluşur.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Yönetmeliğin 13 üncü ve 14 üncü maddeleri kaldırıldı.",
+      "dayanak": "Aynı Yönetmeliğin 13 üncü ve 14 üncü maddeleri yürürlükten kaldırılmıştır.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "Merkez yöneticileri, görevli öğretim elemanları ve eğitimlere katılanlar",
+    "yururluk": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+    "yururluk_dayanak": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+    "eksik_okuma": false,
+    "yururluk_benzerlik": 1.0
+   }
+  },
+  {
+   "no": 2,
+   "bolum": "YÖNETMELİKLER",
+   "baslik": "Selçuk Üniversitesi Sürekli Eğitim Uygulama ve Araştırma Merkezi Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261207-2.htm",
+   "bilgi": {
+    "kaynak": "htm",
+    "resim": 0
+   },
+   "ozet": {
+    "konular": [
+     "egitim"
+    ],
+    "onem": "dusuk",
+    "tek_cumle": "Selçuk Üniversitesi Sürekli Eğitim Merkezi'nin Danışma Kurulu yapısı ve görevi yeniden düzenlendi.",
+    "degisiklikler": [
+     {
+      "ne": "Danışma Kurulu, Müdürün başkanlığında toplam yedi üyeden oluşur, altı üyeyi Rektör görevlendirir.",
+      "dayanak": "Danışma Kurulu; Müdürün başkanlığında, Merkezin faaliyet alanlarında çalışmaları bulunan Üniversitenin öğretim elemanları arasından Rektör tarafından görevlendirilen altı üye ile birlikte toplam yedi üyeden oluşur.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Üyelerin görev süresi üç yıldır, süresi dolan üye yeniden görevlendirilebilir.",
+      "dayanak": "Danışma Kurulu üyelerinin görev süresi üç yıldır. Görev süresi dolan üye yeniden aynı usulle görevlendirilebilir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Kurul, Müdürün çağrısı üzerine yılda en az bir kez toplanır.",
+      "dayanak": "Danışma Kurulu, Müdürün çağrısı üzerine yılda en az bir kez toplanır.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Kurulun görevi, Merkezin faaliyetlerine yönelik tavsiye niteliğindeki kararları Yönetim Kuruluna bildirmektir.",
+      "dayanak": "Danışma Kurulunun görevi; Merkezin faaliyetlerine yönelik görüş ve önerilerin yer aldığı kararları tavsiye niteliğinde Yönetim Kuruluna bildirmektir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "Selçuk Üniversitesi Sürekli Eğitim Merkezi yönetimi ve görevli öğretim elemanları",
+    "yururluk": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+    "yururluk_dayanak": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+    "eksik_okuma": false,
+    "yururluk_benzerlik": 1.0
+   }
+  }
+ ]
+}
