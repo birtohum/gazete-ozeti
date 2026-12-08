@@ -1,0 +1,89 @@
+{
+ "tarih": "20261208",
+ "sayi": "33454",
+ "maddeler": [
+  {
+   "no": 1,
+   "bolum": "YÖNETMELİKLER",
+   "baslik": "Eskişehir Osmangazi Üniversitesi Lisansüstü Eğitim ve Öğretim Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261208-1.htm",
+   "bilgi": {
+    "kaynak": "htm",
+    "resim": 0
+   },
+   "ozet": {
+    "konular": [
+     "egitim"
+    ],
+    "onem": "dusuk",
+    "tek_cumle": "Eskişehir Osmangazi'de lisansüstü tez izleme, başvuru ve yatay geçiş kuralları değişti.",
+    "degisiklikler": [
+     {
+      "ne": "22 nci maddede tüm tez izleme komitesi toplantıları çevrimiçi yapılabilecek.",
+      "dayanak": "Tüm tez izleme komitesi toplantıları çevrimiçi olarak yapılabilir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "32 nci maddede tüm tez izleme komitesi toplantıları çevrimiçi yapılabilecek.",
+      "dayanak": "Tüm tez izleme komitesi toplantıları çevrimiçi olarak yapılabilir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Lisans son yarıyıldaki adayların başvurusunun kabul edilip edilmeyeceğini Senato belirleyecek, durum öğrenci işleri yazısı ile kanıtlanacak ve yalnızca Türkiye'de YÖK nezdindeki üniversitelerin belgeleri kabul edilecek.",
+      "dayanak": "(5) Mezun olabilecek durumda olan lisans öğreniminin son yarıyılında olan adayların da başvurularının kabul edilip edilmeyeceği Senato tarafından belirlenir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Yatay geçiş başvurusu, ilgili anabilim/anasanat dalının olumlu ve gerekçeli görüşü ve enstitü yönetim kurulu kararı ile kesinleşecek.",
+      "dayanak": "Yatay geçiş başvurusu, ilgili enstitü anabilim/ anasanat dalının olumlu ve gerekçeli görüşü, enstitü yönetim kurulu kararı ile kesinleşir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "Eskişehir Osmangazi Üniversitesi lisansüstü öğrencileri ve başvuru adayları",
+    "yururluk": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+    "yururluk_dayanak": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+    "eksik_okuma": false,
+    "yururluk_benzerlik": 1.0
+   }
+  },
+  {
+   "no": 2,
+   "bolum": "YÖNETMELİKLER",
+   "baslik": "İstanbul Beykent Üniversitesi Ana Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261208-2.htm",
+   "bilgi": {
+    "kaynak": "htm",
+    "resim": 0
+   },
+   "ozet": {
+    "konular": [
+     "egitim"
+    ],
+    "onem": "dusuk",
+    "tek_cumle": "Beykent Üniversitesi Ana Yönetmeliği'nin 15. maddesindeki (e) bendi kaldırıldı.",
+    "degisiklikler": [
+     {
+      "ne": "Ana Yönetmeliğin 15. maddesinin birinci fıkrasındaki (e) bendi yürürlükten kaldırıldı.",
+      "dayanak": "İstanbul Beykent Üniversitesi Ana Yönetmeliğinin 15 inci maddesinin birinci fıkrasının (e) bendi yürürlükten kaldırılmıştır.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "İstanbul Beykent Üniversitesi",
+    "yururluk": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+    "yururluk_dayanak": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+    "eksik_okuma": false,
+    "yururluk_benzerlik": 1.0
+   }
+  }
+ ]
+}
