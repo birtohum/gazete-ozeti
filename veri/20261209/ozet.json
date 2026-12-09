@@ -1,0 +1,200 @@
+{
+ "tarih": "20261209",
+ "sayi": "33455",
+ "maddeler": [
+  {
+   "no": 1,
+   "bolum": "ANDLAŞMA",
+   "baslik": "Türkiye Üniversite Hastaneleri Dayanıklılık Projesine İlişkin Olarak Uluslararası İmar ve Kalkınma Bankası ile İmzalanan Hibe Anlaşması",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261209-1.pdf",
+   "bilgi": {
+    "kaynak": "ocr",
+    "sayfa": 21,
+    "okunan": 20
+   },
+   "ozet": {
+    "konular": [
+     "uluslararasi",
+     "saglik-ilac"
+    ],
+    "onem": "orta",
+    "tek_cumle": "Dünya Bankası, dokuz ildeki üniversite hastanelerinin depreme hazırlık projesinin hazırlanması için 3 milyon dolar hibe veriyor.",
+    "degisiklikler": [
+     {
+      "ne": "Banka, 3 milyon ABD dolarını aşmayan bir hibe vermeyi teklif ediyor.",
+      "dayanak": "(3.000.000 ABD doları) aşmayan tutarda bir hibe (\"Hibe\") sağlamayı teklif ettiğini",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Para, dokuz ildeki seçili üniversite hastanelerinin depreme dayanıklılık projesinin hazırlanması için kullanılacak.",
+      "dayanak": "dokuz ilindeki seçili üniversite hastanelerinde sismik dayanıklılığın, halk sağlığı acil durum hazırlığının ve kritik",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Bu hibe, asıl projenin Banka tarafından finanse edileceği taahhüdü anlamına gelmiyor.",
+      "dayanak": "yardımcı olmak üzere IBRD veya IDA açısından herhangi bir taahhüt teşkil etmediğini veya böyle bir taahhüt",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Faaliyetlerin uygulanmasından Çevre, Şehircilik ve İklim Değişikliği Bakanlığı bünyesindeki Uygulama Birimi sorumlu olacak.",
+      "dayanak": "Faaliyetlerin uygulanmasına ilişkin genel sorumluluğu UB'ye verecektir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Hibenin kullanım süresi 31 Temmuz 2027'de sona eriyor.",
+      "dayanak": "Kapanış Tarihi, 31 Temmuz 2027'dir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Anlaşma imzalanmadan önce yapılmış ödemeler hibeden ödenemez.",
+      "dayanak": "imza tarihinden önce yapılan ödemeler için hiçbir çekiş yapılamaz.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı, Sağlık Bakanlığı ve seçili üniversite hastaneleri",
+    "yururluk": "Alıcı açısından Resmî Gazete'de yayımlandığı tarihte, Banka açısından ise imzalandığı tarihte",
+    "yururluk_dayanak": "işbu Anlaşma Alıcı açısından Resmî Gazete'de yayımlandığı tarihte, Banka açısından ise",
+    "eksik_okuma": true,
+    "yururluk_benzerlik": 1.0
+   }
+  },
+  {
+   "no": 2,
+   "bolum": "YÖNETMELİK",
+   "baslik": "İstanbul Kültür Üniversitesi Sürdürülebilir Kalkınma Uygulama ve Araştırma Merkezi Yönetmeliği",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261209-2.htm",
+   "bilgi": {
+    "kaynak": "htm",
+    "resim": 0
+   },
+   "ozet": {
+    "konular": [
+     "egitim",
+     "cevre"
+    ],
+    "onem": "dusuk",
+    "tek_cumle": "İstanbul Kültür Üniversitesinde Sürdürülebilir Kalkınma Merkezi kuruldu, amaçları ve yönetimi düzenlendi.",
+    "degisiklikler": [
+     {
+      "ne": "Bu yönetmelik merkezin amaç, faaliyet ve yönetim esaslarını düzenliyor.",
+      "dayanak": "Bu Yönetmeliğin amacı; İstanbul Kültür Üniversitesi Sürdürülebilir Kalkınma Uygulama ve Araştırma Merkezinin",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Merkez, sürdürülebilir kalkınma amaçları doğrultusunda proje ve araştırma ile yaşam koşullarını iyileştirmeye katkı verecek.",
+      "dayanak": "Sürdürülebilir Kalkınma Amaçları (SKA) doğrultusunda yürütülecek proje, araştırma ve uygulamalar vasıtasıyla",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Merkez, üniversitenin sürdürülebilirlik sıralamalarındaki çalışmalarını koordine edip raporlayacak ve üniversiteyi temsil edecek.",
+      "dayanak": "benzeri değerlendirmeler kapsamındaki çalışmalarını koordine etmek, raporlamak ve Üniversiteyi bu alanda temsil etmek.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Merkezin yönetim organları belirlendi.",
+      "dayanak": "Merkezin yönetim organları şunlardır:",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Müdür, Rektör tarafından öğretim elemanları arasından üç yıllığına görevlendiriliyor.",
+      "dayanak": "Müdür, Merkezin faaliyet alanları ile ilgili çalışmaları bulunan Üniversitenin öğretim elemanları arasından Rektör tarafından üç yıllık süre için görevlendirilir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Danışma Kurulu en az on, en fazla elli üyeden oluşuyor.",
+      "dayanak": "Rektör tarafından üç yıllık süre için görevlendirilen en az on, en fazla elli üyeden oluşur.",
+      "alinti_benzerlik": 1.0,
+      "destek": "hayir",
+      "dogrulandi": false
+     }
+    ],
+    "kimi_etkiler": "İstanbul Kültür Üniversitesi öğrencileri, öğretim elemanları ve personeli",
+    "yururluk": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+    "yururluk_dayanak": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+    "eksik_okuma": false,
+    "yururluk_benzerlik": 1.0
+   }
+  },
+  {
+   "no": 3,
+   "bolum": "DANIŞTAY KARARI",
+   "baslik": "Danıştay Dördüncü Dairesine Ait Karar",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261209-3.pdf",
+   "bilgi": {
+    "kaynak": "ocr",
+    "sayfa": 9,
+    "okunan": 9
+   },
+   "ozet": {
+    "konular": [
+     "hukuk-yargi"
+    ],
+    "onem": "dusuk",
+    "tek_cumle": "Danıştay, Vıkıf taşınmazında kira bitince 2886'ya göre tahliyenin hukuka uygun olduğuna karar verdi.",
+    "degisiklikler": [
+     {
+      "ne": "Taşınmaz açık ihaleyle 12/06/2019 başlangıçlı ve 31/12/2020 bitişli sözleşmeyle kiraya verildi, 2021-2023'te yenilendi.",
+      "dayanak": "Devlet İhale Kanunu'nun 45. maddesi kapsamında yapılan açık ihale sonucu 12/06/2019 başlangıç ve 31/12/2020 bitiş tarihli kira sözleşmesi ile davacıya kiralandığı",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "İdare 31/12/2023'ten sonra boş teslim istenip 2024 için sözleşmenin yenilenmeyeceğini bildirdi.",
+      "dayanak": "31/12/2023 tarihinden itibaren idarece boş olarak teslim edilmesi ve kira sözleşmesinin 2024 yılı için yenilenmeyeceğine ilişkin davacılara bildirim yapıldığı",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Alt mahkemeler tahliye için önce adli yargıda kira fesih ve tahliye davası açılması gerekir demişti.",
+      "dayanak": "özel hukuk hükümlerine tâbi olan kira sözleşmesinin usulüne uygun olarak feshedilebilmesi için öncelikle görevli ve yetkili adli yargı mercinde kira sözleşmesinin feshi ve tahliye davası açılması gerektiği",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Danıştay, idarenin kira bitimini veya yenilememe durumunu bildirme zorunluluğu yok dedi.",
+      "dayanak": "kira sözleşmesinin tarafı olan müdahilin, kiracılarına kira süresinin dolduğuna veya kira sözleşmesinin yenilenmeyeceğine ilişkin herhangi bir bildirim yapma zorunluluğu bulunmamaktadır.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Bölge İdare Mahkemesi kararı, kesinleşmiş sonucu değiştirmeden kanun yararına bozuldu.",
+      "dayanak": "hükmün hukuki sonuçlarına etkili olmamak üzere KANUN YARARINA BOZULMASINA",
+      "alinti_benzerlik": 1.0,
+      "destek": "hayir",
+      "dogrulandi": false
+     }
+    ],
+    "kimi_etkiler": "Davacı kiracı, Şehitkamil Kaymakamlığı ve Vakıflar Genel Müdürlüğü",
+    "yururluk": "",
+    "yururluk_dayanak": "",
+    "eksik_okuma": false
+   }
+  }
+ ]
+}
