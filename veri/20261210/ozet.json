@@ -1,0 +1,622 @@
+{
+ "tarih": "20261210",
+ "sayi": "33456",
+ "maddeler": [
+  {
+   "no": 1,
+   "bolum": "KANUN",
+   "baslik": "7599 Yenilenebilir Enerji Kaynaklarının Elektrik Enerjisi Üretimi Amaçlı Kullanımına İlişkin Kanun ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261210-1.htm",
+   "bilgi": {
+    "kaynak": "htm",
+    "resim": 0
+   },
+   "ozet": {
+    "konular": [
+     "sgk-calisma",
+     "vergi",
+     "enerji",
+     "kamu-personeli"
+    ],
+    "onem": "yuksek",
+    "tek_cumle": "Kanun GSS prim affı, süre uzatımları, vergi ve enerji değişiklikleri getiriyor.",
+    "degisiklikler": [
+     {
+      "ne": "1/1/2017 öncesine ait ödenmemiş genel sağlık sigortası primleri ile gecikme cezası ve zammı alınmayacak, ödenmiş primler iade edilmeyecek.",
+      "dayanak": "1/1/2017 tarihinden önceye ait olup ödenmemiş genel sağlık sigortası primleri ile gecikme cezası ve gecikme zammı gibi ferî alacaklarının tamamının tahsilinden vazgeçilir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Geçici 10 uncu maddedeki 31/12/2025 tarihi 31/12/2028, 31/12/2026 tarihi 31/12/2029 olarak değiştirildi.",
+      "dayanak": "“31/12/2025” ibaresi “31/12/2028” şeklinde ve “31/12/2026” ibaresi “31/12/2029” şeklinde değiştirilmiştir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "32 nci maddenin sekizinci fıkrasına kıymetli maden ve petrol rafinerileri ile tütün ve alkollü içki üreticileri hariç ibaresi eklendi.",
+      "dayanak": "(kıymetli maden rafinerileri, petrol rafinerileri, tütün mamulleri ve alkollü içki üreticileri hariç)",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Yenilenebilir enerji kaynak alanları ve bağlantı kapasitelerinin tahsisi yarışma ile yapılacak.",
+      "dayanak": "Yenilenebilir enerji kaynak alanları ve bağlantı kapasitelerinin tahsisi yarışma ile yapılır.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "On yılını bitiren ve kurulu gücü en az 750 kilovat olan lisanssız tesisler fiyat farkı ve lisans bedelini ödeyerek lisanslı üretime geçebilecek.",
+      "dayanak": "On yıllık süresini bitiren ve elektriksel kurulu gücü asgari 750 kilovat olan lisanssız üretim faaliyeti",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Polis meslek yüksekokullarına başvuru yapacak adaylarda aranacak şartları gösteren 10/A maddesi eklendi.",
+      "dayanak": "Polis meslek yüksek okullarına başvuru yapacak adaylarda aşağıdaki şartlar aranır:",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "GSS borçlular, işverenler, vergi mükellefleri, enerji üreticileri, polis adayları",
+    "yururluk": "2 nci maddesi 14/9/2026 tarihinden itibaren geçerli olmak üzere yayımı tarihinde; 11 inci maddesi 2027 yılı ve izleyen vergilendirme dönemlerinde elde edilen kazançlara uygulanmak üzere yayımı tarihinde; diğer maddeleri yayımı tarihinde yürürlüğe girer.",
+    "yururluk_dayanak": "2 nci maddesi 14/9/2026 tarihinden itibaren geçerli olmak üzere yayımı tarihinde,",
+    "eksik_okuma": false,
+    "yururluk_benzerlik": 1.0
+   }
+  },
+  {
+   "no": 2,
+   "bolum": "MİLLETLERARASI ANDLAŞMA",
+   "baslik": "2022 Yılı Türkiye İçin Yıllık Eylem Planına Yönelik Finansman Anlaşmasına 1 No’lu Zeyilnamenin Onaylanması Hakkında Karar (Karar Sayısı: 12106)",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261210-2.pdf",
+   "bilgi": {
+    "kaynak": "ocr",
+    "sayfa": 50,
+    "okunan": 20
+   },
+   "ozet": {
+    "konular": [
+     "uluslararasi",
+     "ulastirma"
+    ],
+    "onem": "orta",
+    "tek_cumle": "Türkiye-AB 2022 finansman anlaşması güncellendi, ulaştırma eylemi yenilendi ve uygulama süreleri uzatıldı.",
+    "degisiklikler": [
+     {
+      "ne": "Eski Eylem 7 'Sürdürülebilir Kentsel Hareketlilik ve Güvenilir Ulaştırma (SUMART)' yerine yeni Eylem 7 'Bağlantısallıkta Avrupa Yatırım Ortaklığı (EPIC)' geldi.",
+      "dayanak": "Eylem 7 – Bağlantısallıkta Avrupa Yatırım Ortaklığı (EPIC)",
+      "alinti_benzerlik": 1.0,
+      "destek": "hayir",
+      "dogrulandi": false
+     },
+     {
+      "ne": "Programın toplam tahmini maliyeti 191.543.333 Avro, AB katkısı en fazla 142.988.000 Avro olarak belirlendi.",
+      "dayanak": "Bu Program’ın toplam tahmini maliyeti 191.543.333 Avrodur ve bu Program için azami Birlik katkısı 142.988.000 Avro olarak belirlenmiştir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Anlaşmanın icra dönemi akdedilmeden itibaren 15 yıl oldu.",
+      "dayanak": "(1) Bu Finansman Anlaşması’nın II. Ekin (Genel Koşullar) 12. maddesinde tanımlanan icra dönemi bu Finansman Anlaşması’nın akdedilmesinden itibaren 15 yıldır.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Operasyonel uygulama dönemi akdedilmeden itibaren 12 yıl oldu.",
+      "dayanak": "(2) Bu Finansman Anlaşması’nın II. Ekin (Genel Koşullar) 12. maddesinde tanımlanan operasyonel uygulama döneminin süresi bu Finansman Anlaşması’nın akdedilmesinden itibaren 12 yıldır.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "EPIC eyleminin toplam maliyeti ve AB katkısı 15.000.000 Avro oldu.",
+      "dayanak": "Toplam tahmini maliyet: 15 000 000 Avro Toplam AB bütçesi katkısı tutarı: 15 000 000 Avro",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "1 No'lu Zeyilname'nin onaylanmasına karar verildi.",
+      "dayanak": "“2022 Yılı Türkiye İçin Yıllık Eylem Planına Yönelik Finansman Anlaşmasına 1 No’lu Zeyilname”nin onaylanmasına, 244 sayılı Kanunun 5 inci maddesi ile 9 sayılı Cumhurbaşkanlığı Kararnamesinin 2 nci ve 3 üncü maddeleri gereğince karar verilmiştir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "Ulaştırma bağlantısallığı projelerindeki kamu kurumları, altyapı operatörleri ve finans kuruluşları",
+    "yururluk": "Komisyonun iç usullerin tamamlandığını doğrulayan bildirimi aldığı tarihte yürürlüğe girer.",
+    "yururluk_dayanak": "Bu Zeyilname, Komisyonun IPA III faydalanıcısından, Finansman Anlaşması'nın yürürlüğe girmesi için gerekli olan, IPA III faydalanıcısının iç usullerini tamamladığını doğrulayan bir bildirim aldığı tarihte yürürlüğe girer.",
+    "eksik_okuma": true,
+    "yururluk_benzerlik": 1.0
+   }
+  },
+  {
+   "no": 3,
+   "bolum": "CUMHURBAŞKANI KARARLARI",
+   "baslik": "193 Sayılı Gelir Vergisi Kanununun 94 üncü Maddesinin İkinci Fıkrası ile 5520 Sayılı Kurumlar Vergisi Kanununun 30 uncu Maddesinin Yedinci Fıkrası Kapsamında Vergi Kesintisi Yapılacak Ülkeler ile Uygulanacak Vergi Kesintisi Oranlarının Belirlenmesine İlişkin Karar (Karar Sayısı: 12107)",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261210-3.pdf",
+   "bilgi": {
+    "kaynak": "ocr",
+    "sayfa": 2,
+    "okunan": 2
+   },
+   "ozet": {
+    "konular": [
+     "vergi"
+    ],
+    "onem": "orta",
+    "tek_cumle": "Bahamalar ve Curaçao'da yerleşiklere yapılan ödemelere mal ve hisse hariç yüzde 30 kesinti uygulanacak.",
+    "degisiklikler": [
+     {
+      "ne": "Vergi kesintisi uygulanacak ülkeler Bahamalar ve Curaçao olarak belirlendi.",
+      "dayanak": "1- BAHAMALAR\n2- CURAÇAO",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Bu ülkelerde yerleşik veya faaliyet gösterenlere nakden, hesaben veya tahakkukla yapılan her türlü ödeme kapsama alındı.",
+      "dayanak": "nakden veya hesaben yapılan ya da tahakkuk ettirilen her türlü ödemeler üzerinden,",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Emsal fiyata uygun mal alımlarında kesinti oranı %0 oldu.",
+      "dayanak": "a) Emsaline uygun fiyatlarla satın alınan mallar için %0,",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Emsal fiyata uygun iştirak hissesi alımlarında kesinti oranı %0 oldu.",
+      "dayanak": "b) Emsaline uygun fiyatlarla satın alınan iştirak hisseleri için %0,",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Bu iki kalem dışındaki diğer ödemelerde kesinti oranı %30 oldu.",
+      "dayanak": "c) (a) ve (b) bentlerinde sayılanlar dışında kalan diğer ödemeler için %30",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Yurt dışı finans kuruluşu borçlanmaları ile sigorta ve reasürans ödemelerinden bu Karara göre kesinti yapılmayacak.",
+      "dayanak": "faiz ve kâr payı ödemeleri ile sigorta ve reasürans ödemeleri üzerinden bu Karar uyarınca vergi kesintisi yapılmaz.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "Bahamalar ve Curaçao'ya ödeme yapanlar",
+    "yururluk": "Bu Karar yayımı tarihini izleyen ayın başında yürürlüğe girer.",
+    "yururluk_dayanak": "Bu Karar yayımı tarihini izleyen ayın başında yürürlüğe girer.",
+    "eksik_okuma": false,
+    "yururluk_benzerlik": 1.0
+   }
+  },
+  {
+   "no": 4,
+   "bolum": "CUMHURBAŞKANI KARARLARI",
+   "baslik": "Tarım Sigortaları Havuzu Tarafından 2026 Yılında Kapsama Alınacak Riskler, Ürünler ve Bölgeler ile Prim Desteği Oranlarına İlişkin Kararda Değişiklik Yapılmasına Dair Karar (Karar Sayısı: 12108)",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261210-4.pdf",
+   "bilgi": {
+    "kaynak": "ocr",
+    "sayfa": 1,
+    "okunan": 1
+   },
+   "ozet": {
+    "konular": [
+     "tarim-hayvancilik"
+    ],
+    "onem": "orta",
+    "tek_cumle": "Kayıtlı buğday, arpa, çavdar ve tritikale üreticilerine gelir koruma sigortası geldi, primin %60'ı Bakanlık bütçesinden ödenecek.",
+    "degisiklikler": [
+     {
+      "ne": "Ekmeklik ve makarnalık buğday, arpa, çavdar ve tritikalede verim değişimi ve fiyat farkından doğan gelir kaybı Tarım Sigortaları Havuzu teminatına alındı.",
+      "dayanak": "Gelir koruma sigortasıyla, ekmeklik ve makarnalık buğday, arpa, çavdar ve tritikale ürünlerinde verim değişimi ve Toprak Mahsulleri Ofisi Genel Müdürlüğü alım baremine göre Konya Ticaret Borsasında hasat sonrası oluşan ürün fiyatının",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Gelir koruma sigortasında primin %60'ı Tarım ve Orman Bakanlığı bütçesinden Havuza aktarılarak karşılanacak.",
+      "dayanak": "(6) Gelir koruma sigortasında; sigorta priminin %60’ı oranında prim desteği, Tarım ve Orman Bakanlığı bütçesinin ilgili tertibinden Tarım Sigortaları Havuzuna aktarılarak karşılanır.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "Kayıt sistemlerine kayıtlı buğday, arpa, çavdar ve tritikale üreticileri",
+    "yururluk": "Bu Karar 1/11/2026 tarihinden geçerli olmak üzere yayımı tarihinde yürürlüğe girer.",
+    "yururluk_dayanak": "Bu Karar 1/11/2026 tarihinden geçerli olmak üzere yayımı tarihinde yürürlüğe girer.",
+    "eksik_okuma": false,
+    "yururluk_benzerlik": 1.0
+   }
+  },
+  {
+   "no": 5,
+   "bolum": "CUMHURBAŞKANI KARARLARI",
+   "baslik": "Tarım Sigortaları Havuzu Tarafından 2027 Yılında Kapsama Alınacak Riskler, Ürünler ve Bölgeler ile Prim Desteği Oranlarına İlişkin Karar (Karar Sayısı: 12109)",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261210-5.pdf",
+   "bilgi": {
+    "kaynak": "ocr",
+    "sayfa": 4,
+    "okunan": 4
+   },
+   "ozet": {
+    "konular": [
+     "tarim-hayvancilik"
+    ],
+    "onem": "orta",
+    "tek_cumle": "2027 yılı tarım sigortaları kapsamındaki ürünler, riskler ve prim destek oranları belirlendi.",
+    "degisiklikler": [
+     {
+      "ne": "2027’de tarım sigortası priminin genel olarak yarısını devlet karşılayacak.",
+      "dayanak": "Bu Karar kapsamında belirlenen riskler için genel olarak 2027 yılında, sigorta priminin %50'si oranında prim desteği Tarım Sigortaları Havuzuna Tarım ve Orman Bakanlığı bütçesinin ilgili tertibinden aktarılarak karşılanır.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Bazı meyve, sebze ve fidanlarda don sigortası priminin %70’ini devlet karşılayacak.",
+      "dayanak": "Açık alanda yetiştirilen meyveler, yağgülü, enginar, şekerpancarı, çerezlik kabak, domates, biber, patlıcan, karpuz, kavun, patates ürünleri ile meyve ve bağ fidanlarında, don riski priminin %70'i oranında prim desteği",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Köy bazlı verim sigortası ve Temel Sigorta Paketi’nde %70, belirli süt sığırlarında %60 destek verilecek.",
+      "dayanak": "Köy bazlı verim sigortasının (pilot proje dahil) %70'i, Temel Sigorta Paketinin %70'i, büyükbaş dar kapsamlı-2 (20 ay ve üzeri dişi süt sığırlarının) sigorta tarifesinin ise %60'ı oranında prim desteği",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Bitkisel ürünlerde dolu ile fırtına, sel, yangın gibi riskler sigorta kapsamında olacak.",
+      "dayanak": "Bu Karar kapsamında bitkisel ürünler için dolu ana riski ile birlikte fırtına, hortum, yangın, heyelan, deprem, sel ve su baskını",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Kayıtlı büyükbaş hayvanlarda ölüm riski sigorta kapsamında olacak.",
+      "dayanak": "Tarım ve Orman Bakanlığınca belirlenen kayıt sistemlerine kayıtlı büyükbaş hayvanlar için ölüm riski",
+      "alinti_benzerlik": 1.0,
+      "destek": "hayir",
+      "dogrulandi": false
+     },
+     {
+      "ne": "Haksız destek alan üretici 5 yıl hiçbir destekten yararlanamayacak.",
+      "dayanak": "haksız yere yararlandığı tespit edilen üreticiler, beş yıl süreyle hiçbir destekleme programından yararlandırılmaz.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "Kayıtlı çiftçiler ve hayvancılık işletmeleri",
+    "yururluk": "Bu Karar 1/1/2027 tarihinde yürürlüğe girer.",
+    "yururluk_dayanak": "Bu Karar 1/1/2027 tarihinde yürürlüğe girer.",
+    "eksik_okuma": false,
+    "yururluk_benzerlik": 1.0
+   }
+  },
+  {
+   "no": 6,
+   "bolum": "ANAYASA MAHKEMESİ BAŞKANLIĞINA SEÇME KARARI",
+   "baslik": "Anayasa Mahkemesi Başkanlığına Muhterem İNCE’nin Seçilmesine Dair Karar",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261210-6.pdf",
+   "bilgi": {
+    "kaynak": "ocr",
+    "sayfa": 1,
+    "okunan": 1
+   },
+   "ozet": {
+    "konular": [
+     "teskilat-atama"
+    ],
+    "onem": "dusuk",
+    "tek_cumle": "Muhterem İNCE 9 Aralık 2026 seçimiyle Anayasa Mahkemesi Başkanlığına seçildi.",
+    "degisiklikler": [
+     {
+      "ne": "Muhterem İNCE Anayasa Mahkemesi Başkanı olarak seçildi.",
+      "dayanak": "9/12/2026 tarihinde yapılan seçimde, Anayasa Mahkemesi Başkanlığına Sayın Muhterem İNCE seçilmiştir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "Anayasa Mahkemesi Başkanlığı",
+    "yururluk": "",
+    "yururluk_dayanak": "",
+    "eksik_okuma": false
+   }
+  },
+  {
+   "no": 7,
+   "bolum": "YÖNETMELİKLER",
+   "baslik": "Kamu Konutları Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik (Karar Sayısı: 12110)",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261210-7.pdf",
+   "bilgi": {
+    "kaynak": "ocr",
+    "sayfa": 1,
+    "okunan": 1
+   },
+   "ozet": {
+    "konular": [
+     "kamu-personeli"
+    ],
+    "onem": "dusuk",
+    "tek_cumle": "Sayıştay Başsavcısı görev tahsisli konut listesine eklendi, uzman denetçi unvanı denetçi oldu.",
+    "degisiklikler": [
+     {
+      "ne": "Sayıştay Başsavcısı, görev tahsisli konut listesindeki Sayıştay bölümüne eklendi.",
+      "dayanak": "“D - Sayıştay:” başlıklı bölümüne “Üye,” ibaresinden sonra gelmek üzere “Başsavcı,” ibaresi eklenmiş",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Sayıştay bölümündeki 'Birinci Sınıfa Ayrılmış Uzman Denetçi' ifadesi 'Denetçi' oldu.",
+      "dayanak": "“Birinci Sınıfa Ayrılmış Uzman Denetçi” ibaresi “Denetçi” şeklinde değiştirilmiştir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "Sayıştay Başsavcısı ve Sayıştay denetçileri",
+    "yururluk": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+    "yururluk_dayanak": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+    "eksik_okuma": false,
+    "yururluk_benzerlik": 1.0
+   }
+  },
+  {
+   "no": 8,
+   "bolum": "YÖNETMELİKLER",
+   "baslik": "İşyeri Açma ve Çalışma Ruhsatlarına İlişkin Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik (Karar Sayısı: 12111)",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261210-8.pdf",
+   "bilgi": {
+    "kaynak": "ocr",
+    "sayfa": 2,
+    "okunan": 2
+   },
+   "ozet": {
+    "hata": "özet JSON'u okunamadı"
+   }
+  },
+  {
+   "no": 9,
+   "bolum": "YÖNETMELİKLER",
+   "baslik": "Basın İlân Kurumu Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261210-9.htm",
+   "bilgi": {
+    "kaynak": "htm",
+    "resim": 0
+   },
+   "ozet": {
+    "konular": [
+     "diger"
+    ],
+    "onem": "orta",
+    "tek_cumle": "Basın İlân Kurumu Yönetmeliğinin 108 inci maddesindeki ibare değiştirildi.",
+    "degisiklikler": [
+     {
+      "ne": "108 inci maddenin ikinci fıkrasındaki “süresiz ve kesin” ibaresi “kesin ve en az kırk sekiz ay (48 ay) vadeli” olarak değiştirildi.",
+      "dayanak": "“süresiz ve kesin” ibaresi “kesin ve en az kırk sekiz ay (48 ay) vadeli” şeklinde değiştirilmiştir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "Basın İlân Kurumu Yönetmeliğine tabi olanlar",
+    "yururluk": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+    "yururluk_dayanak": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+    "eksik_okuma": false,
+    "yururluk_benzerlik": 1.0
+   }
+  },
+  {
+   "no": 10,
+   "bolum": "TEBLİĞLER",
+   "baslik": "Muhasebat Genel Müdürlüğü Genel Tebliği (Sıra No: 71) Genel Yönetim Mali İstatistiklerinde Değişiklik Yapılmasına Dair Tebliğ (Sıra No: 101)",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261210-10.htm",
+   "bilgi": {
+    "kaynak": "htm",
+    "resim": 0
+   },
+   "ozet": {
+    "konular": [
+     "diger"
+    ],
+    "onem": "dusuk",
+    "tek_cumle": "Kamu idarelerinin mali istatistik verilerini hangi sistemden ve hangi sürelerde göndereceği güncellendi.",
+    "degisiklikler": [
+     {
+      "ne": "BKMYBS üzerinden muhasebe tutan kamu idarelerinin verileri bu sistem üzerinden alınacak.",
+      "dayanak": "Muhasebe işlemlerini Bakanlığın Bütünleşik Kamu Mali Yönetim Bilişim Sistemi (BKMYBS) üzerinden yürüten kamu idarelerinin verileri söz konusu sistem üzerinden derlenir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Birimler adına açılan özel hesaplar da genel yönetim sektörü kapsamına alındı.",
+      "dayanak": "Bu hususlar Hazine ve Maliye Bakanlığınca uluslararası standartlara bağlı olarak değerlendirilmiş olup EK’teki listede yer alan birimler ile bu birimler adına açılan özel hesaplar genel yönetim sektörü kapsamındadır.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Bakanlık istatistik ve analiz hazırlanırken birimlerden ek açıklama ve bilgi isteyebilecek.",
+      "dayanak": "(3) Bakanlıkça, mali istatistik ve analizlerin hazırlanması sürecinde gerektiğinde ilgili birimlerden ek açıklama ve bilgi istenir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Son gün saat 23.59'a kadar gönderilen veri süresinde sayılacak, son gün tatilse ilk iş günü son gün olacak.",
+      "dayanak": "Veri giriş süresinin son günü saat 23:59’a kadar gönderilen veriler süresinde gönderilmiş sayılır. Veri giriş süresinin son gününün resmî tatil olması durumunda takip eden ilk iş günü veri giriş süresinin son günüdür.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Verileri süresinde göndermeyen birimlerin mali hizmetler yöneticisi ve muhasebe yetkilisine bir aylık net ödeme tutarında idari para cezası verilecek.",
+      "dayanak": "her türlü aylık, ödenek, zam ve tazminat dâhil yapılan bir aylık net ödemeler toplamı tutarında idari para cezası verilir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "hayir",
+      "dogrulandi": false
+     },
+     {
+      "ne": "İlk kez kapsama alınan birimler geçmiş yıllara ait istenen verileri bildirilen sürede gönderecek.",
+      "dayanak": "Genel yönetim sektörü kapsamına ilk defa alınan birimler, Bakanlık tarafından talep edilen geçmiş yıllara ait verilerini Bakanlıkça bildirilen süreler içerisinde Bakanlığa gönderir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "Genel yönetim kapsamındaki kamu idareleri ve veri girişiyle görevli personel",
+    "yururluk": "Bu Tebliğ yayımı tarihinde yürürlüğe girer.",
+    "yururluk_dayanak": "Bu Tebliğ yayımı tarihinde yürürlüğe girer.",
+    "eksik_okuma": false,
+    "yururluk_benzerlik": 1.0
+   }
+  },
+  {
+   "no": 11,
+   "bolum": "TEBLİĞLER",
+   "baslik": "6102 Sayılı Türk Ticaret Kanununa Göre 2027 Yılında Uygulanacak Olan İdari Para Cezalarına İlişkin Tebliğ",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261210-11.htm",
+   "bilgi": {
+    "kaynak": "htm",
+    "resim": 0
+   },
+   "ozet": {
+    "konular": [
+     "ticaret-sirket"
+    ],
+    "onem": "orta",
+    "tek_cumle": "2027 yılında Türk Ticaret Kanunu'na göre uygulanacak idari para cezaları yeniden belirlendi.",
+    "degisiklikler": [
+     {
+      "ne": "İdari para cezaları %27,83 oranında artırılarak yeniden belirlendi.",
+      "dayanak": "% 27,83 (yirmi yedi virgül seksen üç) oranında artırılarak yeniden belirlenmesidir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "33 üncü maddenin ikinci fıkrasındaki ceza miktarı 28.370 Türk Lirası olarak belirlendi.",
+      "dayanak": "6102 sayılı Kanunun 33 üncü maddesinin; Türk Lirası İkinci fıkrasındaki ceza miktarı 28.370",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "38 inci maddenin birinci fıkrasındaki ceza miktarı 56.811 Türk Lirası olarak belirlendi.",
+      "dayanak": "6102 sayılı Kanunun 38 inci maddesinin; Türk Lirası Birinci fıkrasındaki ceza miktarı 56.811",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "51 inci maddenin ikinci fıkrasındaki ceza miktarı 56.811 Türk Lirası olarak belirlendi.",
+      "dayanak": "6102 sayılı Kanunun 51 inci maddesinin; Türk Lirası İkinci fıkrasındaki ceza miktarı 56.811",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "562 nci maddenin birinci fıkra (a) bendi ve ikinci fıkrasındaki ceza miktarı 113.764 Türk Lirası olarak belirlendi.",
+      "dayanak": "Birinci fıkrasındaki ceza miktarı (a) bendi 113.764 (b) bendi (c) bendi (d) bendi (e) bendi (f) bendi İkinci fıkrasındaki ceza miktarı 113.764",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "562 nci maddenin onüçüncü fıkra (a) bendindeki ceza miktarı 222.169 Türk Lirası olarak belirlendi.",
+      "dayanak": "Onüçüncü fıkrasındaki ceza miktarı (a) bendi 222.169",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "6102 sayılı Kanun uyarınca ceza uygulanacak kişiler",
+    "yururluk": "Bu Tebliğ 1/1/2027 tarihinde yürürlüğe girer.",
+    "yururluk_dayanak": "Bu Tebliğ 1/1/2027 tarihinde yürürlüğe girer.",
+    "eksik_okuma": false,
+    "yururluk_benzerlik": 1.0
+   }
+  },
+  {
+   "no": 12,
+   "bolum": "TEBLİĞLER",
+   "baslik": "Gümrük Genel Tebliği (Gümrük İşlemleri) (Seri No: 219)",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261210-12.htm",
+   "bilgi": {
+    "kaynak": "htm",
+    "resim": 0
+   },
+   "ozet": {
+    "konular": [
+     "dis-ticaret-gumruk"
+    ],
+    "onem": "orta",
+    "tek_cumle": "Gümrük cezaları ve fazla çalışma ücretleri 2027 için yeni tutarlarla uygulanacak.",
+    "degisiklikler": [
+     {
+      "ne": "Gümrük Kanunu'ndaki usulsüzlük cezası 1.909,00 TL olarak uygulanacak.",
+      "dayanak": "4458 sayılı Gümrük Kanununun 241 inci maddesinin birinci fıkrasında belirtilen usulsüzlük cezası 1.909,00 TL olarak uygulanır.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Fazla çalışma ücreti ihracat için 176,00 TL, diğer işlemler için 415,00 TL olarak uygulanacak.",
+      "dayanak": "(a) bendinde belirtilen fazla çalışma ücreti ihracat için 176,00 TL, diğer işlemler için 415,00 TL;",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Türk plakalı kamyonlar için fazla çalışma ücreti kamyon başına ihracatta 415,00 TL, diğer işlemlerde 651,00 TL olacak.",
+      "dayanak": "(b) bendinde belirtilen Türk plakalı kamyonlar için fazla çalışma ücreti kamyon başına ihracat için 415,00 TL, diğer işlemler için 651,00 TL olarak uygulanır.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Gümrük Yönetmeliği 500. maddedeki tutarlar 6.046.000,00 TL ve 60.587.000,00 TL olarak uygulanacak.",
+      "dayanak": "500 üncü maddesinin birinci fıkrasının (a) bendinde belirtilen tutar 6.046.000,00 TL, (b) bendinde belirtilen tutar 60.587.000,00 TL, (c) bendinde belirtilen tutar 60.587.000,00 TL,",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Gümrük Yönetmeliği'ndeki usulsüzlük cezası 1.909,00 TL olarak uygulanacak.",
+      "dayanak": "584 üncü maddesinde belirtilen usulsüzlük cezası 1.909,00 TL,",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "Gümrük işlemi yapanlar",
+    "yururluk": "Bu Tebliğ 1/1/2027 tarihinde yürürlüğe girer.",
+    "yururluk_dayanak": "Bu Tebliğ 1/1/2027 tarihinde yürürlüğe girer.",
+    "eksik_okuma": false,
+    "yururluk_benzerlik": 1.0
+   }
+  }
+ ]
+}
