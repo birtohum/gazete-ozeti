@@ -1,0 +1,867 @@
+{
+ "tarih": "20261211",
+ "sayi": "33457",
+ "maddeler": [
+  {
+   "no": 1,
+   "bolum": "CUMHURBAŞKANI KARARLARI",
+   "baslik": "Çorum İli, Alaca İlçesinde Bulunan Bazı Yerlerde Arazi Toplulaştırması ve Tarla İçi Geliştirme Hizmetleri Yapılması Hakkında Karar (Karar Sayısı: 12112)",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261211-1.pdf",
+   "bilgi": {
+    "kaynak": "ocr",
+    "sayfa": 1,
+    "okunan": 1
+   },
+   "ozet": {
+    "konular": [
+     "tarim-hayvancilik"
+    ],
+    "onem": "orta",
+    "tek_cumle": "Çorum Alaca'da iki yerde zorunlu arazi toplulaştırması ve tarla içi geliştirme yapılmasına karar verildi.",
+    "degisiklikler": [
+     {
+      "ne": "Çorum Alaca'da ekli listede belirtilen yerlerde arazi toplulaştırması ve tarla içi geliştirme hizmetleri yapılacak.",
+      "dayanak": "Çorum İli, Alaca İlçesinde bulunan ve ekli listede isimleri belirtilen yerlerde arazi toplulaştırması ve tarla içi geliştirme hizmetleri yapılmasına",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Denizhan Mahallesi kapsama alındı.",
+      "dayanak": "1. | ÇORUM | ALACA | DENİZHAN MAHALLESİ",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Büyüksöğütözü Köyü kapsama alındı.",
+      "dayanak": "2. | ÇORUM | ALACA | BÜYÜKSÖĞÜTÖZÜ KÖYÜ",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Proje kamu yararı gözetilerek zorunlu olarak uygulanacak.",
+      "dayanak": "kamu yararı gözetilerek zorunlu arazi toplulaştırma ve tarla içi geliştirme hizmetleri projesi uygulanacaktır.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Projeyi DSİ 5. Bölge Müdürlüğü uygulayacak.",
+      "dayanak": "DSİ 5. Bölge Müdürlüğü tarafından",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Projeye uygun bulunmayan alanlar toplulaştırma dışında bırakılacak.",
+      "dayanak": "Proje sınırları içerisinde olup arazi toplulaştırma ve tarla içi geliştirme hizmetleri projesi kriterlerine uygun olmadığı değerlendirilen alan toplulaştırma haricinde bırakılacaktır.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "Çorum Alaca'da Denizhan Mahallesi ve Büyüksöğütözü Köyü'ndeki arazi sahipleri ve kullanıcıları",
+    "yururluk": "",
+    "yururluk_dayanak": "",
+    "eksik_okuma": false
+   }
+  },
+  {
+   "no": 2,
+   "bolum": "CUMHURBAŞKANI KARARLARI",
+   "baslik": "Şanlıurfa İli, Eyyübiye İlçesi, Onikiler ve Şıhmaksut Mahalleleri Sınırları İçerisinde Bulunan Bazı Taşınmazlar ile Üzerlerindeki Muhdesatın, Eyyüp Peygamber Caddesinde Uygulama İmar Planına Göre Yapılacak Yol Genişletme Çalışmaları Kapsamında Şanlıurfa Büyükşehir Belediye Başkanlığı Tarafından Acele Kamulaştırılması Hakkında Karar (Karar Sayısı: 12113)",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261211-2.pdf",
+   "bilgi": {
+    "kaynak": "ocr",
+    "sayfa": 1,
+    "okunan": 1
+   },
+   "ozet": {
+    "konular": [
+     "imar-kamulastirma"
+    ],
+    "onem": "dusuk",
+    "tek_cumle": "Şanlıurfa Eyyübiye'deki listedeki taşınmazlar yol genişletme için acele kamulaştırılacak.",
+    "degisiklikler": [
+     {
+      "ne": "Onikiler ve Şıhmaksut mahallelerindeki ekli listedeki özel taşınmazlar ve üzerlerindeki muhdesat acele kamulaştırıldı.",
+      "dayanak": "Şanlıurfa İli, Eyyübiye İlçesi, Onikiler ve Şıhmaksut mahalleleri sınırları içerisinde bulunan ve ekli listede kamulaştırma bilgileri yer alan özel mülkiyete konu taşınmazlar ile üzerlerindeki muhdesatın",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Kamulaştırma Eyyüp Peygamber Caddesinde yol genişletme çalışmaları kapsamında yapılacak.",
+      "dayanak": "Eyyüp Peygamber Caddesinde Uygulama İmar Planına göre yapılacak yol genişletme çalışmaları kapsamında",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Kamulaştırmayı Şanlıurfa Büyükşehir Belediye Başkanlığı yapacak.",
+      "dayanak": "Şanlıurfa Büyükşehir Belediye Başkanlığı tarafından acele kamulaştırılmasına, 2942 sayılı Kamulaştırma Kanununun 27 nci maddesi gereğince karar verilmiştir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "Ekli listedeki taşınmaz ve muhdesat sahipleri",
+    "yururluk": "",
+    "yururluk_dayanak": "",
+    "eksik_okuma": false
+   }
+  },
+  {
+   "no": 3,
+   "bolum": "CUMHURBAŞKANI KARARLARI",
+   "baslik": "Mersin İli, Toroslar İlçesi Resulköy Mahallesi Sınırları İçerisinde Bulunan Bazı Taşınmazların, “Mersin-Tarsus Projesi (Pamukluk)” Kapsamında Bulunan Mersin Pamukluk Barajı İçmesuyu İsale Hattının Gerçekleştirilmesi Amacıyla Mersin Su ve Kanalizasyon İdaresi Genel Müdürlüğü Tarafından Acele Kamulaştırılması Hakkında Karar (Karar Sayısı: 12114)",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261211-3.pdf",
+   "bilgi": {
+    "kaynak": "ocr",
+    "sayfa": 3,
+    "okunan": 3
+   },
+   "ozet": {
+    "konular": [
+     "imar-kamulastirma"
+    ],
+    "onem": "dusuk",
+    "tek_cumle": "Mersin Toroslar Resulköy'deki listeli taşınmazlar içme suyu isale hattı için acele kamulaştırılacak.",
+    "degisiklikler": [
+     {
+      "ne": "Resulköy Mahallesi'ndeki ekli harita ve listedeki özel mülk taşınmazlar acele kamulaştırılacak.",
+      "dayanak": "ekli harita ile listede kamulaştırma bilgileri yer alan özel mülkiyete konu taşınmazların",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Kamulaştırmayı, Pamukluk Barajı içme suyu isale hattı için Mersin Su ve Kanalizasyon İdaresi Genel Müdürlüğü yapacak.",
+      "dayanak": "Mersin Pamukluk Barajı İçmesuyu İsale Hattının gerçekleştirilmesi amacıyla Mersin Su ve Kanalizasyon İdaresi Genel Müdürlüğü tarafından",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Karar, 2942 sayılı Kamulaştırma Kanununun 27 nci maddesine dayanıyor.",
+      "dayanak": "2942 sayılı Kamulaştırma Kanununun 27 nci maddesi gereğince karar verilmiştir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "Resulköy Mahallesi'nde listelenen parsellerin sahipleri",
+    "yururluk": "",
+    "yururluk_dayanak": "",
+    "eksik_okuma": false
+   }
+  },
+  {
+   "no": 4,
+   "bolum": "CUMHURBAŞKANI KARARLARI",
+   "baslik": "154 kV Emirgazi-Tuzgölü Enerji İletim Hattı Projesi Kapsamında Bazı Taşınmazların Türkiye Elektrik İletim Anonim Şirketi Genel Müdürlüğü Tarafından Acele Kamulaştırılması Hakkında Karar (Karar Sayısı: 12115)",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261211-4.pdf",
+   "bilgi": {
+    "kaynak": "ocr",
+    "sayfa": 2,
+    "okunan": 2
+   },
+   "ozet": {
+    "konular": [
+     "enerji",
+     "imar-kamulastirma"
+    ],
+    "onem": "dusuk",
+    "tek_cumle": "Emirgazi-Tuzgölü enerji hattı güzergâhındaki taşınmazlar için acele kamulaştırma kararı verildi.",
+    "degisiklikler": [
+     {
+      "ne": "Emirgazi-Tuzgölü enerji iletim hattı güzergâhına denk gelen taşınmazlar acele kamulaştırılacak.",
+      "dayanak": "ekli haritada gösterilen güzergâha isabet eden",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Direklerin oturduğu yerler mülkiyet olarak alınacak.",
+      "dayanak": "taşınmazlarda direk yerlerinin mülkiyet şeklinde",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "İletken salınım gabarisi için taşınmazlar üzerinde irtifak hakkı kurulacak.",
+      "dayanak": "iletken salınım gabarisinin ise irtifak hakkı",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Kamulaştırmayı TEİAŞ Genel Müdürlüğü yapacak.",
+      "dayanak": "adı geçen Genel Müdürlük tarafından acele kamulaştırılmasına",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Karar 2942 sayılı Kanunun 27 nci maddesine dayanıyor.",
+      "dayanak": "2942 sayılı Kamulaştırma Kanununun 27 nci maddesi gereğince karar verilmiştir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "Hat güzergâhındaki taşınmaz sahipleri ve TEİAŞ Genel Müdürlüğü.",
+    "yururluk": "",
+    "yururluk_dayanak": "",
+    "eksik_okuma": false
+   }
+  },
+  {
+   "no": 5,
+   "bolum": "CUMHURBAŞKANI KARARLARI",
+   "baslik": "Şanlıurfa İli, Haliliye İlçesi Sınırları İçerisinde Bulunan Bazı Taşınmazlar ile Üzerlerindeki Muhdesatın, Eyyübiye-Haliliye Hafif Raylı Sistem 1. Aşama Hattı ile Şanlıurfa Eğitim ve Araştırma Hastanesi Önü Katlı Kavşak Projesi Kapsamında Şanlıurfa Büyükşehir Belediye Başkanlığı Tarafından Acele Kamulaştırılması Hakkında Karar (Karar Sayısı: 12116)",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261211-5.pdf",
+   "bilgi": {
+    "kaynak": "ocr",
+    "sayfa": 1,
+    "okunan": 1
+   },
+   "ozet": {
+    "konular": [
+     "imar-kamulastirma",
+     "ulastirma"
+    ],
+    "onem": "dusuk",
+    "tek_cumle": "Şanlıurfa Haliliye'deki üç taşınmaz raylı sistem ve kavşak projesi için acele kamulaştırıldı.",
+    "degisiklikler": [
+     {
+      "ne": "Haliliye'de ekli listedeki özel taşınmazlar ve üzerlerindeki yapılar acele kamulaştırılacak.",
+      "dayanak": "ekli listede kamulaştırma bilgileri yer alan özel mülkiyete konu taşınmazlar ile üzerlerindeki muhdesatın,",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Proje, Eyyübiye-Haliliye Hafif Raylı Sistem 1. Aşama Hattı ile hastane önü katlı kavşak projesidir.",
+      "dayanak": "Eyyübiye-Haliliye Hafif Raylı Sistem 1. Aşama Hattı ile Şanlıurfa Eğitim ve Araştırma Hastanesi Önü Katlı Kavşak Projesi kapsamında",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Kamulaştırmayı Şanlıurfa Büyükşehir Belediye Başkanlığı yapacak, karar 2942 sayılı Kanunun 27 nci maddesine dayanıyor.",
+      "dayanak": "Şanlıurfa Büyükşehir Belediye Başkanlığı tarafından acele kamulaştırılmasına, 2942 sayılı Kamulaştırma Kanununun 27 nci maddesi gereğince karar verilmiştir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Kamulaştırılacak 3 parsel Sancaktar 144/66, Kanberiye 118/50 ve 5388/1 olarak listelendi.",
+      "dayanak": "1 | ŞANLIURFA | HALİLİYE | SANCAKTAR | 144 | 66\n2 | ŞANLIURFA | HALİLİYE | KANBERİYE | 118 | 50\n3 | ŞANLIURFA | HALİLİYE | KANBERİYE | 5388 | 1",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "Listedeki 3 parselin sahipleri ve Şanlıurfa Büyükşehir Belediye Başkanlığı",
+    "yururluk": "",
+    "yururluk_dayanak": "",
+    "eksik_okuma": false
+   }
+  },
+  {
+   "no": 6,
+   "bolum": "CUMHURBAŞKANI KARARLARI",
+   "baslik": "Polietilen Tereftalat Cips İthalatında Korunma Önlemi Uygulanmasına İlişkin Karar (Karar Sayısı: 12117)",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261211-6.pdf",
+   "bilgi": {
+    "kaynak": "ocr",
+    "sayfa": 3,
+    "okunan": 3
+   },
+   "ozet": {
+    "konular": [
+     "dis-ticaret-gumruk"
+    ],
+    "onem": "orta",
+    "tek_cumle": "PET cips ithalatına üç yıl ek vergi getirildi, bazı ülkelere kota muafiyeti tanındı.",
+    "degisiklikler": [
+     {
+      "ne": "PET cips ithalatına 3 yıl süreyle ek mali yükümlülük uygulanacak.",
+      "dayanak": "Aşağıdaki tabloda gümrük tarife istatistik pozisyonu (GTİP) ve tanımı belirtilen eşyanın ithalatında 3 (üç) yıl süreyle ek mali yükümlülük şeklinde korunma önlemi uygulanır.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Uygulama üç dönem halinde yapılacak: ilk dönem 13.12.2026-12.12.2027, ikinci dönem 13.12.2027-12.12.2028, üçüncü dönem 13.12.2028-12.12.2029.",
+      "dayanak": "1. Dönem (13.12.2026-12.12.2027) | 2. Dönem (13.12.2027-12.12.2028) | 3. Dönem (13.12.2028-12.12.2029)",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "3907.69.00.00.00 kodlu üründe kilo başına birinci dönem 0,048 dolar, ikinci dönem 0,046 dolar, üçüncü dönem 0,044 dolar alınacak.",
+      "dayanak": "3907.69.00.00.00 | Diğerleri | 0,048 | 0,046 | 0,044",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Ek yük gümrükte diğer vergilerden ayrı tahsil edilip genel bütçeye gelir yazılacak.",
+      "dayanak": "Ek mali yükümlülük, gümrük idarelerince, ithalatta alınan gümrük vergileri ve diğer mali yükümlülüklerden ayrı olarak tahsil olunur ve genel bütçeye irat kaydedilir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Muafiyet için her dönemde toplam 10.926 ton tarife kontenjanı açıldı.",
+      "dayanak": "Tarife kontenjanı miktarı, ek mali yükümlülüğün uygulandığı her bir dönemde, ekte yer alan ülkeler ve gümrük bölgeleri menşeli tarife kontenjanı kapsamı eşyanın tamamı için toplam 10.926 ton olarak belirlenmiştir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Tek bir ülke için bir dönemde verilecek kontenjan 3.642 tonu geçemeyecek.",
+      "dayanak": "Ancak her bir ülke veya gümrük bölgesi menşeli eşya için bir dönemde verilecek tarife kontenjanı 3.642 tonu geçemez.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "PET cips ithal eden firmalar ve kota listesindeki ülkelerden alım yapanlar",
+    "yururluk": "13/12/2026 tarihinde yürürlüğe girer.",
+    "yururluk_dayanak": "Bu Karar 13/12/2026 tarihinde yürürlüğe girer.",
+    "eksik_okuma": false,
+    "yururluk_benzerlik": 1.0
+   }
+  },
+  {
+   "no": 7,
+   "bolum": "CUMHURBAŞKANI KARARLARI",
+   "baslik": "Resmi İlan Fiyatlarının Ekli Tarifede Gösterildiği Şekilde Tespit Edilmesi ile 24/12/2025 Tarihli ve 10768 Sayılı Cumhurbaşkanı Kararının Yürürlükten Kaldırılması Hakkında Karar (Karar Sayısı: 12118)",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261211-7.pdf",
+   "bilgi": {
+    "kaynak": "ocr",
+    "sayfa": 2,
+    "okunan": 2
+   },
+   "ozet": {
+    "konular": [
+     "diger"
+    ],
+    "onem": "orta",
+    "tek_cumle": "Resmi ilan ücretleri yeniden belirlendi, eski tarife kaldırıldı ve yeni tarife 2027'de başlayacak.",
+    "degisiklikler": [
+     {
+      "ne": "Satışı 50 binin altında olan gazeteler ve 1., 2., 3., 4. ve 5. kategori internet sitelerinde santim ve kutu ücreti 325 Türk Lirasıdır.",
+      "dayanak": "Günlük fiili satış ortalaması 50 bin adedin altındaki gazeteler ve Resmî İlan ve Reklam Yönetmeliğine göre 1., 2., 3., 4. ve 5. Kategori’de bulunan internet haber siteleri için 325 Türk Lirasıdır.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Satışı 50 binin üzerinde olan gazeteler ve Genel Kategori internet sitelerinde santim ve kutu ücreti 370 Türk Lirasıdır.",
+      "dayanak": "Günlük fiili satış ortalaması 50 bin adedin üzerindeki gazeteler ve aynı Yönetmeliğe göre Genel Kategoride yer alan internet haber siteleri için 370 Türk Lirasıdır.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "İnternet sitelerinde ücret, 1 santimetre boy ve 3,4 santimetre enindeki 1 kutu alan üzerinden hesaplanır.",
+      "dayanak": "internet haber sitelerinde resmi ilanların yayım ücreti ise bir santimetre boy 3,4 santimetre en olmak üzere 1 kutu alan esas alınmak suretiyle hesap edilir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Elektronik ortamda yayımlanması zorunlu ilanlar ve ihale ilanlarının ilan.gov.tr yayımı (a) bendine göre fiyatlandırılır.",
+      "dayanak": "“ilan.gov.tr”de yayımı, 1 inci maddenin yedinci fıkrasının (a) bendine göre fiyatlandırılır.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Tarifedeki ücretlere KDV dahil değildir.",
+      "dayanak": "Bu Tarifede belirtilen ücretlere KDV dâhil değildir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "24/12/2025 tarihli ve 10768 sayılı Cumhurbaşkanı Kararı yürürlükten kaldırıldı.",
+      "dayanak": "24/12/2025 tarihli ve 10768 sayılı Cumhurbaşkanı Kararının yürürlükten kaldırılmasına",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "Gazeteler, internet haber siteleri ve resmi ilan verenler",
+    "yururluk": "Bu Tarife 1/1/2027 tarihinde yürürlüğe girer.",
+    "yururluk_dayanak": "Bu Tarife 1/1/2027 tarihinde yürürlüğe girer.",
+    "eksik_okuma": false,
+    "yururluk_benzerlik": 1.0
+   }
+  },
+  {
+   "no": 8,
+   "bolum": "ATAMA KARARLARI",
+   "baslik": "Cumhurbaşkanlığı Tarafından Yapılan Atamalar Hakkında Kararlar (Karar: 2026/415, 416, 417, 418, 419, 420, 421, 422, 423, 424, 425, 426, 427)",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261211-8.pdf",
+   "bilgi": {
+    "kaynak": "ocr",
+    "sayfa": 6,
+    "okunan": 6
+   },
+   "ozet": {
+    "konular": [
+     "teskilat-atama"
+    ],
+    "onem": "dusuk",
+    "tek_cumle": "Birçok bakanlık, genel müdürlük ve il müdürlüğünde atama ve görevden almalar yapıldı.",
+    "degisiklikler": [
+     {
+      "ne": "Cumhurbaşkanlığı Koruma Hizmetleri Genel Müdürlüğüne Muhsin Köse atandı.",
+      "dayanak": "Cumhurbaşkanlığı Teşkilatı Hakkında Cumhurbaşkanlığı Kararnamesinin 12 ve 13 üncü maddeleri gereğince Muhsin KÖSE atanmıştır.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Aile ve Sosyal Hizmetler Bakanlığı Sosyal Yardımlar Genel Müdür Yardımcılığına Murat Ersoy atandı.",
+      "dayanak": "Aile ve Sosyal Hizmetler Bakanlığında açık bulunan Sosyal Yardımlar Genel Müdür Yardımcılığına, 3 sayılı Cumhurbaşkanlığı Kararnamesinin 2 nci maddesi gereğince Murat ERSOY atanmıştır.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Aile ve Sosyal Hizmetler Bakanlığı Batman İl Müdürü Mehmet Zeki Eryarsoy görevden alındı.",
+      "dayanak": "Aile ve Sosyal Hizmetler Bakanlığı Batman İl Müdürü Mehmet Zeki ERYARSOY, 3 sayılı Cumhurbaşkanlığı Kararnamesinin 2 nci maddesi gereğince görevden alınmıştır.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Eti Maden İşletmeleri Genel Müdür Yardımcısı Hüseyin Uyan görevden alındı.",
+      "dayanak": "Eti Maden İşletmeleri Genel Müdürlüğü Genel Müdür Yardımcısı Hüseyin UYAN, 3 sayılı Cumhurbaşkanlığı Kararnamesinin 2 nci maddesi gereğince görevden alınmıştır.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Gençlik ve Spor Bakanlığı Spor Müşavirliğine Nafia Kuş Aydın atandı.",
+      "dayanak": "Gençlik ve Spor Bakanlığında açık bulunan Spor Müşavirliğine, 21/5/1986 tarihli ve 3289 sayılı Kanunun 30 uncu maddesi gereğince Nafia KUŞ AYDIN atanmıştır.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Kültür ve Turizm Bakanlığı Kırıkkale İl Kültür ve Turizm Müdürlüğüne Cemal Ergeç atandı.",
+      "dayanak": "Kültür ve Turizm Bakanlığında açık bulunan Kırıkkale İl Kültür ve Turizm Müdürlüğüne, 3 sayılı Cumhurbaşkanlığı Kararnamesinin 2 nci maddesi gereğince Cemal ERGEÇ atanmıştır.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "Atanan ve görevden alınan kişiler ile ilgili kamu kurumları",
+    "yururluk": "",
+    "yururluk_dayanak": "",
+    "eksik_okuma": false
+   }
+  },
+  {
+   "no": 9,
+   "bolum": "YÖNETMELİKLER",
+   "baslik": "Araçların Satış, Devir ve Tescil Hizmetlerinin Yürütülmesi Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261211-9.htm",
+   "bilgi": {
+    "kaynak": "htm",
+    "resim": 0
+   },
+   "ozet": {
+    "konular": [
+     "ulastirma"
+    ],
+    "onem": "yuksek",
+    "tek_cumle": "Araç tescil plakalarının ölçüleri, TR işareti, karekod ve güvenlik özellikleri güncellendi; eski plakalar geçerli.",
+    "degisiklikler": [
+     {
+      "ne": "Motosiklet ve traktör plakalarının ölçüleri belirlendi.",
+      "dayanak": "Tescil plakaları; motorlu bisiklet, motosiklet, yük motosikletlerinde 15x24 santimetre, lastik tekerlekli traktörlerde 15x24 veya 11x52 santimetre en ve boyda olur.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Otomobil, kamyonet, minibüs, kamyon, çekici ve otobüslerde ön ve arka plaka ölçüleri belirlendi.",
+      "dayanak": "Otomobil, kamyonet, minibüs, kamyon, çekici ve otobüslerde ön plaka 11x52, arka plaka 11x52 veya 21x32 santimetre",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Plakalarda mavi kutu içinde TR işareti yer alacak.",
+      "dayanak": "(TR) rumuzu bulunur. (TR) rumuzu, mavi bir dikdörtgen kutu içine yerleşmiş reflektif tabakanın imalat aşamasında işlenmiş",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Plakalara karekod ve basım yılıyla başlayan 12 haneli seri numarası eklendi.",
+      "dayanak": "15x15 milimetre ebadında karekod ve plakanın basıldığı yıl ile başlayan 12 puntoda 12 haneli seri numarası yer alır (EK-5/H).",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Eski kurallara göre basılmış plakalar, yeni plaka gerektiren işlem olmadıkça geçerli.",
+      "dayanak": "yeniden tescil plakası basılmasını gerektiren bir işlem yapılmadığı sürece geçerliliğini korur.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Plaka basım kalıplarını Türkiye Şoförler ve Otomobilciler Federasyonu üretip dağıtacak.",
+      "dayanak": "Türkiye Şoförler ve Otomobilciler Federasyonu tarafından üretilir/ürettirilir ve bağlı kuruluşlarına dağıtılır.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "Araç sahipleri ve plaka basımı yapanlar",
+    "yururluk": "Bu Yönetmelik 1/1/2027 tarihinde yürürlüğe girer.",
+    "yururluk_dayanak": "Bu Yönetmelik 1/1/2027 tarihinde yürürlüğe girer.",
+    "eksik_okuma": false,
+    "yururluk_benzerlik": 1.0
+   }
+  },
+  {
+   "no": 10,
+   "bolum": "YÖNETMELİKLER",
+   "baslik": "Motorlu Araç Sigortalarında Hasar ve Tazminat İşlemlerine İlişkin Yönetmelik",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261211-10.htm",
+   "bilgi": {
+    "kaynak": "htm",
+    "resim": 0
+   },
+   "ozet": {
+    "konular": [
+     "finans-banka"
+    ],
+    "onem": "yuksek",
+    "tek_cumle": "Trafik, kasko ve ihtiyari sorumluluk sigortalarında hasar, dosya, ödeme ve ret süreçlerine asgari standart getirildi.",
+    "degisiklikler": [
+     {
+      "ne": "Yönetmelik zorunlu trafik, ihtiyari mali sorumluluk ve kasko sigortalarındaki hasar işlemlerini kapsar.",
+      "dayanak": "karayolları motorlu araçlar zorunlu mali sorumluluk sigortası, motorlu kara taşıtları ihtiyari mali sorumluluk sigortası ve kara araçları kasko sigortası branşlarında",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Sigorta şirketi 7/24 ulaşılabilen çağrı merkezi kurmak zorundadır.",
+      "dayanak": "7/24 kesintisiz şekilde ulaşılabilir bir çağrı merkezi oluşturmak zorundadır.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Hasar ihbarından sonra en geç sonraki ilk iş günü dosya açılır ve numara verilir.",
+      "dayanak": "en geç ihbarın yapıldığı günü takip eden ilk iş günü içinde, Merkezden alınan referans numarası ile hasar dosyası açılır.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Belgeler topluca istenir; talepleri zamana yayıp ödemeyi geciktirmek yasaktır.",
+      "dayanak": "Bilgi ve belge taleplerinin zamana yayılması suretiyle tazminat ödemesinin geciktirilmesi iyiniyet kurallarına aykırılık olarak değerlendirilir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Nakit tazminat KDV dahil tutar üzerinden ödenir.",
+      "dayanak": "nakit tazminat KDV dâhil tutar üzerinden ödenir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Pert veya ağır hasarlı aracı ve satış işlemlerini hak sahibine bırakmak zorlanamaz.",
+      "dayanak": "Hak sahibi tam veya ağır hasarlı malın kendisine bırakılmasını veya bu mala ilişkin satış, ihale ya da sovtaj işlemlerini yürütmeye zorlanamaz.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "Trafik, kasko ve ihtiyari sorumluluk sigortalı araç sahipleri, hak sahipleri ve sigorta şirketleri",
+    "yururluk": "Sayılan maddeler yayımı tarihinden 6 ay sonra, diğer hükümleri yayımı tarihinde",
+    "yururluk_dayanak": "yayımı tarihinden 6 ay sonra, b) Diğer hükümleri yayımı tarihinde,",
+    "eksik_okuma": false,
+    "yururluk_benzerlik": 1.0
+   }
+  },
+  {
+   "no": 11,
+   "bolum": "YÖNETMELİKLER",
+   "baslik": "Karayolu Altyapı Güvenlik Yönetimi Hakkında Yönetmelik",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261211-11.htm",
+   "bilgi": {
+    "kaynak": "htm",
+    "resim": 0
+   },
+   "ozet": {
+    "konular": [
+     "ulastirma"
+    ],
+    "onem": "orta",
+    "tek_cumle": "KGM yollarında yol güvenliği için etki değerlendirmesi, denetim ve saha incelemesi yapılmasını düzenler.",
+    "degisiklikler": [
+     {
+      "ne": "Bu kurallar KGM yol ağındaki Trans-Avrupa yolları, otoyollar ve ana yolların planlama, proje, yapım ve işletme aşamalarını kapsar.",
+      "dayanak": "Bu Yönetmelik, Karayolları Genel Müdürlüğü (KGM) yol ağında bulunan; Türkiye Trans-Avrupa Karayolu Ağının, bunların dışında kalan otoyolların ve ana yolların, planlama, projelendirme, yapım ve işletme aşamasındaki kesimlerini kapsar.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Yeni yol projelerinde güvenlik etki değerlendirmesi proje onaylanmadan önce planlama aşamasında yapılır.",
+      "dayanak": "Karayolu altyapı güvenliği etki değerlendirmesi, karayolu altyapı projesi onaylanmadan önce planlama aşamasında gerçekleştirilir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "hayir",
+      "dogrulandi": false
+     },
+     {
+      "ne": "Güvenlik denetimleri ön proje, kesin proje, trafiğe açılmadan önce ve açıldıktan sonraki ilk dönem olmak üzere dört aşamada yapılır.",
+      "dayanak": "ön proje aşaması, kesin proje aşaması, yolun trafiğe açılmadan önceki aşaması ve trafiğe açıldığı ilk dönemin sonuna kadar (ilk işletme aşaması) olan dört aşamada",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Trafiğe açık yol ağının ilk güvenlik değerlendirmesi en geç 2029 yılına kadar yapılır.",
+      "dayanak": "karayolu ağı altyapı güvenlik değerlendirmesinin ilkinin en geç 2029 yılına kadar gerçekleştirilmesini sağlar.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Sonraki ağ değerlendirmeleri en fazla beş yılda bir tekrarlanır.",
+      "dayanak": "Ancak her durumda değerlendirme periyodu beş yılı aşamaz.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Denetimler, kılavuzlar yayımlandıktan sonra iki yıl içinde sertifikalı denetim görevlileriyle yapılır.",
+      "dayanak": "kılavuzlar ve ilgili dokümanların yayımlanmasını müteakip iki yıl içerisinde denetimlerin sertifikalı karayolu altyapı güvenlik denetim görevlileri tarafından yapılmasını sağlar.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "KGM, yol denetim görevlileri, sürücüler ve yayalar",
+    "yururluk": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+    "yururluk_dayanak": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+    "eksik_okuma": false,
+    "yururluk_benzerlik": 1.0
+   }
+  },
+  {
+   "no": 12,
+   "bolum": "TEBLİĞLER",
+   "baslik": "Gemilerden Atık Alınması ve Atıkların Kontrolü Yönetmeliği Uyarınca Atık Alım Hizmetleri Kapsamında Uygulanacak Ücretler ve Esaslar Hakkında Tebliğ",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261211-12.htm",
+   "bilgi": {
+    "kaynak": "htm",
+    "resim": 0
+   },
+   "ozet": {
+    "konular": [
+     "cevre"
+    ],
+    "onem": "orta",
+    "tek_cumle": "Gemilerden atık alım ücretleri EK-1 tablolarına göre uygulanacak, eski tebliğ yürürlükten kaldırıldı.",
+    "degisiklikler": [
+     {
+      "ne": "Gemilerden alınacak atık ücretleri EK-1(a) ve EK-1(b) tablolarında gösterildi.",
+      "dayanak": "Gemilerden Atık Alınması ve Atıkların Kontrolü Yönetmeliği uyarınca ilgililerden talep edilecek ücretler, EK-1(a) ve EK-1(b)’de yer alan tablolarda gösterilmiştir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Ücret tarifeleri EK-2’de belirtilen esaslar çerçevesinde uygulanacak.",
+      "dayanak": "EK-1(a) ve EK-1(b)’de yer alan ücret tarifelerinin uygulanması, EK-2’de belirtilen esaslar çerçevesinde yürütülür.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "2009 tarihli eski tebliğ yürürlükten kaldırıldı.",
+      "dayanak": "5/6/2009 tarihli ve 27249 sayılı Resmî Gazete’de yayımlanan Gemilerden Atık Alınması ve Atıkların Kontrolü Yönetmeliği Çerçevesinde Uygulanacak Ücretler ve Esaslar Hakkında Tebliğ (Tebliğ No: 2009/3) yürürlükten kaldırılmıştır.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "Gemilerden atık alım hizmeti alan ilgililer",
+    "yururluk": "Bu Tebliğ yayımı tarihinde yürürlüğe girer.",
+    "yururluk_dayanak": "Bu Tebliğ yayımı tarihinde yürürlüğe girer.",
+    "eksik_okuma": false,
+    "yururluk_benzerlik": 1.0
+   }
+  },
+  {
+   "no": 13,
+   "bolum": "TEBLİĞLER",
+   "baslik": "5300 Sayılı Tarım Ürünleri Lisanslı Depoculuk Kanununun 34 üncü Maddesine Göre 2027 Yılında Uygulanacak Olan İdari Para Cezalarına İlişkin Tebliğ",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261211-13.htm",
+   "bilgi": {
+    "kaynak": "htm",
+    "resim": 0
+   },
+   "ozet": {
+    "konular": [
+     "tarim-hayvancilik"
+    ],
+    "onem": "orta",
+    "tek_cumle": "2027 yılı lisanslı depoculuk idari para cezaları yeniden değerleme oranıyla artırıldı.",
+    "degisiklikler": [
+     {
+      "ne": "Cezalar %27,83 oranında artırılarak yeniden belirlendi.",
+      "dayanak": "% 27,83 (yüzde yirmi yedi virgül seksen üç) oranında artırılarak yeniden belirlenmesidir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "(a) bendi cezası 113.764 TL olarak belirlendi.",
+      "dayanak": "Üçüncü fıkrasının (a) bendindeki ceza miktarı 113.764",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "(b), (c), (f), (g) ve (h) bentleri için ceza alt ve üst sınırları 461.766-2.308.836 TL olarak belirlendi.",
+      "dayanak": "461.766-2.308.836",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Belirlenen cezalar 1/1/2027 ile 31/12/2027 arasında uygulanacak.",
+      "dayanak": "1/1/2027 ile 31/12/2027 tarihleri arasında uygulanacak idari para cezası miktarları",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "5300 sayılı Kanuna tabi olanlar",
+    "yururluk": "Bu Tebliğ 1/1/2027 tarihinde yürürlüğe girer.",
+    "yururluk_dayanak": "Bu Tebliğ 1/1/2027 tarihinde yürürlüğe girer.",
+    "eksik_okuma": false,
+    "yururluk_benzerlik": 1.0
+   }
+  },
+  {
+   "no": 14,
+   "bolum": "TEBLİĞLER",
+   "baslik": "İthalatta Korunma Önlemlerine İlişkin Tebliğ (No: 2026/7)",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261211-14.htm",
+   "bilgi": {
+    "kaynak": "htm",
+    "resim": 0
+   },
+   "ozet": {
+    "konular": [
+     "dis-ticaret-gumruk"
+    ],
+    "onem": "orta",
+    "tek_cumle": "PET cips ithalatındaki korunma önlemi üç yıl uzatıldı ve ek mali yükümlülük belirlendi.",
+    "degisiklikler": [
+     {
+      "ne": "3907.69.00.00.00 GTİP'li 'diğerleri' olarak tanımlanan PET cips ithalatındaki korunma önlemi üç yıl uzatıldı.",
+      "dayanak": "3907.69.00.00.00 Gümrük Tarife İstatistik Pozisyonunda sınıflandırılan “diğerleri” şeklinde tanımlanan PET Cips ithalatında uygulanan korunma önleminin üç yıl süreyle uzatılmasına,",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Ek mali yükümlülük tabloda gösterildiği şekilde belirlendi: 1. dönem 0,048, 2. dönem 0,046, 3. dönem 0,044 ABD Doları/Kg.",
+      "dayanak": "ek mali yükümlülüğün aşağıda yer alan tabloda gösterildiği şekilde belirlenmesine,",
+      "alinti_benzerlik": 1.0,
+      "destek": "hayir",
+      "dogrulandi": false
+     },
+     {
+      "ne": "Talep olması halinde önemli menfaati olan Dünya Ticaret Örgütü üyeleri ile istişare yapılacak.",
+      "dayanak": "Dünya Ticaret Örgütü Korunma Önlemleri Anlaşmasının 12.3 üncü maddesi gereğince soruşturma konusu eşyanın ihracatçıları olarak önemli bir menfaati olan Dünya Ticaret Örgütü üyeleri ile talep olması halinde istişarelerde bulunulmasına,",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Gelişmekte olan ülkelere muafiyet tanınacak.",
+      "dayanak": "Korunma Önlemleri Anlaşmasının 9.1 inci maddesi gereğince gelişmekte olan ülkelere muafiyet tanınmasına",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Belirtilen önlem, ilgili Cumhurbaşkanı Kararının yürürlüğe girmesiyle uygulanmaya başlayacak.",
+      "dayanak": "Birinci fıkrada belirtilen önlem, ilgili Cumhurbaşkanı Kararının yürürlüğe girmesiyle uygulanmaya başlar.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "PET cips ithalatçıları ve ihracatçıları",
+    "yururluk": "Bu Tebliğ yayımı tarihinde yürürlüğe girer.",
+    "yururluk_dayanak": "Bu Tebliğ yayımı tarihinde yürürlüğe girer.",
+    "eksik_okuma": false,
+    "yururluk_benzerlik": 1.0
+   }
+  },
+  {
+   "no": 15,
+   "bolum": "TEBLİĞLER",
+   "baslik": "4054 Sayılı Rekabetin Korunması Hakkında Kanunun 16 ncı Maddesinin Birinci Fıkrasında Öngörülen İdari Para Cezası Alt Sınırının 31/12/2027 Tarihine Kadar Geçerli Olmak Üzere Artırılmasına İlişkin Tebliğ (No: 2027/1)",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261211-15.htm",
+   "bilgi": {
+    "kaynak": "htm",
+    "resim": 0
+   },
+   "ozet": {
+    "konular": [
+     "ticaret-sirket"
+    ],
+    "onem": "orta",
+    "tek_cumle": "Rekabet Kanunu'ndaki idari para cezası alt sınırı 2027 yılı için 386.666,40 TL oldu.",
+    "degisiklikler": [
+     {
+      "ne": "4054 sayılı Kanun 16. madde 1. fıkradaki idari para cezası alt sınırı 1/1/2027-31/12/2027 döneminde 386.666,40 TL olarak uygulanacak.",
+      "dayanak": "1/1/2027 tarihinden 31/12/2027 tarihine kadar geçerli olmak üzere 386.666,40 TL (üçyüzseksenaltıbinaltıyüzaltmışaltılirakırkkuruş) olarak belirlenmiştir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Artışta 2026 yılı yeniden değerleme oranı %27,83 esas alındı.",
+      "dayanak": "2026 yılı için yeniden değerleme oranı olan % 27,83 (yirmi yedi virgül seksen üç) artış esas alınarak",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "4054 sayılı Kanun 16/1 kapsamındaki idari para cezası muhatapları",
+    "yururluk": "1/1/2027 tarihinde yürürlüğe girer.",
+    "yururluk_dayanak": "Bu Tebliğ 1/1/2027 tarihinde yürürlüğe girer.",
+    "eksik_okuma": false,
+    "yururluk_benzerlik": 1.0
+   }
+  }
+ ]
+}
