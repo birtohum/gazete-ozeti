@@ -1,0 +1,379 @@
+{
+ "tarih": "20261212",
+ "sayi": "33458",
+ "maddeler": [
+  {
+   "no": 1,
+   "bolum": "CUMHURBAŞKANI KARARI",
+   "baslik": "Kamu Gözetimi, Muhasebe ve Denetim Standartları Kurumuna Ait Boş Kadrolarda Değişiklik Yapılması Hakkında Karar (Karar: 2026/433)",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261212-1.pdf",
+   "bilgi": {
+    "kaynak": "ocr",
+    "sayfa": 1,
+    "okunan": 1
+   },
+   "ozet": {
+    "konular": [
+     "kamu-personeli",
+     "teskilat-atama"
+    ],
+    "onem": "dusuk",
+    "tek_cumle": "Kamu Gözetimi Kurumunun merkezindeki 23 boş kadronun unvan ve derecesi değiştirildi.",
+    "degisiklikler": [
+     {
+      "ne": "Eski hâlde merkezde GİH Uzman kadroları 1. derecede 5, 3. derecede 5, 4. derecede 4, 6. derecede 8 adetti; yeni hâlde GİH Uzman Yardımcısı 9. derecede 22 adet oldu.",
+      "dayanak": "GİH | Uzman Yardımcısı | 9 | 22",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Eski hâlde merkezde TH Tekniker 5. derecede 1 adetti; yeni hâlde TH Tekniker 7. derecede 1 adet oldu.",
+      "dayanak": "TH | Tekniker | 7 | 1",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "Kamu Gözetimi, Muhasebe ve Denetim Standartları Kurumu merkez teşkilatı",
+    "yururluk": "",
+    "yururluk_dayanak": "",
+    "eksik_okuma": false
+   }
+  },
+  {
+   "no": 2,
+   "bolum": "GENELGE",
+   "baslik": "Eğitim Süreçlerinin Güvenliği ile İlgili 2026/15 Sayılı Cumhurbaşkanlığı Genelgesi",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261212-2.pdf",
+   "bilgi": {
+    "kaynak": "ocr",
+    "sayfa": 3,
+    "okunan": 3
+   },
+   "ozet": {
+    "konular": [
+     "egitim"
+    ],
+    "onem": "yuksek",
+    "tek_cumle": "Okullarda güvenlik için kurumlar arası iş birliği ve koruyucu tedbirlerin uygulanması hatırlatıldı.",
+    "degisiklikler": [
+     {
+      "ne": "Okul ve çevresinde fiziki ve teknolojik güvenlik ile giriş-çıkış kontrolü güçlendirilecek.",
+      "dayanak": "Eğitim ortamlarında ve çevresinde güvenliğin sağlanmasına yönelik fiziki ve teknolojik altyapının güçlendirilmesi, giriş-çıkış kontrol mekanizmalarının etkinliğinin sağlanması",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Okullara kolluk ve koordinasyon görevlisi verilmeye devam edilecek, çevrede denetim sürecek.",
+      "dayanak": "okul kolluk görevlisi, güvenli eğitim koordinasyon görevlisi ve ekip/devriye görevlendirilmesine devam edilecek",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Devamsızlık yapan veya okuldan kopma riski olan çocuklar düzenli izlenecek.",
+      "dayanak": "Okula devamsızlık yapan veya okuldan kopma riski bulunan çocukların düzenli olarak izlenmesi",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Çocuklar için bildirim ve başvuru mekanizması kurulacak, başvuranın kişisel verilerinin gizliliği sağlanacak.",
+      "dayanak": "erişilebilir ve etkin şekilde işleyen bildirim ve başvuru mekanizmaları oluşturulacaktır. Bildirim ve başvuruda bulunanların kişisel verilerinin gizliliğinin sağlanması;",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "15 yaşını doldurmamış çocuklara sosyal ağ hizmeti verilmeyecek, doldurmuş olanlara ayrıştırılmış hizmet sunulacak.",
+      "dayanak": "on beş yaşını doldurmamış çocuklara sosyal ağ hizmeti sunulmaması, on beş yaşını doldurmuş çocuklara ise ayrıştırılmış hizmet sunulmasına ilişkin",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Öğrenci disiplin mevzuatı gözden geçirilecek ve sorunlu alanlar tespit edilecek.",
+      "dayanak": "öğrencilere yönelik disiplin mevzuatı gözden geçirilecek, sorunlu alanlara dair tespitler yapılacak",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "Öğrenciler, veliler, öğretmenler ve okul yöneticileri",
+    "yururluk": "",
+    "yururluk_dayanak": "",
+    "eksik_okuma": false
+   }
+  },
+  {
+   "no": 3,
+   "bolum": "TEBLİĞLER",
+   "baslik": "Sosyal Güvenlik Kurumu Sağlık Uygulama Tebliğinde Değişiklik Yapılmasına Dair Tebliğ",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261212-3.pdf",
+   "bilgi": {
+    "kaynak": "ocr",
+    "sayfa": 248,
+    "okunan": 20
+   },
+   "ozet": {
+    "konular": [
+     "saglik-ilac"
+    ],
+    "onem": "yuksek",
+    "tek_cumle": "SGK sağlık tebliğini güncelleyerek hastane basamaklarını, muayene ödemelerini ve bazı ilaç ve tıbbi cihaz geri ödeme kurallarını değiştirdi.",
+    "degisiklikler": [
+     {
+      "ne": "Birinci, ikinci ve üçüncü basamak sağlık kuruluşları listesi yeniden yazıldı.",
+      "dayanak": "1.4.1- Birinci basamak sağlık hizmeti sunucuları",
+      "alinti_benzerlik": 1.0,
+      "destek": "hayir",
+      "dogrulandi": false
+     },
+     {
+      "ne": "Üçüncü basamak hastanelerde bazı işlemler %10 ve %30 fazlasıyla faturalandırılacak.",
+      "dayanak": "listede belirtilen puanlara %30 ilave edilerek faturalandırılır",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Tetrapleji, parapleji veya iki bacak ampütasyonunda manuel ve akülü sandalye bedeli birlikte karşılanacak.",
+      "dayanak": "g) Tetrapleji, parapleji veya bilateral alt ekstremite amputasyonu tanılı hastalarda manuel tekerlekli sandalye ile akülü tekerlekli sandalyenin aynı anda reçete edildiği durumlarda, her iki malzeme bedeli de Kurumumuzca karşılanır.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Gebelik ve lohusalıkta kadın-doğum uzmanının raporsuz reçetesiyle ilaç bedeli karşılanacak.",
+      "dayanak": "Gebelik dönemi boyunca ve lohusalık döneminde 12 hafta süre ile kadın hastalıkları ve doğum uzman hekimince raporsuz reçete edilmesi halinde",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "PNH tedavisinde Crovalimab için geri ödeme koşulları eklendi.",
+      "dayanak": "1) Paroksismal Nokturnal Hemoglobinüri (PNH) tedavisinde;",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Dabigatran, rivaroksaban, edoksaban ve apiksaban için rapor ve reçete kuralları yeniden yazıldı.",
+      "dayanak": "4.2.15.D.1- Dabigatran, rivaroksaban, edoksaban ve apiksaban;",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "SGK'lı hastalar, hastaneler, hekimler ve eczaneler",
+    "yururluk": "",
+    "yururluk_dayanak": "",
+    "eksik_okuma": true
+   }
+  },
+  {
+   "no": 4,
+   "bolum": "TEBLİĞLER",
+   "baslik": "Sağlık Hizmetleri Fiyatlandırma Komisyonu Kararı",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261212-4.pdf",
+   "bilgi": {
+    "kaynak": "ocr",
+    "sayfa": 15,
+    "okunan": 15
+   },
+   "ozet": {
+    "konular": [
+     "saglik-ilac"
+    ],
+    "onem": "yuksek",
+    "tek_cumle": "SGK'nın ödediği bağırsak testi, bağımlılık rehabilitasyonu, doğum, ameliyat, tekerlekli sandalye ve ilaç kuralları güncellendi.",
+    "degisiklikler": [
+     {
+      "ne": "Bağırsak iltihabını ayırt etmeye yarayan Fekal Kalprotektin testi SGK listesine eklendi.",
+      "dayanak": "905901 | Fekal Kalprotektin, kantitatif | Gastroenteroloji, çocuk gastroenterolojisi, iç hastalıkları, çocuk sağlığı ve hastalıkları",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Bağımlılıkta yataklı ve ayaktan rehabilitasyonun hangi merkezde, hangi raporla ve ne sıklıkla ödeneceği yeniden yazıldı.",
+      "dayanak": "P702673 | Bağımlılık Alanında Yataklı Rehabilitasyon Merkezi Hizmetleri | ICD-10 kodu (F10-19) psikoaktif madde kullanımına bağlı",
+      "alinti_benzerlik": 1.0,
+      "destek": "hayir",
+      "dogrulandi": false
+     },
+     {
+      "ne": "Sezaryen sonrası vajinal doğumun nasıl faturalandırılacağı yeniden düzenlendi.",
+      "dayanak": "P619931 | Sezaryen sonrası vajinal doğum | Servikal prostaglandinler ayrıca faturalandırılır, epizyotomi dahildir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "İki bacağı da kesilmiş hastalar da manuel ve akülü sandalyeyi aynı anda SGK'ya ödete bilecek.",
+      "dayanak": "g) Tetrapleji, parapleji veya bilateral alt ekstremite amputasyonu tanılı hastalarda manuel tekerlekli sandalye ile akülü tekerlekli sandalyenin aynı anda reçete edildiği durumlarda, her iki malzeme bedeli de Kurumca karşılanır.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Uykuda solunum bozukluğunda kullanılan solunum cihazı için gerekli doktor kurulu ve reçete kuralı yeniden yazıldı.",
+      "dayanak": "(3) Erişkinler için düzenlenecek sağlık kurulu raporunda; göğüs hastalıkları, psikiyatri veya nöroloji uzman hekimlerinden",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Rystiggo adlı ilaç bedeli ödenen ilaçlar listesine eklendi.",
+      "dayanak": "\"Rozanoliksizumab\" etkin maddeli \"Rystiggo 280 mg/2 ml enjeksiyonluk çözelti\" isimli ilacın \"Bedeli Ödenecek İlaçlar Listesi (EK-4/A)\"ne ilave edilmesine",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "SGK'lı hastalar, hastaneler, doktorlar ve ilaç firmaları",
+    "yururluk": "5 numaralı karar 1/1/2027'den geçerli olmak üzere yayımında; 13-29 kararda yazan tarihlerde; 30-40 karar tarihinde; diğerleri SUT değişikliği Tebliğinde belirtilen tarihte",
+    "yururluk_dayanak": "1- 5 numaralı kararın 1/1/2027 tarihinden geçerli olmak üzere yayımı tarihinde, 2- 13 ilâ 29 numaralı kararların Karar'da belirtilen tarihlerden geçerli olmak üzere yayımı tarihinde, 3- 30 ilâ 40 numaralı kararların Karar tarihinde,",
+    "eksik_okuma": true,
+    "yururluk_benzerlik": 1.0
+   }
+  },
+  {
+   "no": 5,
+   "bolum": "KURUL KARARLARI",
+   "baslik": "Enerji Piyasası Düzenleme Kurulunun 10/12/2026 Tarihli ve 15111, 15114 ve 15115 Sayılı Kararları",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261212-5.pdf",
+   "bilgi": {
+    "kaynak": "ocr",
+    "sayfa": 3,
+    "okunan": 3
+   },
+   "ozet": {
+    "konular": [
+     "enerji"
+    ],
+    "onem": "orta",
+    "tek_cumle": "EPDK 2027 doğal gaz asgari sermayelerini belirledi, bir şirketin tarifesini revize etti ve şehit-gazi abone grubunu düzenledi.",
+    "degisiklikler": [
+     {
+      "ne": "2027 yılı doğal gaz lisans asgari sermaye tutarları yeniden değerleme oranı esas alınarak belirlendi.",
+      "dayanak": "% 27,83 (yirmi yedi virgül seksen üç) olarak ilan edilen 2026 yılı yeniden değerleme oranı esas alınarak",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Enerya Erzincan'ın 2022-2026 perakende satış tarifesine ilişkin karar revize edildi.",
+      "dayanak": "13/10/2022 tarihli ve 11296 sayılı Kurul Kararının aşağıda yer verildiği şekilde revize edilmesine",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "2026 yılı için 13.281.564 TL ilave yatırım tavanı eklendi.",
+      "dayanak": "İlave Yatırım Tavanı (TL) |  |  |  |  | 13.281.564",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Şehit Aileleri ve Muharip/Malul Gaziler mesken alt abone grubu yeniden tanımlandı.",
+      "dayanak": "“(2) Şehit Aileleri ve Muharip/Malul Gaziler mesken alt abone grubudur.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Bu gruptan yararlanmak için SGK'nın hak sahipliği/durum bildirimi belgesini vermek gerekir.",
+      "dayanak": "Sosyal Güvenlik Kurumu tarafından düzenlenen hak sahipliği/durum bildirimi belgesini ibraz etmeleri koşuluyla",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Bu gruptakiler yalnızca sürekli oturdukları bir ev için bu haktan yararlanır.",
+      "dayanak": "Bu grupta yer alan tüketiciler sürekli ikamet ettikleri yalnızca bir mesken için ilgili abonelik hakkından faydalanırlar.”",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "Doğal gaz lisansı alacak şirketler, Enerya Erzincan Gaz Dağıtım ve şehit yakını/gazi aboneler",
+    "yururluk": "Bu Karar yayımı tarihinde yürürlüğe girer.",
+    "yururluk_dayanak": "MADDE 2- Bu Karar yayımı tarihinde yürürlüğe girer.",
+    "eksik_okuma": false,
+    "yururluk_benzerlik": 1.0
+   }
+  },
+  {
+   "no": 6,
+   "bolum": "DANIŞTAY KARARI",
+   "baslik": "Danıştay Yedinci Dairesine Ait Karar",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261212-6.pdf",
+   "bilgi": {
+    "kaynak": "ocr",
+    "sayfa": 7,
+    "okunan": 7
+   },
+   "ozet": {
+    "konular": [
+     "vergi",
+     "ticaret-sirket",
+     "hukuk-yargi"
+    ],
+    "onem": "orta",
+    "tek_cumle": "Danıştay, şirket ortağına ödeme emri için önce şirkete tebligat ve takip şartını hatırlatarak kararı kanun yararına bozdu.",
+    "degisiklikler": [
+     {
+      "ne": "Şirketin 2020-2024 motorlu taşıtlar vergisi ve 2023 ek vergisi için ortak adına düzenlenen ödeme emirlerinin iptali istendi.",
+      "dayanak": "Asıl borçlu İzday Taşımacılık Petrol Ürünleri ve Hizmet İşletmeleri ve Ticaret Limited Şirketi'ne ait 35 VP 540, 35 VP 543, 35 NH 448 ve 35 AH 8688 plakalı araçların",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Vergi Mahkemesi, borcun şirketten alınamadığı gerekçesiyle ortak adına ödeme emrini hukuka uygun bulup davayı reddetti.",
+      "dayanak": "borcun şirketten tahsil imkanı bulunmadığından bahisle ortak sıfatıyla davacı adına ödeme emirlerinin düzenlendiği",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Limited şirket ortağı, şirketten tamamen ya da kısmen alınamayan kamu alacağından hisse oranında sorumlu tutulur.",
+      "dayanak": "limited şirket ortaklarının, şirketten tamamen veya kısmen tahsil edilemeyen veya tahsil edilemeyeceği anlaşılan amme alacağından sermaye hisseleri oranında doğrudan doğruya sorumlu olacakları",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Şirket adına düzenlenmiş 8 ödeme emri tebligata çıkarılmadığı için borç usulüne uygun kesinleşmemiştir.",
+      "dayanak": "G0027112, G0029817 takip numaralı 8 adet ödeme emrinin, \"şirketin 31/12/2010 tarihinde re'sen terk olunması\" neden gösterilerek tebligata çıkarılmadığı,",
+      "alinti_benzerlik": 1.0,
+      "destek": "hayir",
+      "dogrulandi": false
+     },
+     {
+      "ne": "Postayla tebliğ edildiği söylenen 3 ödeme emrinin tebligat alındısı dosyaya konulmamıştır.",
+      "dayanak": "posta yoluyla tebliğ edildiği belirtildiği halde, anılan ödeme emirlerine dair tebligat alındılarının ibraz edilmediği,",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Vergi Mahkemesi kararı, tarafların durumunu değiştirmeksizin kanun yararına bozuldu.",
+      "dayanak": "hükmün sonuçlarına etkili olmamak üzere KANUN YARARINA BOZULMASINA,",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "Şirket ortağı sıfatıyla adına ödeme emri düzenlenen davacı",
+    "yururluk": "",
+    "yururluk_dayanak": "",
+    "eksik_okuma": false
+   }
+  }
+ ]
+}
