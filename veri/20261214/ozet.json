@@ -1,0 +1,456 @@
+{
+ "tarih": "20261214",
+ "sayi": "33460",
+ "maddeler": [
+  {
+   "no": 1,
+   "bolum": "YÖNETMELİKLER",
+   "baslik": "Abdullah Gül Üniversitesi Lisans Eğitim Öğretim ve Sınav Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261214-1.htm",
+   "bilgi": {
+    "kaynak": "htm",
+    "resim": 0
+   },
+   "ozet": {
+    "konular": [
+     "egitim"
+    ],
+    "onem": "dusuk",
+    "tek_cumle": "Abdullah Gül Üniversitesi lisans mezuniyet koşulu güncellendi, bazı notlar engel sayılmayacak.",
+    "degisiklikler": [
+     {
+      "ne": "Mezun olmak için programdaki tüm dersleri en az D veya S notuyla geçmek gerekir.",
+      "dayanak": "bu dersleri en az D veya S harf notu ile başarmış olması gerekir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "hayir",
+      "dogrulandi": false
+     },
+     {
+      "ne": "Seçmeli derslerdeki W notları ile ortalamaya dahil olmayan derslerdeki F, NA, U ve W notları mezuniyete engel değildir.",
+      "dayanak": "seçmeli derslerden alınan W harf notları ile ortalamaya dahil olmayan (Not Included ) derslerden alınan F, NA, U ve W harf notları mezuniyete engel değildir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "Abdullah Gül Üniversitesi lisans öğrencileri",
+    "yururluk": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+    "yururluk_dayanak": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+    "eksik_okuma": false,
+    "yururluk_benzerlik": 1.0
+   }
+  },
+  {
+   "no": 2,
+   "bolum": "YÖNETMELİKLER",
+   "baslik": "İstanbul Sabahattin Zaim Üniversitesi Lisans Eğitim ve Öğretim Yönetmeliği",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261214-2.htm",
+   "bilgi": {
+    "kaynak": "htm",
+    "resim": 0
+   },
+   "ozet": {
+    "konular": [
+     "egitim"
+    ],
+    "onem": "orta",
+    "tek_cumle": "İstanbul Sabahattin Zaim Üniversitesi lisans ve hazırlık eğitiminin kayıt, devam, sınav ve ücret kurallarını düzenliyor.",
+    "degisiklikler": [
+     {
+      "ne": "Yönetmelik lisans ve yabancı dil hazırlık programlarında eğitim, kayıt ve sınav kurallarını düzenliyor.",
+      "dayanak": "Bu Yönetmeliğin amacı; İstanbul Sabahattin Zaim Üniversitesi lisans programları ile yabancı dil hazırlık programlarında yürütülen eğitim-öğretim faaliyetlerine, kayıt ve sınavlara ilişkin usul ve esasları düzenlemektir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Açık ve uzaktan eğitim hariç, başka bir örgün lisans programında kaydı olan alınmıyor.",
+      "dayanak": "Açık ve uzaktan eğitim yapılan programlar hariç, başka bir yükseköğretim kurumunun herhangi bir örgün lisans programında kayıtlı olmamak.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Eğitim ücretli ve yıllık tahakkuk ettiriliyor.",
+      "dayanak": "Üniversitede eğitim-öğretim ücretlidir ve yıllık olarak tahakkuk ettirilir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "4 yıllık lisans en fazla 7, 5 yıllık en fazla 8, 6 yıllık en fazla 9 yılda bitirilmek zorunda.",
+      "dayanak": "öğrenim süresi dört yıl olan lisans programlarını azami yedi yıl, öğrenim süresi beş yıl olan lisans programlarını azami sekiz yıl, öğrenim süresi altı yıl olan lisans programlarını azami dokuz yıl içinde tamamlamak zorundadır.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Teorik derslerin en az %70'ine, uygulamalı derslerin en az %80'ine devam zorunlu.",
+      "dayanak": "teorik derslerin en az %70’ine, uygulamalı derslerin ise en az %80’ine devam etmekle yükümlüdür.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Final sınavının ağırlıklı nota katkısı en az %35 olmak zorunda.",
+      "dayanak": "Final sınavının dersin ağırlıklı not ortalamasına katkı oranı %35’ten az olamaz.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "İstanbul Sabahattin Zaim Üniversitesi lisans ve hazırlık öğrencileri",
+    "yururluk": "",
+    "yururluk_dayanak": "",
+    "eksik_okuma": true
+   }
+  },
+  {
+   "no": 3,
+   "bolum": "YÖNETMELİKLER",
+   "baslik": "Nuh Naci Yazgan Üniversitesi Diş Hekimliği Fakültesi Eğitim-Öğretim ve Sınav Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261214-3.htm",
+   "bilgi": {
+    "kaynak": "htm",
+    "resim": 0
+   },
+   "ozet": {
+    "konular": [
+     "egitim"
+    ],
+    "onem": "dusuk",
+    "tek_cumle": "Diş Hekimliği Fakültesi'nde ders türleri, devamsızlıkta üst sınıfa geçiş ve harf notları ile onur listesi yeniden düzenlendi.",
+    "degisiklikler": [
+     {
+      "ne": "Dersler zorunlu, ortak zorunlu, uygulamalı ve seçmeli olarak sınıflandırıldı.",
+      "dayanak": "Dersler; zorunlu, ortak zorunlu, uygulamalı ve seçmeli dersler olarak eğitim-öğretim planlarında yer alır.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Ortak zorunlu dersler Kariyer Planlama, Atatürk İlkeleri ve İnkılap Tarihi, Türk Dili ve yabancı dil olarak sayıldı.",
+      "dayanak": "Ortak zorunlu dersler; Kariyer Planlama dersi ve 2547 sayılı Kanunun 5 inci maddesinin birinci fıkrasının (ı) bendinde belirtilen Atatürk İlkeleri ve İnkılap Tarihi, Türk Dili, yabancı dil dersleridir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Ortak zorunlu, fakülte zorunlu ve seçmeli dersten devamsızlıktan kalan öğrenci üst sınıfa geçer.",
+      "dayanak": "Ortak zorunlu dersler, fakülte zorunlu dersler ve seçmeli derslerden devamsızlık nedeniyle başarısız olan öğrenciler, bir üst sınıfa geçer",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Devam koşulunu yerine getirip başarısız olan öğrenci üst sınıfa geçer ve dersi devam zorunluluğu olmaksızın yeniden alır.",
+      "dayanak": "Söz konusu derslerde devam koşulunu yerine getirdiği hâlde başarısız olan öğrenciler ise bir üst sınıfa geçer ve başarısız oldukları dersleri devam zorunluluğu olmaksızın yeniden alırlar.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "FF, NA, YG, T ve S harf notlarının anlamları yeniden belirlendi.",
+      "dayanak": "FF: Öğrenci dersten başarısız sayılır, bu dersi verildiği ilk yarıyıl/yılda almak zorundadır.",
+      "alinti_benzerlik": 1.0,
+      "destek": "hayir",
+      "dogrulandi": false
+     },
+     {
+      "ne": "Tüm derslerini başaranlardan GANO'su 3,01-3,50 olan onur, 3,51 ve üzeri olan yüksek onur listesine girer.",
+      "dayanak": "Her ders yılının sonunda, bütün derslerini başarmış olup GANO’su 3,01 ile 3,50 arasında olan öğrenciler onur listesinde 3,51 ve üzeri olan öğrenciler yüksek onur listesinde yer alır.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "Nuh Naci Yazgan Üniversitesi Diş Hekimliği Fakültesi öğrencileri",
+    "yururluk": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+    "yururluk_dayanak": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+    "eksik_okuma": false,
+    "yururluk_benzerlik": 1.0
+   }
+  },
+  {
+   "no": 4,
+   "bolum": "TEBLİĞLER",
+   "baslik": "2026 Yılı Kasım Ayına Ait Dahilde İşleme İzin Belgelerinin (D1) Listesi",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261214-4.pdf",
+   "bilgi": {
+    "kaynak": "ocr",
+    "sayfa": 29,
+    "okunan": 20
+   },
+   "ozet": {
+    "konular": [
+     "dis-ticaret-gumruk"
+    ],
+    "onem": "orta",
+    "tek_cumle": "Ticaret Bakanlığı 1-30 Kasım 2026'da düzenlenen Dahilde İşleme İzin Belgelerini liste halinde yayımladı.",
+    "degisiklikler": [
+     {
+      "ne": "Ticaret Bakanlığı 1-30 Kasım 2026 arasında düzenlenen D1 belgelerinin listesini yayımladı.",
+      "dayanak": "1/11/2026-30/11/2026 TARİHLERİ ARASINDA DÜZENLENEN DAHİLDE İŞLEME İZİN BELGELERİNİN (D1) LİSTESİ",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Liste sıra, belge no, tarih, firma, adres, vergi bilgisi, sektör ve öngörülen ihracat-ithalat tutarlarını içeriyor.",
+      "dayanak": "SIRA | BELGE NO | BELGE TARİHİ | FİRMA UNVANI | ADRES | VERGİ DAİRESİ VERGİ NO | SEKTÖR | ÖNGÖRÜLEN İHRACAT ($) | ÖNGÖRÜLEN İTHALAT ($)",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "02.11.2026 tarihli 2026/D1-05547 numaralı belge Döktaş Dökümcülük adına listede yer aldı.",
+      "dayanak": "1 | 2026/D1-05547 | 02.11.2026 | DÖKTAŞ DÖKÜMCÜLÜK TİCARET VE SANAYİ ANONİM ŞİRKETİ",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "03.11.2026 tarihli 2026/D1-05594 numaralı belge Çayırova Boru adına listede yer aldı.",
+      "dayanak": "48 | 2026/D1-05594 | 03.11.2026 | ÇAYIROVA BORU SANAYİ VE TİCARET ANONİM ŞİRKETİ",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "10.11.2026 tarihli 2026/D1-05712 numaralı belge British American Tobacco adına listede yer aldı.",
+      "dayanak": "166 | 2026/D1-05712 | 10.11.2026 | BRITISH AMERICAN TOBACCO TÜTÜN MAMULLERİ SANAYİ VE TİCARET ANONİM ŞİRKETİ",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "Listede adı geçen firmalar",
+    "yururluk": "",
+    "yururluk_dayanak": "",
+    "eksik_okuma": true
+   }
+  },
+  {
+   "no": 5,
+   "bolum": "TEBLİĞLER",
+   "baslik": "2026 Yılı Kasım Ayına Ait Yurt İçi Satış ve Teslim Belgelerinin (D3) Listesi",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261214-5.pdf",
+   "bilgi": {
+    "kaynak": "ocr",
+    "sayfa": 2,
+    "okunan": 2
+   },
+   "ozet": {
+    "konular": [
+     "dis-ticaret-gumruk"
+    ],
+    "onem": "dusuk",
+    "tek_cumle": "Ticaret Bakanlığı Kasım 2026'da düzenlenen yurt içi satış belgelerini yayımladı.",
+    "degisiklikler": [
+     {
+      "ne": "1-30 Kasım 2026 arasında düzenlenen Yurt İçi Satış ve Teslim Belgelerinin (D3) listesi yayımlandı.",
+      "dayanak": "1/11/2026-30/11/2026 TARİHLERİ ARASINDA DÜZENLENEN YURT İÇİ SATIŞ VE TESLİM BELGELERİNİN (D3) LİSTESİ",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "ASELSAN adına 26.11.2026 tarihli 2026/D3-00124 numaralı belge listede yer aldı.",
+      "dayanak": "2026/D3-00124 | 26.11.2026 | ASELSAN ELEKTRONİK SANAYİ VE TİCARET ANONİM ŞİRKETİ",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "ASELSAN adına 09.11.2026 tarihli 2026/D3-00108 numaralı belge listede yer aldı.",
+      "dayanak": "2026/D3-00108 | 09.11.2026 | ASELSAN ELEKTRONİK SANAYİ VE TİCARET ANONİM ŞİRKETİ",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "BMC adına 09.11.2026 tarihli 2026/D3-00109 numaralı belge listede yer aldı.",
+      "dayanak": "2026/D3-00109 | 09.11.2026 | BMC OTOMOTİV SANAYİ VE TİCARET ANONİM ŞİRKETİ",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "KARSAN adına 23.11.2026 tarihli 2026/D3-00119 numaralı belge listede yer aldı.",
+      "dayanak": "2026/D3-00119 | 23.11.2026 | KARSAN OTOMOTİV SANAYİ VE TİCARET ANONİM ŞİRKETİ",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "SCHMİD PEKİNTAŞ adına 13.11.2026 tarihli 2026/D3-00113 numaralı belge listede yer aldı.",
+      "dayanak": "2026/D3-00113 | 13.11.2026 | SCHMİD PEKİNTAŞ GÜNEŞ ENERJİ SİSTEMLERİ SANAYİ VE TİCARET ANONİM ŞİRKETİ",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "Listede adı geçen firmalar",
+    "yururluk": "",
+    "yururluk_dayanak": "",
+    "eksik_okuma": false
+   }
+  },
+  {
+   "no": 6,
+   "bolum": "TEBLİĞLER",
+   "baslik": "2026 Yılı Kasım Ayına Ait Hariçte İşleme İzin Belgelerinin (H1) Listesi",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261214-6.pdf",
+   "bilgi": {
+    "kaynak": "ocr",
+    "sayfa": 1,
+    "okunan": 1
+   },
+   "ozet": {
+    "konular": [
+     "dis-ticaret-gumruk"
+    ],
+    "onem": "dusuk",
+    "tek_cumle": "Kasım 2026'da düzenlenen iki Hariçte İşleme İzin Belgesi yayımlandı.",
+    "degisiklikler": [
+     {
+      "ne": "1-30 Kasım 2026 arasında düzenlenen Hariçte İşleme İzin Belgeleri listelendi.",
+      "dayanak": "1/11/2026-30/11/2026 TARİHLERİ ARASINDA DÜZENLENEN HARİÇTE İŞLEME İZİN BELGELERİNİN (H1) LİSTESİ",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "12.11.2026 tarihli 2026/H1-00025 numaralı belge KONVEYÖR BEYAZ EŞYA VE OTOMOTİV YAN SANAYİ TİCARET ANONİM ŞİRKETİ adına listede yazıyor.",
+      "dayanak": "2026/H1-00025 | 12.11.2026 | KONVEYÖR BEYAZ EŞYA VE OTOMOTİV YAN SANAYİ TİCARET ANONİM ŞİRKETİ",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "17.11.2026 tarihli 2026/H1-00026 numaralı belge CMS JANT VE MAKİNA SANAYİ ANONİM ŞİRKETİ adına listede yazıyor.",
+      "dayanak": "2026/H1-00026 | 17.11.2026 | CMS JANT VE MAKİNA SANAYİ ANONİM ŞİRKETİ",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "Listede adı geçen iki firma",
+    "yururluk": "",
+    "yururluk_dayanak": "",
+    "eksik_okuma": false
+   }
+  },
+  {
+   "no": 7,
+   "bolum": "TEBLİĞLER",
+   "baslik": "2026 Yılı Kasım Ayına Ait Firma Talebine İstinaden İptal Edilen Dahilde İşleme İzin Belgeleri Listesi",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261214-7.pdf",
+   "bilgi": {
+    "kaynak": "ocr",
+    "sayfa": 1,
+    "okunan": 1
+   },
+   "ozet": {
+    "konular": [
+     "dis-ticaret-gumruk"
+    ],
+    "onem": "dusuk",
+    "tek_cumle": "Firma talebiyle Kasım 2026'da dahilde işleme izin belgeleri iptal edildi.",
+    "degisiklikler": [
+     {
+      "ne": "1-30 Kasım 2026 arasında firma talebiyle dahilde işleme izin belgeleri iptal edildi.",
+      "dayanak": "1/11/2026-30/11/2026 TARİHLERİ ARASINDA FİRMA TALEBİNE İSTİNADEN İPTAL EDİLEN DAHİLDE İŞLEME İZİN BELGELERİ",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Grup Tekstil'in 2026/D1-02779 numaralı belgesi iptal edildi.",
+      "dayanak": "1 | 2026/D1-02779 | 02.06.2026 | GRUP TEKSTİL SANAYİ VE DIŞ TİCARET ANONİM ŞİRKETİ",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Aselsan'ın 2026/D3-00050 numaralı belgesi iptal edildi.",
+      "dayanak": "2 | 2026/D3-00050 | 02.06.2026 | ASELSAN ELEKTRONİK SANAYİ VE TİCARET ANONİM ŞİRKETİ",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Astor Enerji'nin 2025/D1-03394 numaralı belgesi iptal edildi.",
+      "dayanak": "3 | 2025/D1-03394 | 02.07.2026 | ASTOR ENERJİ ANONİM ŞİRKETİ",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Mondi Turkey'nin 2026/D1-05101 numaralı belgesi iptal edildi.",
+      "dayanak": "9 | 2026/D1-05101 | 05.10.2026 | MONDİ TURKEY OLUKLU MUKAVVA KAĞIT VE AMBALAJ SANAYİ ANONİM ŞİRKETİ",
+      "alinti_benzerlik": 1.0,
+      "destek": "hayir",
+      "dogrulandi": false
+     },
+     {
+      "ne": "Borçelik Çelik'in 2025/D1-04987 numaralı belgesi iptal edildi.",
+      "dayanak": "24 | 2025/D1-04987 | 26.09.2025 | BORÇELİK ÇELİK SANAYİ TİCARET ANONİM ŞİRKETİ",
+      "alinti_benzerlik": 1.0,
+      "destek": "hayir",
+      "dogrulandi": false
+     }
+    ],
+    "kimi_etkiler": "Listede adı geçen firmalar",
+    "yururluk": "",
+    "yururluk_dayanak": "",
+    "eksik_okuma": false
+   }
+  },
+  {
+   "no": 8,
+   "bolum": "TEBLİĞLER",
+   "baslik": "2026 Yılı Kasım Ayına Ait Resen İptal Edilen Dahilde İşleme İzin Belgeleri Listesi",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261214-8.pdf",
+   "bilgi": {
+    "kaynak": "ocr",
+    "sayfa": 1,
+    "okunan": 1
+   },
+   "ozet": {
+    "konular": [
+     "dis-ticaret-gumruk"
+    ],
+    "onem": "dusuk",
+    "tek_cumle": "Kasım 2026'da üç firmanın dahilde işleme izin belgesi resen iptal edildi.",
+    "degisiklikler": [
+     {
+      "ne": "AK NİŞASTA SANAYİ VE TİCARET ANONİM ŞİRKETİ'nin 2023/D1-03136 numaralı belgesi resen iptal edildi.",
+      "dayanak": "2023/D1-03136 | 15.06.2023 | AK NİŞASTA SANAYİ VE TİCARET ANONİM ŞİRKETİ",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "H FIT TEKSTİL SANAYİ VE TİCARET LİMİTED ŞİRKETİ'nin 2026/D1-00802 numaralı belgesi resen iptal edildi.",
+      "dayanak": "2026/D1-00802 | 16.02.2026 | H FIT TEKSTİL SANAYİ VE TİCARET LİMİTED ŞİRKETİ",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "ASIMTEXS TEKSTİL KOZMETİK MADEN SANAYİ VE DIŞ TİCARET LİMİTED ŞİRKETİ'nin 2026/D1-03868 numaralı belgesi resen iptal edildi.",
+      "dayanak": "2026/D1-03868 | 31.07.2026 | ASIMTEXS TEKSTİL KOZMETİK MADEN SANAYİ VE DIŞ TİCARET LİMİTED ŞİRKETİ",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "Listede adı geçen 3 firma",
+    "yururluk": "",
+    "yururluk_dayanak": "",
+    "eksik_okuma": false
+   }
+  }
+ ]
+}
