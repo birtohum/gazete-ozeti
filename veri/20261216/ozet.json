@@ -1,0 +1,621 @@
+{
+ "tarih": "20261216",
+ "sayi": "33462",
+ "maddeler": [
+  {
+   "no": 1,
+   "bolum": "CUMHURBAŞKANI KARARI",
+   "baslik": "Bazı Mallara Uygulanan Özel Tüketim Vergisi Tutarlarının Yeniden Belirlenmesi Hakkında Karar (Karar Sayısı: 12131)",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-1.pdf",
+   "bilgi": {
+    "kaynak": "ocr",
+    "sayfa": 1,
+    "okunan": 1
+   },
+   "ozet": {
+    "konular": [
+     "vergi"
+    ],
+    "onem": "yuksek",
+    "tek_cumle": "Motorin ve benzinin litre başına ÖTV tutarları yeniden belirlendi.",
+    "degisiklikler": [
+     {
+      "ne": "2710.19.43.00.11 ve 2710.20.11.00.11 numaralı motorinin ÖTV tutarı litre başına 16,0166 TL oldu.",
+      "dayanak": "motorin türü malların özel tüketim vergisi tutarları 16,0166 TL/Litre olarak tespit edilmiştir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Belirtilen numaralı 95 oktan benzinin ÖTV tutarı litre başına 16,2777 TL oldu.",
+      "dayanak": "95 oktan benzin türü malların özel tüketim vergisi tutarları 16,2777 TL/Litre",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Belirtilen numaralı 98 oktan benzinin ÖTV tutarı litre başına 16,9937 TL oldu.",
+      "dayanak": "98 oktan benzin türü malların özel tüketim vergisi tutarları 16,9937 TL/Litre olarak tespit edilmiştir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "11606 ve 11822 sayılı Cumhurbaşkanı kararları kaldırıldı.",
+      "dayanak": "12/8/2026 tarihli ve 11606 sayılı Cumhurbaşkanı Kararı ile 30/9/2026 tarihli ve 11822 sayılı Cumhurbaşkanı Kararı yürürlükten kaldırılmıştır.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "Motorin ve benzin alanlar",
+    "yururluk": "Bu Karar yayımı tarihinde yürürlüğe girer.",
+    "yururluk_dayanak": "(1) Bu Karar yayımı tarihinde yürürlüğe girer.",
+    "eksik_okuma": false,
+    "yururluk_benzerlik": 1.0
+   }
+  },
+  {
+   "no": 11,
+   "bolum": "YÖNETMELİKLER",
+   "baslik": "4749 Sayılı Kanun Kapsamında Dış Finansman Sağlanmasına İlişkin Usul ve Esaslar Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-11.htm",
+   "bilgi": {
+    "kaynak": "htm",
+    "resim": 0
+   },
+   "ozet": {
+    "konular": [
+     "finans-banka"
+    ],
+    "onem": "orta",
+    "tek_cumle": "Dış finansmanın sözleşmeyle aynı para biriminde olması esas oldu, bazı istisnalar tanındı.",
+    "degisiklikler": [
+     {
+      "ne": "Dış finansman ile ticari sözleşmenin aynı para biriminde olması esas oldu.",
+      "dayanak": "Sağlanacak dış finansman ile ticari sözleşmenin aynı para biriminden olması esastır.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Resmi finansman fonlarından ve uluslararası ile bölgesel kuruluşlardan alınan dış finansman farklı para biriminde olabilir.",
+      "dayanak": "Ancak resmi finansman fonları, uluslararası ve bölgesel kuruluşlardan temin edilen dış finansman,",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Geçmişte yapılan harcama ve ödemeleri finanse eden kısım farklı para biriminde olabilir.",
+      "dayanak": "geçmiş dönemde gerçekleştirilen harcamaların ve ödemelerin finanse edilmesi amacıyla herhangi bir dış finansman kaynağından sağlanan dış finansmanın bu amaçla kullanılan kısmı",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Dış finansmana dahil edilen ihracat kredisi sigorta primleri farklı para biriminde olabilir.",
+      "dayanak": "dış finansman tutarına dahil edilen ihracat kredisi sigorta primleri ticari sözleşme para biriminden farklı olabilir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "Dış finansman kullananlar ve finansman sağlayan kuruluşlar",
+    "yururluk": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+    "yururluk_dayanak": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+    "eksik_okuma": false,
+    "yururluk_benzerlik": 1.0
+   }
+  },
+  {
+   "no": 12,
+   "bolum": "YÖNETMELİKLER",
+   "baslik": "2521 Sayılı Avda ve Sporda Kullanılan Tüfekler, Nişan Tabancaları ve Av Bıçaklarının Yapımı, Alımı, Satımı ve Bulundurulmasına Dair Kanunun Uygulanmasına İlişkin Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-12.htm",
+   "bilgi": {
+    "kaynak": "htm",
+    "resim": 0
+   },
+   "ozet": {
+    "konular": [
+     "dis-ticaret-gumruk",
+     "ticaret-sirket"
+    ],
+    "onem": "orta",
+    "tek_cumle": "İhraç amaçlı üretilen yivsiz av tüfekleri ve spor nişan silahlarında TSE belgesi ve test zorunluluğu kaldırıldı.",
+    "degisiklikler": [
+     {
+      "ne": "Sadece ihraç edilecek yivsiz av tüfekleri ile sporda kullanılan nişan tüfek ve tabancalarının üretiminde TSE Standart Uygunluk Belgesi ve teste tabi tutulma zorunluluğu aranmayacak.",
+      "dayanak": "İhraç edilecek yivsiz av tüfekleri ile sporda kullanılan nişan tüfek ve tabancalarının üretiminde TSE Standart Uygunluk Belgesi, imalat standardizasyonunda teste tabi tutulma zorunluluğu aranmaz.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Bu ürünlerin faaliyet izin belgesine ihraç kaydıyla üretileceği yazılacak.",
+      "dayanak": "Bu ürünlerin faaliyet izin belgesinde ihraç kaydıyla imal edileceği belirtilir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "İhraç amaçlı bu tüfek ve tabancaları üretenler",
+    "yururluk": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+    "yururluk_dayanak": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+    "eksik_okuma": false,
+    "yururluk_benzerlik": 1.0
+   }
+  },
+  {
+   "no": 2,
+   "bolum": "YÖNETMELİKLER",
+   "baslik": "Millî Savunma Üniversitesi Harp Okulları Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-2.htm",
+   "bilgi": {
+    "kaynak": "htm",
+    "resim": 3
+   },
+   "ozet": {
+    "konular": [
+     "egitim"
+    ],
+    "onem": "orta",
+    "tek_cumle": "Harp Okulları'nda not sistemi, devamsızlık, sınav ve sıralama kuralları güncellendi.",
+    "degisiklikler": [
+     {
+      "ne": "Başarı harflerinin ağırlık değerleri AA'dan F ve G'ye kadar yeniden tanımlandı.",
+      "dayanak": "h) Başarı harfi ağırlığı: AA = 4,000, BA = 3,500, BB = 3,000, CB = 2,500, CC = 2,000, DC = 1,500, DD = 1,000, F=0 ve G=0",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Savaş, OHAL, afet ve salgın gibi zorunlu hallerde eğitime ara verilebilecek, süre kısaltılabilecek veya çevrimiçi eğitime geçilebilecek.",
+      "dayanak": "ç) Zaruri hallerde (savaş, olağanüstü hal, doğal afet, salgın hastalık ve benzeri) Bakanlık tarafından eğitim ve öğretime ara verilebilir, eğitim ve öğretim süresi kısaltılabilir veya eğitim ve öğretimin çevrimiçi yapılmasına karar verilebilir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Derslerin üçte birine ve daha fazlasına katılmayan öğrenci o yıl başarısız sayılacak.",
+      "dayanak": "her biri ayrı değerlendirilmek üzere üçte biri ve daha fazlasına katılmayanlar, o eğitim ve öğretim yılında başarısız sayılırlar.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Bütünleme sonrası üç ve daha fazla dersten başarısız olan sınıfta kalacak.",
+      "dayanak": "Üç ve daha fazla kredili ve kredisiz zorunlu/seçmeli dersten başarısız olanlar sınıfta kalırlar.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Öğrenciler en geç ikinci sınıf sonunda bölüm değiştirmek için dekanlığa başvurabilecek.",
+      "dayanak": "en geç ikinci sınıf sonunda başarısız olmaları durumunda bölüm değiştirmek (askerî sınıf değişikliği gerektirmemek şartı ile) için dekanlığa dilekçe ile başvurabilirler.",
+      "alinti_benzerlik": 1.0,
+      "destek": "hayir",
+      "dogrulandi": false
+     },
+     {
+      "ne": "Sınav kağıtları ve tutanaklar beş yıl saklanıp sonra imha edilecek.",
+      "dayanak": "sınav tarihinden itibaren beş yıl süre ile saklanır, bilâhare dekanlığın bilgisi dahilinde usulüne uygun olarak imha edilir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "Harp okulu öğrencileri ve öğretim elemanları",
+    "yururluk": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+    "yururluk_dayanak": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+    "eksik_okuma": false,
+    "yururluk_benzerlik": 1.0
+   }
+  },
+  {
+   "no": 3,
+   "bolum": "YÖNETMELİKLER",
+   "baslik": "Sigorta ve Reasürans Şirketleri ile Emeklilik Şirketlerinin Finansal Raporlamaları Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-3.htm",
+   "bilgi": {
+    "kaynak": "htm",
+    "resim": 0
+   },
+   "ozet": {
+    "konular": [
+     "finans-banka"
+    ],
+    "onem": "orta",
+    "tek_cumle": "Sigorta ve emeklilik şirketlerinin finansal raporlama yönetmeliğindeki 1/1/2027 tarihi 1/1/2028 oldu.",
+    "degisiklikler": [
+     {
+      "ne": "Finansal raporlama yönetmeliğinin geçici 1. maddesindeki eski tarih 1/1/2027, yeni tarih 1/1/2028 olarak değiştirildi.",
+      "dayanak": "“1/1/2027” ibaresi “1/1/2028” şeklinde değiştirilmiştir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "Sigorta, reasürans ve emeklilik şirketleri",
+    "yururluk": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+    "yururluk_dayanak": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+    "eksik_okuma": false,
+    "yururluk_benzerlik": 1.0
+   }
+  },
+  {
+   "no": 4,
+   "bolum": "YÖNETMELİKLER",
+   "baslik": "Ormancılık Faaliyetlerinde Kullanılacak Damga veya Damga Yerine Geçecek İşaretlere Ait Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-4.htm",
+   "bilgi": {
+    "kaynak": "htm",
+    "resim": 0
+   },
+   "ozet": {
+    "konular": [
+     "tarim-hayvancilik"
+    ],
+    "onem": "orta",
+    "tek_cumle": "Yonga tanımı eklendi ve yongalık odunlarda mamul damga zorunluluğu kaldırıldı.",
+    "degisiklikler": [
+     {
+      "ne": "Yönetmeliğe 'yonga' tanımı eklendi: en fazla 7,5 cm uzunluk, 4 cm genişlik ve 3 mm kalınlığında küçültülmüş ağaç bazlı ürün.",
+      "dayanak": "z) Yonga: Odun hammaddesinin veya endüstriyel ahşap artıklarının mekanik araçlarla en fazla; 7,5 cm uzunluk, 4 cm genişlik ve 3 mm kalınlığında olacak şekilde",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "(e) bendindeki eski 'yek' ibaresi yeni 'tek' şeklinde değiştirildi.",
+      "dayanak": "“yek” ibaresi “tek” şeklinde değiştirilmiş",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Yapacak odun vasfında olmayan, orta çapı 20 cm ve altındaki ster ile üretilen yongalık odunda mamul damga zorunluluğu aranmayacak.",
+      "dayanak": "orta çapı 20 santimetre ve altında kalan, ster ölçü birimiyle üretilen ve yonga hâline getirilmek üzere fabrika veya tesislere nakledilecek olan orman emvalinde mamul damga uygulama zorunluluğu aranmaz.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Bu kapsamda taşınan odun tesiste yongadan büyük işlenemez ve endüstriyel ürüne dönüşmeden dışarı çıkarılamaz.",
+      "dayanak": "Bu kapsamda nakledilen orman emvali, tesislerde yongadan daha büyük ebatlarda işlenemez ve aynı tesiste endüstriyel bir ürüne dönüştürülmeden tesis dışına çıkarılamaz.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Fabrikaya giren odunun giriş kayıtları düzenli tutulup denetime hazır saklanacak.",
+      "dayanak": "Fabrika ve tesislere kabul edilen orman emvalinin giriş kayıtları düzenli olarak tutulur ve denetimlere hazır hâlde muhafaza edilir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "Yonga için odun üreten, taşıyan ve işleyen fabrika ve tesisler",
+    "yururluk": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+    "yururluk_dayanak": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+    "eksik_okuma": false,
+    "yururluk_benzerlik": 1.0
+   }
+  },
+  {
+   "no": 5,
+   "bolum": "TEBLİĞLER",
+   "baslik": "Vergi Usul Kanunu Genel Tebliği (Sıra No: 435)’nde Değişiklik Yapılmasına Dair Tebliğ (Sıra No: 600)",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-5.htm",
+   "bilgi": {
+    "kaynak": "htm",
+    "resim": 0
+   },
+   "ozet": {
+    "konular": [
+     "vergi"
+    ],
+    "onem": "orta",
+    "tek_cumle": "E-belge düzenleyebilen yeni nesil ödeme kaydedici cihazla ödeme yapılınca belgenin kâğıt çıktısı alınması zorunlu oldu.",
+    "degisiklikler": [
+     {
+      "ne": "Ödeme türüne bakılmaksızın, e-Belge düzenleyebilen YN ÖKC ile ödeme yapılırsa düzenlenen e-Belgenin alıcıya verilmek üzere teknik kılavuzdaki formata uygun kâğıt çıktısı YN ÖKC'den alınmak zorundadır.",
+      "dayanak": "ynokc . gib .gov.tr adresinde yayımlanacak ilgili teknik kılavuzlarda yer alan formata uygun olarak YN ÖKC’den kâğıt çıktısının alınması zorunludur.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "e-Belge düzenleyebilen YN ÖKC kullananlar ve belge alan alıcılar",
+    "yururluk": "Bu Tebliğ 1/1/2027 tarihinde yürürlüğe girer.",
+    "yururluk_dayanak": "Bu Tebliğ 1/1/2027 tarihinde yürürlüğe girer.",
+    "eksik_okuma": false,
+    "yururluk_benzerlik": 1.0
+   }
+  },
+  {
+   "no": 6,
+   "bolum": "TEBLİĞLER",
+   "baslik": "Vergi Usul Kanunu Genel Tebliği (Sıra No: 465)’nde Değişiklik Yapılmasına Dair Tebliğ (Sıra No: 601)",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-6.htm",
+   "bilgi": {
+    "kaynak": "htm",
+    "resim": 0
+   },
+   "ozet": {
+    "konular": [
+     "vergi"
+    ],
+    "onem": "orta",
+    "tek_cumle": "Yeni nesil yazar kasaların kayıt, bildirim ve bakım işlemleri TSM merkezleri ve internet üzerinden yapılacak.",
+    "degisiklikler": [
+     {
+      "ne": "YN ÖKC Kayıt Listesi, teknik kılavuzlara göre elektronik ortamda ÖKC TSM Merkezleri ile GİB'e gönderilecek.",
+      "dayanak": "“YN ÖKC Kayıt Listesi”, ynokc.gib.gov.tr adresinde yayımlanacak ilgili teknik kılavuzlarda belirtilen açıklamalara göre elektronik ortamda ÖKC TSM Merkezleri aracılığıyla GİB BS’ye gönderilecektir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "GİB web servisi ile yapılan işlemlerde kağıt çıktı alınmasına gerek yok.",
+      "dayanak": "Söz konusu işlemlerin GİB tarafından verilen web servis aracılığıyla yapılması durumunda kâğıt çıktı alınmasına gerek bulunmamaktadır.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "7 nci maddede yetkili servislerin yanına ÖKC TSM Merkezleri eklendi.",
+      "dayanak": "Aynı Tebliğin 7 nci maddesinin (a) fıkrasında yer alan “yetkili servisleri” ibaresi ve (b) fıkrasında yer alan “Yetkili servisler” ibaresinden sonra gelmek üzere “veya ÖKC TSM Merkezleri” ibareleri eklenmiştir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "8 inci maddede yetkili servislerin yanına ÖKC TSM Merkezleri eklendi.",
+      "dayanak": "Aynı Tebliğin 8 inci maddesinin (a) fıkrasında yer alan “yetkili servisler” ibaresi ve (b) fıkrasında yer alan “Yetkili servisler” ibaresinden sonra gelmek üzere “veya ÖKC TSM Merkezleri” ibareleri eklenmiştir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Yerinde onarılamayan arızada raporla firmaya başvurulur, firma en fazla 10 günde onarır.",
+      "dayanak": "YN ÖKC’lerin mahalli servis teşkilatında onarılamayacak derecede arızalı olması durumunda yetkili servis tarafından gerekçeli bir rapor ile birlikte ilgili ÖKC firmasına başvurulur. Bu koşullarda ÖKC firmasının arızayı onarım süresi azami 10 gündür.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Elektronik gönderilecek bilgilerin format ve standartları ynokc.gib.gov.tr'deki teknik kılavuzlarda belirlenecek.",
+      "dayanak": "Bu Tebliğe göre elektronik olarak gönderilecek bilgilerin format ve standartları ynokc.gib.gov.tr adresinde yayımlanacak ilgili teknik kılavuzlarda belirlenecektir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "YN ÖKC firmaları, yetkili servisler, TSM Merkezleri ve YN ÖKC kullananlar",
+    "yururluk": "Bu Tebliğ yayımı tarihinde yürürlüğe girer.",
+    "yururluk_dayanak": "Bu Tebliğ yayımı tarihinde yürürlüğe girer.",
+    "eksik_okuma": false,
+    "yururluk_benzerlik": 1.0
+   }
+  },
+  {
+   "no": 7,
+   "bolum": "TEBLİĞLER",
+   "baslik": "6563 Sayılı Elektronik Ticaretin Düzenlenmesi Hakkında Kanunun 12 nci Maddesine Göre 2027 Yılında Uygulanacak Olan İdari Para Cezalarına İlişkin Tebliğ",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-7.htm",
+   "bilgi": {
+    "kaynak": "htm",
+    "resim": 1
+   },
+   "ozet": {
+    "konular": [
+     "ticaret-sirket"
+    ],
+    "onem": "orta",
+    "tek_cumle": "2027 yılında e-ticaret idari para cezaları yüzde 27,83 artışla yeniden belirlendi.",
+    "degisiklikler": [
+     {
+      "ne": "E-ticaret Kanunu'ndaki idari para cezaları %27,83 oranında artırılarak yeniden belirlendi.",
+      "dayanak": "2026 yılı için yeniden değerleme oranı olarak tespit edilen % 27,83 (yirmi yedi virgül seksen üç) oranında artırılarak yeniden belirlenmesidir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Yeni ceza tutarları 1 Ocak 2027 ile 31 Aralık 2027 arasında uygulanacak.",
+      "dayanak": "1/1/2027 ile 31/12/2027 tarihleri arasında uygulanacak idari para cezası tutarları aşağıdaki şekilde belirlenmiştir:",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Tebliğ 1 Ocak 2027'de yürürlüğe girecek.",
+      "dayanak": "Bu Tebliğ 1/1/2027 tarihinde yürürlüğe girer.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Tebliği Ticaret Bakanı yürütecek.",
+      "dayanak": "Bu Tebliğ hükümlerini Ticaret Bakanı yürütür.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "6563 sayılı Kanunun 12 nci maddesi kapsamındakiler",
+    "yururluk": "1/1/2027 tarihinde yürürlüğe girer.",
+    "yururluk_dayanak": "Bu Tebliğ 1/1/2027 tarihinde yürürlüğe girer.",
+    "eksik_okuma": false,
+    "yururluk_benzerlik": 1.0
+   }
+  },
+  {
+   "no": 8,
+   "bolum": "TEBLİĞLER",
+   "baslik": "6585 Sayılı Perakende Ticaretin Düzenlenmesi Hakkında Kanunun 18 inci Maddesine Göre 2027 Yılında Uygulanacak Olan İdari Para Cezalarına İlişkin Tebliğ",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-8.htm",
+   "bilgi": {
+    "kaynak": "htm",
+    "resim": 1
+   },
+   "ozet": {
+    "konular": [
+     "ticaret-sirket"
+    ],
+    "onem": "orta",
+    "tek_cumle": "Perakende Ticaret Kanunu cezaları 1 Ocak-31 Aralık 2027 için %27,83 artırılarak yeniden belirlendi.",
+    "degisiklikler": [
+     {
+      "ne": "2027 yılı cezaları %27,83 artışla yeniden belirlendi.",
+      "dayanak": "% 27,83 (yirmi yedi virgül seksen üç) oranında artırılarak yeniden belirlenmesidir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Listelenen cezalar 1 Ocak 2027 ile 31 Aralık 2027 arasında uygulanacak.",
+      "dayanak": "6585 sayılı Kanunun 18 inci maddesi uyarınca 1/1/2027 ile 31/12/2027 tarihleri arasında uygulanacak",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "(e) bendi cezası 1.153.353 TL oldu.",
+      "dayanak": "| (e) bendi | 1.153.353",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Ek 1 inci madde ikinci fıkraya aykırılık cezası 2.308.836-27.706.040 TL aralığında oldu.",
+      "dayanak": "| İkinci fıkrasına aykırılık | 2.308.836-27.706.040",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Büyük ölçekli işletmede toplam ceza üst sınırı 2.308.836.787 TL oldu.",
+      "dayanak": "| Büyük ölçekli işletme | 2.308.836.787",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "Perakende ticaret yapanlar",
+    "yururluk": "Bu Tebliğ 1/1/2027 tarihinde yürürlüğe girer.",
+    "yururluk_dayanak": "Bu Tebliğ 1/1/2027 tarihinde yürürlüğe girer.",
+    "eksik_okuma": false,
+    "yururluk_benzerlik": 1.0
+   }
+  },
+  {
+   "no": 13,
+   "bolum": "TEBLİĞLER",
+   "baslik": "Zorunlu Karşılıklar Hakkında Tebliğ (Sayı: 2013/15)’de Değişiklik Yapılmasına Dair Tebliğ (Sayı: 2026/13)",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-13.htm",
+   "bilgi": {
+    "kaynak": "htm",
+    "resim": 0
+   },
+   "ozet": {
+    "konular": [
+     "finans-banka"
+    ],
+    "onem": "orta",
+    "tek_cumle": "Zorunlu karşılıklara ilişkin geçici 16 ve 17 nci maddelerdeki 31/12/2026 tarihleri 28/1/2028 oldu.",
+    "degisiklikler": [
+     {
+      "ne": "Geçici 16 ncı maddenin birinci fıkrasındaki 31/12/2026 tarihi 28/1/2028 olarak değiştirildi.",
+      "dayanak": "geçici 16 ncı maddesinin birinci fıkrasında yer alan “31/12/2026” ibaresi “28/1/2028” şeklinde değiştirilmiştir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "Geçici 17 nci maddenin birinci fıkrasındaki 31/12/2026 tarihi 28/1/2028 olarak değiştirildi.",
+      "dayanak": "geçici 17 nci maddesinin birinci fıkrasında yer alan “ 31/12/2026 ” ibaresi “28/1/2028” şeklinde değiştirilmiştir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "Geçici 16 ve 17 nci madde kapsamındakiler",
+    "yururluk": "Bu Tebliğ yayımı tarihinde yürürlüğe girer.",
+    "yururluk_dayanak": "Bu Tebliğ yayımı tarihinde yürürlüğe girer.",
+    "eksik_okuma": false,
+    "yururluk_benzerlik": 1.0
+   }
+  },
+  {
+   "no": 9,
+   "bolum": "TEBLİĞLER",
+   "baslik": "Sigorta ve Reasürans ile Emeklilik Şirketlerinin Finansal Tablolarının Sunumu Hakkında Tebliğde Değişiklik Yapılmasına Dair Tebliğ",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-9.htm",
+   "bilgi": {
+    "kaynak": "htm",
+    "resim": 0
+   },
+   "ozet": {
+    "konular": [
+     "finans-banka"
+    ],
+    "onem": "orta",
+    "tek_cumle": "Sigorta şirketlerinin finansal tablo kurallarında geçen 2027 tarihleri 2028 olarak değiştirildi.",
+    "degisiklikler": [
+     {
+      "ne": "Geçici 1 inci maddedeki 2027 tarihi 2028 oldu.",
+      "dayanak": "“2027” ibaresi “2028” şeklinde değiştirilmiştir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     },
+     {
+      "ne": "12 nci maddedeki 1/1/2027 tarihi 1/1/2028 oldu.",
+      "dayanak": "“ 1/1/2027 ” ibaresi “1/1/2028” şeklinde değiştirilmiştir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "Sigorta, reasürans ve emeklilik şirketleri",
+    "yururluk": "Bu Tebliğ yayımı tarihinde yürürlüğe girer.",
+    "yururluk_dayanak": "Bu Tebliğ yayımı tarihinde yürürlüğe girer.",
+    "eksik_okuma": false,
+    "yururluk_benzerlik": 1.0
+   }
+  },
+  {
+   "no": 10,
+   "bolum": "TEBLİĞLER",
+   "baslik": "Sigortacılık Tekdüzen Hesap Planı ve İzahnamesi Hakkında Tebliğde Değişiklik Yapılmasına Dair Tebliğ",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-10.htm",
+   "bilgi": {
+    "kaynak": "htm",
+    "resim": 0
+   },
+   "ozet": {
+    "konular": [
+     "finans-banka"
+    ],
+    "onem": "orta",
+    "tek_cumle": "Sigortacılık hesap planı tebliğindeki 1/1/2027 tarihi 1/1/2028 olarak değiştirildi.",
+    "degisiklikler": [
+     {
+      "ne": "Tebliğin 7 nci maddesindeki eski tarih 1/1/2027, yeni tarih 1/1/2028 olarak değiştirildi.",
+      "dayanak": "“1/1/2027” ibaresi “1/1/2028” şeklinde değiştirilmiştir.",
+      "alinti_benzerlik": 1.0,
+      "destek": "evet",
+      "dogrulandi": true
+     }
+    ],
+    "kimi_etkiler": "Sigortacılık Tekdüzen Hesap Planı ve İzahnamesi Hakkında Tebliğe tabi olanlar",
+    "yururluk": "Bu Tebliğ yayımı tarihinde yürürlüğe girer.",
+    "yururluk_dayanak": "Bu Tebliğ yayımı tarihinde yürürlüğe girer.",
+    "eksik_okuma": false,
+    "yururluk_benzerlik": 1.0
+   }
+  }
+ ]
+}
